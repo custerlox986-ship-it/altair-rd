@@ -1,5 +1,5 @@
-const CACHE = 'altair-rd-v4';
-const IMG_CACHE = 'altair-rd-img-v4';
+const CACHE = 'altair-rd-v5';
+const IMG_CACHE = 'altair-rd-img-v5';
 const ASSETS = [
   './', './index.html', './styles.css', './app.js', './manifest.json',
   './data/usa-geo.js', './data/usa-hist.js', './data/usa-lit.js', './data/usa-sci.js',

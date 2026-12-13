@@ -144,7 +144,8 @@ window.DATA["usa-education"] = {
           ],
           "a": 0
         }
-      ]
+      ],
+      "img": "usa-education-03.jpg"
     },
     {
       "h": "Colleges and universities: the categories",

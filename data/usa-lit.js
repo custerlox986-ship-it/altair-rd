@@ -236,7 +236,8 @@ window.DATA["usa-lit"] = {
           ],
           "a": 1
         }
-      ]
+      ],
+      "img": "usa-lit-05.jpg"
     },
     {
       "h": "Modernism and the Lost Generation",

@@ -475,7 +475,8 @@ window.DATA["usa-hist"] = {
           ],
           "a": 2
         }
-      ]
+      ],
+      "img": "usa-hist-10.jpg"
     },
     {
       "h": "The Roaring Twenties and the Great Depression",

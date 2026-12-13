@@ -49,7 +49,8 @@ window.DATA["usa-sci"] = {
           ],
           "a": 0
         }
-      ]
+      ],
+      "img": "usa-sci-01.jpg"
     },
     {
       "h": "Inventions that built modern America",
@@ -326,7 +327,8 @@ window.DATA["usa-sci"] = {
           ],
           "a": 0
         }
-      ]
+      ],
+      "img": "usa-sci-07.jpg"
     },
     {
       "h": "Computers and the Internet",

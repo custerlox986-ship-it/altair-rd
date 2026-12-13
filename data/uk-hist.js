@@ -137,7 +137,8 @@ window.DATA["uk-hist"] = {
           ],
           "a": 3
         }
-      ]
+      ],
+      "img": "uk-hist-03.jpg"
     },
     {
       "h": "The Middle Ages: Normans to the Wars of the Roses",

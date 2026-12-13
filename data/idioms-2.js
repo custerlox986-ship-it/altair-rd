@@ -98,7 +98,8 @@ window.DATA["id-animal"] = {
           ],
           "a": 0
         }
-      ]
+      ],
+      "img": "id-animal-02.jpg"
     },
     {
       "h": "Dogs",
@@ -148,7 +149,8 @@ window.DATA["id-animal"] = {
           ],
           "a": 2
         }
-      ]
+      ],
+      "img": "id-animal-03.jpg"
     },
     {
       "h": "Birds",
@@ -199,7 +201,8 @@ window.DATA["id-animal"] = {
           ],
           "a": 0
         }
-      ]
+      ],
+      "img": "id-animal-04.jpg"
     },
     {
       "h": "Horses and farm animals",
@@ -249,7 +252,8 @@ window.DATA["id-animal"] = {
           ],
           "a": 3
         }
-      ]
+      ],
+      "img": "id-animal-05.jpg"
     },
     {
       "h": "Wild animals and fish",
@@ -298,7 +302,8 @@ window.DATA["id-animal"] = {
           ],
           "a": 3
         }
-      ]
+      ],
+      "img": "id-animal-06.jpg"
     },
     {
       "h": "Insects and small creatures",
@@ -379,7 +384,8 @@ window.DATA["id-animal"] = {
           ],
           "a": 1
         }
-      ]
+      ],
+      "img": "id-animal-08.jpg"
     }
   ],
   "quiz": [

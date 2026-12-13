@@ -39,7 +39,8 @@ window.DATA["id-body"] = {
           ],
           "a": 0
         }
-      ]
+      ],
+      "img": "id-body-01.jpg"
     },
     {
       "h": "Head, face and brain",
@@ -86,7 +87,8 @@ window.DATA["id-body"] = {
           ],
           "a": 3
         }
-      ]
+      ],
+      "img": "id-body-02.jpg"
     },
     {
       "h": "Eyes and ears",
@@ -133,7 +135,8 @@ window.DATA["id-body"] = {
           ],
           "a": 2
         }
-      ]
+      ],
+      "img": "id-body-03.jpg"
     },
     {
       "h": "Hands, arms and fingers",

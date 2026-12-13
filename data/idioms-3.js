@@ -97,7 +97,8 @@ window.DATA["id-food"] = {
           ],
           "a": 3
         }
-      ]
+      ],
+      "img": "id-food-02.jpg"
     },
     {
       "h": "Fruit and vegetables",
