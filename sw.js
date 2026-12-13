@@ -1,4 +1,4 @@
-const CACHE = 'altair-rd-v1';
+const CACHE = 'altair-rd-v2';
 const ASSETS = [
   './', './index.html', './styles.css', './app.js', './manifest.json',
   './data/usa-geo.js', './data/usa-hist.js', './data/usa-lit.js', './data/usa-sci.js',
