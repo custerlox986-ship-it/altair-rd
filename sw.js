@@ -1,8 +1,10 @@
-const CACHE = 'altair-rd-v2';
+const CACHE = 'altair-rd-v3';
 const ASSETS = [
   './', './index.html', './styles.css', './app.js', './manifest.json',
   './data/usa-geo.js', './data/usa-hist.js', './data/usa-lit.js', './data/usa-sci.js',
   './data/uk-geo.js', './data/uk-hist.js', './data/uk-lit.js', './data/uk-sci.js',
+  './data/usa-people.js', './data/usa-education.js', './data/usa-culture.js',
+  './data/uk-people.js', './data/uk-culture.js', './data/uk-education.js', './data/uk-economy.js',
   './data/idioms-1.js', './data/idioms-2.js', './data/idioms-3.js', './data/idioms-4.js',
   './data/idioms-5.js', './data/idioms-6.js', './data/idioms-7.js', './data/idioms-8.js',
   './data/idioms-9.js', './data/idioms-10.js', './data/idioms-11.js'

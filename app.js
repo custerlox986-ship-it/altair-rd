@@ -5,8 +5,8 @@
   const app = () => document.getElementById('app');
 
   const GROUPS = {
-    usa:    { title: 'USA',    icon: '🇺🇸', cls: 'usa',   desc: 'Country studies for the USA: geography, history, literature and science.' },
-    uk:     { title: 'UK',     icon: '🇬🇧', cls: 'uk',    desc: 'Country studies for Great Britain and Northern Ireland.' },
+    usa:    { title: 'USA',    icon: '🇺🇸', cls: 'usa',   desc: 'Geography, history, literature, science, people, education and culture.' },
+    uk:     { title: 'UK',     icon: '🇬🇧', cls: 'uk',    desc: 'Geography, history, literature, science, people, culture, education and economy.' },
     idioms: { title: 'Idioms', icon: '🗯️', cls: 'idiom', desc: 'Idioms by theme, proverbs and their Russian equivalents.' }
   };
 
@@ -122,12 +122,30 @@
 
   // ---- theory ----
   function renderTheory(pane, d, key) {
+    const blocks = d.blocks || [];
     let html = '';
     if (d.intro) html += '<p class="lead">' + esc(d.intro) + '</p>';
-    (d.blocks || []).forEach((b, i) => {
-      html += '<article class="block" id="b' + i + '">' +
-        '<div class="block-num">Chapter ' + (i + 1) + '</div>' +
-        '<h3>' + esc(b.h) + '</h3>' +
+
+    if (blocks.length) {
+      html += '<details class="toc-box">' +
+        '<summary class="toc-sum"><span class="toc-cap">📑 Contents</span>' +
+        '<span class="toc-sub">' + blocks.length + ' chapters — tap to open the list</span>' +
+        '<span class="chev">›</span></summary>' +
+        '<div class="tool-row"><button class="mini" id="expandAll">＋ Open all chapters</button>' +
+        '<button class="mini" id="collapseAll">－ Close all</button></div>' +
+        '<nav class="toc">' + blocks.map((b, i) =>
+          '<button class="toc-row" data-i="' + i + '"><span class="toc-n">' + (i + 1) + '</span>' +
+          '<span class="toc-t">' + esc(b.h) + '</span></button>').join('') + '</nav>' +
+        '</details>';
+    }
+
+    blocks.forEach((b, i) => {
+      html += '<details class="block" id="b' + i + '"' + (i === 0 ? ' open' : '') + '>' +
+        '<summary class="block-head">' +
+          '<span class="block-num">Ch. ' + (i + 1) + '</span>' +
+          '<span class="block-h">' + esc(b.h) + '</span>' +
+          '<span class="chev">›</span>' +
+        '</summary><div class="block-body">' +
         (b.p || []).map(p => '<p>' + esc(p) + '</p>').join('');
       if (b.f && b.f.length) {
         html += '<div class="fact-box"><div class="fact-title">Key facts</div><ul class="facts">' +
@@ -137,13 +155,30 @@
         html += '<div class="ex-box"><div class="fact-title">Usage examples</div>' +
           b.ex.map(x => '<div class="ex-line">“' + esc(x) + '”</div>').join('') + '</div>';
       }
-      html += '</article>';
+      html += '</div></details>';
     });
-    html += '<div class="block srcs"><h3>Where this comes from</h3>' +
-      '<p>Compiled for olympiad preparation from the ЦПМ country-studies syllabus (Moscow, 2023), Upwego\'s culture- and idiom-banks, <i>An Illustrated History of Britain</i> (McDowall), <i>An Illustrated History of the USA</i> (O\'Callaghan), <i>Spotlight on Britain/the USA</i> and past papers of ВсОШ and Russian olympiads. Use it for study; check a fact before you quote it in an essay.</p></div>';
+
+    html += '<details class="block srcs"><summary class="block-head">' +
+      '<span class="block-num" style="background:var(--muted-2)">Src</span>' +
+      '<span class="block-h">Where this comes from</span><span class="chev">›</span></summary>' +
+      '<div class="block-body"><p>Compiled for olympiad preparation from the ЦПМ country-studies syllabus (Moscow, 2023), Upwego\'s culture- and idiom-banks, <i>An Illustrated History of Britain</i> (McDowall), <i>An Illustrated History of the USA</i> (O\'Callaghan), <i>Spotlight on Britain/the USA</i> and past papers of ВсОШ and Russian olympiads. Use it for study; check a fact before you quote it in an essay.</p></div></details>';
     html += '<button class="btn" id="toTest">✅ Test yourself on this topic</button>';
 
     pane.innerHTML = html;
+
+    pane.querySelectorAll('.toc-row').forEach(row => {
+      row.onclick = () => {
+        const box = document.getElementById('b' + row.getAttribute('data-i'));
+        if (!box) return;
+        box.open = true;
+        box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+    });
+    const exp = document.getElementById('expandAll');
+    const col = document.getElementById('collapseAll');
+    if (exp) exp.onclick = () => pane.querySelectorAll('details.block').forEach(x => { x.open = true; });
+    if (col) col.onclick = () => pane.querySelectorAll('details.block').forEach(x => { x.open = false; });
+
     document.getElementById('toTest').onclick = () => renderSection(key, 'test');
   }
 
@@ -219,5 +254,17 @@
   }
 
   document.getElementById('homeBtn').onclick = renderHome;
+  window.addEventListener('keydown', e => {
+    const a = document.activeElement;
+    if (a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA')) return;
+    if (e.key === 'Enter' || e.key === ' ') return; // let focused buttons work normally
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      const next = document.getElementById('nextBtn');
+      if (next && next.style.display !== 'none') {
+        e.preventDefault();
+        next.click();
+      }
+    }
+  });
   renderHome();
 })();
