@@ -83,7 +83,7 @@
         return '<button class="sec-card" data-s="' + k + '">' +
           '<span class="sec-ico">' + d.icon + '</span>' +
           '<span class="sec-txt"><span class="sec-name">' + esc(d.title) + '</span>' +
-          '<span class="sec-count">' + (d.blocks || []).length + ' chapters · ' + (d.quiz || []).length + ' questions · ' + esc(d.desc || '') + '</span></span>' +
+          '<span class="sec-count">' + (d.blocks || []).length + ' chapters · ' + (d.quiz || []).length + ' questions</span></span>' +
           '<span class="sec-arrow">›</span>' +
         '</button>';
       }).join('') + '</div>';
@@ -104,7 +104,8 @@
     v.innerHTML =
       '<span class="home-link" id="back">‹ ' + GROUPS[parent].title + '</span>' +
       '<div class="article-head"><h2>' + d.icon + ' ' + esc(d.title) + '</h2>' +
-      '<div class="sub">' + esc(d.desc || '') + '</div></div>' +
+      '<details class="sub-det"><summary class="sub-sum"><span class="sub-txt">' + esc(d.desc || '') +
+        '</span><span class="chev">›</span></summary><p class="sub-p">' + esc(d.intro || '') + '</p></details></div>' +
       '<div class="tabs">' +
         '<button class="tab' + (tab === 'theory' ? ' on' : '') + '" data-tab="theory">📖 Theory</button>' +
         '<button class="tab' + (tab === 'test' ? ' on' : '') + '" data-tab="test">✅ Test</button>' +
@@ -124,7 +125,6 @@
   function renderTheory(pane, d, key) {
     const blocks = d.blocks || [];
     let html = '';
-    if (d.intro) html += '<p class="lead">' + esc(d.intro) + '</p>';
 
     if (blocks.length) {
       html += '<details class="toc-box">' +
@@ -140,20 +140,30 @@
     }
 
     blocks.forEach((b, i) => {
-      html += '<details class="block" id="b' + i + '"' + (i === 0 ? ' open' : '') + '>' +
+      html += '<details class="block' + (b.list ? ' blist' : '') + '" id="b' + i + '">' +
         '<summary class="block-head">' +
           '<span class="block-num">Ch. ' + (i + 1) + '</span>' +
           '<span class="block-h">' + esc(b.h) + '</span>' +
           '<span class="chev">›</span>' +
-        '</summary><div class="block-body">' +
-        (b.p || []).map(p => '<p>' + esc(p) + '</p>').join('');
+        '</summary><div class="block-body">';
+      if (b.img) {
+        html += '<figure class="fig"><img loading="eager" decoding="async" src="img/' + esc(b.img) + '" alt="' + esc(b.h) + '"></figure>';
+      }
+      if (!b.list) html += (b.p || []).map(p => '<p>' + esc(p) + '</p>').join('');
       if (b.f && b.f.length) {
-        html += '<div class="fact-box"><div class="fact-title">Key facts</div><ul class="facts">' +
+        html += '<div class="fact-box"><div class="fact-title">' + (b.list ? 'Points to remember' : 'Key facts') + '</div><ul class="facts">' +
           b.f.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div>';
       }
       if (b.ex && b.ex.length) {
         html += '<div class="ex-box"><div class="fact-title">Usage examples</div>' +
           b.ex.map(x => '<div class="ex-line">“' + esc(x) + '”</div>').join('') + '</div>';
+      }
+      if (b.mq && b.mq.length) {
+        html += '<div class="mini-qz"><div class="fact-title">\u2714 Check yourself</div>' +
+          b.mq.map((m, mi) => '<div class="mq" data-a="' + m.a + '"><div class="mq-q">' + esc(m.q) + '</div>' +
+            '<div class="mq-opts">' + m.o.map((o, oi) =>
+              '<button class="mq-o" data-i="' + oi + '">' + esc(o) + '</button>').join('') +
+            '</div><div class="mq-fb"></div></div>').join('') + '</div>';
       }
       html += '</div></details>';
     });
@@ -166,6 +176,24 @@
 
     pane.innerHTML = html;
 
+    pane.querySelectorAll('.mq').forEach(mq => {
+      const ans = +mq.getAttribute('data-a');
+      mq.querySelectorAll('.mq-o').forEach(btn => {
+        btn.onclick = () => {
+          if (mq.classList.contains('done')) return;
+          mq.classList.add('done');
+          const i = +btn.getAttribute('data-i');
+          mq.querySelectorAll('.mq-o').forEach((b, j) => {
+            b.disabled = true;
+            if (j === ans) b.classList.add('ok');
+            else if (j === i) b.classList.add('bad');
+          });
+          const fb = mq.querySelector('.mq-fb');
+          fb.className = 'mq-fb ' + (i === ans ? 'ok' : 'bad');
+          fb.textContent = i === ans ? '✓ Correct' : '✗ Not quite — the answer is highlighted.';
+        };
+      });
+    });
     pane.querySelectorAll('.toc-row').forEach(row => {
       row.onclick = () => {
         const box = document.getElementById('b' + row.getAttribute('data-i'));

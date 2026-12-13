@@ -1,9 +1,10 @@
-const CACHE = 'altair-rd-v3';
+const CACHE = 'altair-rd-v4';
+const IMG_CACHE = 'altair-rd-img-v4';
 const ASSETS = [
   './', './index.html', './styles.css', './app.js', './manifest.json',
   './data/usa-geo.js', './data/usa-hist.js', './data/usa-lit.js', './data/usa-sci.js',
-  './data/uk-geo.js', './data/uk-hist.js', './data/uk-lit.js', './data/uk-sci.js',
   './data/usa-people.js', './data/usa-education.js', './data/usa-culture.js',
+  './data/uk-geo.js', './data/uk-hist.js', './data/uk-lit.js', './data/uk-sci.js',
   './data/uk-people.js', './data/uk-culture.js', './data/uk-education.js', './data/uk-economy.js',
   './data/idioms-1.js', './data/idioms-2.js', './data/idioms-3.js', './data/idioms-4.js',
   './data/idioms-5.js', './data/idioms-6.js', './data/idioms-7.js', './data/idioms-8.js',
@@ -15,12 +16,21 @@ self.addEventListener('install', e => {
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(keys =>
-    Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))
+    Promise.all(keys.filter(k => k !== CACHE && k !== IMG_CACHE).map(k => caches.delete(k)))
   ).then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
+  const isImg = /\/img\/[^/]+\.(jpe?g|png|webp)$/i.test(new URL(req.url).pathname);
+  if (isImg) {
+    e.respondWith(
+      caches.open(IMG_CACHE).then(c => c.match(req).then(hit => hit ||
+        fetch(req).then(res => { c.put(req, res.clone()); return res; })
+          .catch(() => new Response('', { status: 504 }))))
+    );
+    return;
+  }
   e.respondWith(
     fetch(req).then(res => {
       if (res && res.status === 200) {
