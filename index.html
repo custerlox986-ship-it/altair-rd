@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#141d33">
+<title>Country Studies for Olympiads</title>
+<link rel="stylesheet" href="styles.css?v=1">
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+<div id="topbar">
+  <button id="homeBtn">‹ Menu</button>
+  <span id="title">Country Studies</span>
+  <span class="spacer"></span>
+  <span class="counter"></span>
+  <button id="themeBtn" title="Toggle theme"><span id="themeIcon">🌙</span></button>
+</div>
+<div id="progressWrap"><div id="progressBar"></div></div>
+<div id="app"></div>
+<div id="searchWrap" style="display:none">
+  <input type="search" id="searchInput" placeholder="Search facts (e.g. Magna Carta)…">
+</div>
+<script>
+(function(){
+  try { document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light'); } catch(e){}
+  var btn=document.getElementById('themeBtn'), icon=document.getElementById('themeIcon');
+  function paint(){ var d=document.documentElement.getAttribute('data-theme')==='dark'; icon.textContent = d?'☀️':'🌙'; }
+  paint();
+  btn.addEventListener('click', function(){
+    var d=document.documentElement.getAttribute('data-theme')==='dark';
+    var next = d?'light':'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch(e){}
+    paint();
+  });
+})();
+</script>
+<script src="data/usa-geo.js?v=1"></script>
+<script src="data/usa-hist.js?v=1"></script>
+<script src="data/usa-lit.js?v=1"></script>
+<script src="data/usa-sci.js?v=1"></script>
+<script src="data/uk-geo.js?v=1"></script>
+<script src="data/uk-hist.js?v=1"></script>
+<script src="data/uk-lit.js?v=1"></script>
+<script src="data/uk-sci.js?v=1"></script>
+<script src="data/idioms-1.js?v=1"></script>
+<script src="data/idioms-2.js?v=1"></script>
+<script src="data/idioms-3.js?v=1"></script>
+<script src="data/idioms-4.js?v=1"></script>
+<script src="data/idioms-5.js?v=1"></script>
+<script src="data/idioms-6.js?v=1"></script>
+<script src="data/idioms-7.js?v=1"></script>
+<script src="data/idioms-8.js?v=1"></script>
+<script src="data/idioms-9.js?v=1"></script>
+<script src="data/idioms-10.js?v=1"></script>
+<script src="data/idioms-11.js?v=1"></script>
+<script src="app.js?v=1"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').catch(function(){});
+}
+</script>
+</body>
+</html>

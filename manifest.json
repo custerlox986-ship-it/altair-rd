@@ -1,0 +1,9 @@
+{
+  "name": "Country Studies for Olympiads",
+  "short_name": "Country Studies",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eef1f7",
+  "theme_color": "#141d33",
+  "icons": []
+}
