@@ -1,0 +1,199 @@
+{
+  "key": "usa-gov",
+  "group": "usa",
+  "order": 8,
+  "blocks": [
+    {
+      "h": "The Supreme Court and judicial review",
+      "p": [
+        "The judicial branch is 'one Supreme Court, and such inferior courts as the Congress may from time to time ordain and establish' (Article III). There are nine Justices — one Chief Justice and eight Associate Justices — appointed by the President with the Senate's consent and serving 'during good Behaviour' — in practice for life. The Chief Justice since 2005 is John G. Roberts Jr.; the Court's composition (2022–present) is Roberts, Clarence Thomas, Samuel Alito, Sonia Sotomayor, Elena Kagan, Neil Gorsuch, Brett Kavanaugh, Amy Coney Barrett and Ketanji Brown Jackson (the first Black woman justice, confirmed in 2022). The Court sits in the Supreme Court Building on Capitol Hill, facing the Capitol across First Street; its marble façade bears 'EQUAL JUSTICE UNDER LAW'. 'The rule of four' — four justices must agree to grant a writ of certiorari to hear a case.",
+        "Judicial review — the power to declare an Act of Congress or a presidential action unconstitutional — is not in the text of the Constitution: it was established by the Court itself in Marbury v. Madison (1803), when Chief Justice John Marshall declared that 'it is emphatically the province and duty of the judicial department to say what the law is'. Judicial review is the most distinctive American contribution to constitutional practice, and the exam question is usually a definition: 'the power of the Supreme Court to declare laws unconstitutional'. The Court's decisions are 'opinions' — majority, concurring, dissenting; its written decisions are published in the United States Reports; a decision can only be reversed by a later decision or by a constitutional amendment.",
+        "The great cases: Marbury v. Madison (1803 — judicial review); Dred Scott v. Sandford (1857 — slaves were property, a cause of the Civil War); Plessy v. Ferguson (1896 — 'separate but equal'); Brown v. Board of Education (1954 — school segregation unconstitutional; 'with all deliberate speed'); Gideon v. Wainwright (1963 — the right to counsel); Miranda v. Arizona (1966 — 'you have the right to remain silent'); Loving v. Virginia (1967 — interracial marriage); Roe v. Wade (1973 — abortion; reversed in Dobbs v. Jackson Women's Health Organization, 2022); United States v. Nixon (1974); Bush v. Gore (2000 — stopped the Florida recount, deciding the election); Citizens United v. FEC (2010 — campaign spending is speech); Obergefell v. Hodges (2015 — same-sex marriage nationwide). Justices to name: John Marshall (1801–35, the great Chief Justice), Oliver Wendell Holmes Jr., Louis Brandeis, Felix Frankfurter, Earl Warren (the Warren Court of the 1950s–60s), Thurgood Marshall (the first Black justice, 1967), Sandra Day O'Connor (the first woman justice, 1981), Ruth Bader Ginsburg (1993–2020), Antonin Scalia (1986–2016), Anthony Kennedy."
+      ],
+      "d": [
+        "The pyramid of the federal courts: the Supreme Court (the final court for federal cases and for state cases that raise a federal question); 13 United States Courts of Appeal (the circuit courts); 94 District Courts; plus special courts — the Court of International Trade, the Court of Federal Claims, the military courts of appeal, and the bankruptcy courts. The state court systems run in parallel: every state has its own supreme court (New York calls its highest court the Court of Appeals); most criminal cases are state cases. Federal judges are appointed by the President, confirmed by the Senate, and serve for life; so the appointment of a justice is a political event — 'the confirmation hearings', 'the filibuster of nominees' (ended by the 'nuclear option' for Supreme Court and other federal judges in 2013 and 2017), 'the litmus test', 'the abortion question'.",
+        "The 2022–2025 term to quote: Dobbs v. Jackson (24 June 2022 — Roe overturned, abortion returned to the states); the affirmative-action decision in Students for Fair Admissions v. Harvard (2023); the presidential-immunity decision in Trump v. United States (1 July 2024 — a president has absolute immunity for official acts within core constitutional powers); Loper Bright v. Raimondo (2024 — the end of 'Chevron deference' to agencies); the 'emergency docket'; the 'shadow docket'; the leak of the Dobbs opinion in May 2022; the Court's low public approval; the 2025–26 debate over 'court reform' and 'term limits' (18-year proposals — 'the Presidential Commission on the Supreme Court', 2021). The Court's annual term — 'the October Term' — opens on the first Monday of October and runs to June.",
+        "The contrast with the UK (the standard 'compare the judiciaries' answer): the US has a codified Constitution and the Supreme Court may strike down statutes; the UK has no such power (parliamentary sovereignty) and its Supreme Court, created in 2009, is an ordinary final court of appeal. The US has an elected upper chamber with confirmation powers; the UK's Lords' judicial function was removed in 2009. The US Constitution is amended by 2/3 + 3/4; the UK 'constitution' by a simple Act. Both have the rule of law: Dicey's phrase for the UK, and the US formula 'equal justice under law'."
+      ],
+      "ex": [
+        "Trap: judicial review is not in the Constitution's text — it comes from Marbury v. Madison (1803).",
+        "Trap: Supreme Court Justices are appointed for life, not elected."
+      ],
+      "f": [
+        "Nine Justices — one Chief and eight Associate Justices — for life",
+        "Chief Justice John G. Roberts Jr. — since 29 September 2005",
+        "The newest Justice: Ketanji Brown Jackson — the first Black woman (2022)",
+        "Clarence Thomas — the longest-serving, since 1991",
+        "Judicial review — Marbury v. Madison, 1803, John Marshall",
+        "Article III — 'one Supreme Court'; Congress creates the lower courts",
+        "'Equal Justice under Law' — the inscription on the building",
+        "The rule of four — certiorari granted by four justices",
+        "Brown v. Board of Education 1954 — 'separate but equal' struck down",
+        "Miranda v. Arizona 1966 — the right to remain silent",
+        "Roe v. Wade 1973 → Dobbs v. Jackson 2022 — abortion back to the states",
+        "Bush v. Gore 2000 — the Florida recount stopped, the election decided",
+        "Citizens United 2010 — campaign spending = free speech",
+        "Obergefell v. Hodges 2015 — same-sex marriage nationwide",
+        "Dred Scott 1857; Plessy v. Ferguson 1896; Loving v. Virginia 1967",
+        "Thurgood Marshall — the first Black justice (1967); Sandra Day O'Connor 1981",
+        "Trump v. United States 2024 — presidential immunity for official acts",
+        "13 Courts of Appeal, 94 District Courts; the October Term opens the first Monday of October"
+      ],
+      "imgq": "United States Supreme Court building",
+      "mq": [
+        {
+          "q": "Which case established judicial review in the United States?",
+          "o": ["Marbury v. Madison", "Brown v. Board of Education", "Dred Scott v. Sandford", "Miranda v. Arizona"],
+          "a": 0
+        },
+        {
+          "q": "Which 2022 decision reversed Roe v. Wade?",
+          "o": ["Dobbs v. Jackson Women's Health Organization", "Citizens United v. FEC", "Loving v. Virginia", "Obergefell v. Hodges"],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "h": "Federalism: the states and the federal government",
+      "p": [
+        "Federalism is the division of powers between the national government and the states — the American word, where Britain's is 'devolution'. The Constitution gives the federal government 'enumerated' powers (tax, borrow, coin money, regulate commerce among the states — the 'interstate commerce clause', declare war, establish post offices, raise armies, establish courts); the 10th Amendment reserves 'the powers not delegated to the United States... to the States respectively, or to the people'. The states have their own constitutions, governors, legislatures and courts — they control education, health, policing, marriage law, elections and licensing. The word 'state' is what makes the USA a federation, not a unitary state: Texas or California is not a province but a state with its own constitutional order.",
+        "The clauses that grew: the 'necessary and proper clause' (Article I, section 8 — 'to make all Laws which shall be necessary and proper') and the 'commerce clause' gave Congress a vast reach; the 'supremacy clause' (Article VI) makes federal law supreme over state law where they conflict; 'full faith and credit' (Article IV) requires each state to honour the acts and judgments of others; the 'privileges and immunities' clause; the 14th Amendment's 'equal protection' and 'due process' clauses applied the Bill of Rights to the states. The 'elastic clause' is another name for the necessary and proper clause; the doctrine that emerged is called 'cooperative federalism' (shared programmes, grants with strings attached) against 'dual federalism' (two separate spheres) of the older tradition.",
+        "The states in numbers and words: 50 states; the largest by population — California (about 39 million), Texas (about 30 million), Florida, New York; the smallest — Wyoming (about 580,000); the largest by area — Alaska, Texas, California, Montana; the newest — Hawaii (21 August 1959, the 50th) and Alaska (3 January 1959, the 49th); the oldest — Delaware (1787, 'the First State'). Capital names to know: Washington, DC (the federal district — not a state; population about 700,000, three electoral votes; the 'DC statehood' debate); state capitals are usually not the biggest city (Albany not New York City; Austin not Houston; Sacramento not Los Angeles; Olympia not Seattle; Harrisburg not Philadelphia). 'The 51st state' — Puerto Rico, Guam, the US Virgin Islands, American Samoa and the Northern Mariana Islands are territories; Puerto Rico's four million people are US citizens but cannot vote for President. The 50 state capitals, the 'statehood' process (Northwest Ordinance 1787), the 'territory → state' path."
+      ],
+      "d": [
+        "The federal-state arguments you should be able to sketch: 'states' rights' (the southern argument before the Civil War and during segregation — 'the Confederate argument', 'nullification', 'interposition'); 'the New Deal federalism' (the 1930s: Social Security, the Wagner Act — the Supreme Court first struck them down, then 'the switch in time that saved nine', 1937); 'the Great Society' (Johnson, 1964–68, Medicare, Medicaid, federal aid to education); 'New Federalism' (Nixon and Reagan — block grants, 'devolution from Washington'); the 'unfunded mandate' (a federal obligation without funding); the 'sanctuary city' and 'sanctuary state' (California, 2017); 'the legalisation of cannabis' (states against federal law — California 2016, the Obama-era 'Cole Memorandum'); 'the 2022 Dobbs decision' — returning abortion law to the states (California, New York protective laws vs Texas, Idaho restrictions); 'the 26th Amendment', 'the US voting rules are set by states' (hence the fight over voter ID, mail voting, 'the independent state legislature' theory, decided in Moore v. Harper, 2023); 'the healthcare question' — Medicaid expansion under the Affordable Care Act (2010) left to the states (the 2012 NFIB v. Sebelius case); 'the federal minimum wage' vs states; 'the state income tax' (Texas and Florida have no income tax).",
+        "The powers denied to the states (Article I, section 10): no treaties, no money, no imposts on imports without Congress, no 'bill of attainder', no 'ex post facto' law, no 'letters of marque'. The guarantees to the states (Article IV, section 4): 'a Republican Form of Government', protection against invasion and domestic violence, and the clause against splitting a state without its consent. Read across to the UK: 'devolution' (Scotland, Wales, Northern Ireland; no English parliament; 'West Lothian question'; Barnett formula) is not the same as 'federalism': the UK's central Parliament remains sovereign; the US states share sovereignty with the National Government by the written Constitution. The exam essay contrast: 'America is a federal republic; Britain is a unitary state with devolved administrations'."
+      ],
+      "ex": [
+        "Trap: Washington, DC is a federal district, not a state — hence the 23rd Amendment and its 3 electors.",
+        "Trap: the 10th Amendment reserves powers to the states; the 14th applies the Bill of Rights to them."
+      ],
+      "f": [
+        "Federalism — divided power between the national government and the states",
+        "Enumerated powers + the 10th Amendment — reserved to the states / the people",
+        "Commerce clause, necessary and proper clause, supremacy clause (Article VI)",
+        "Every state has its own constitution, governor and courts",
+        "50 states; the newest: Alaska (Jan 1959 49th), Hawaii (Aug 1959 50th)",
+        "Delaware — the First State, 1787",
+        "California about 39 million; Wyoming the least, about 580,000",
+        "Washington, DC — a federal district, about 700,000, 3 electors (23rd)",
+        "Alaska the largest state by area; Texas second; California third",
+        "State capitals differ from big cities: Albany, Austin, Sacramento, Olympia",
+        "Interstate commerce — the clause that made Congress powerful",
+        "The 14th Amendment applies the Bill of Rights to the states (incorporation)",
+        "'States' rights' — the argument of nullification, 1832 and the Confederacy",
+        "New Federalism — Nixon and Reagan; block grants",
+        "Dobbs 2022 returned abortion law to the states",
+        "Puerto Rico — a territory; US citizens but no presidential vote",
+        "UK devolution ≠ US federalism — the key contrast"
+      ],
+      "imgq": "United States Capitol dome Washington",
+      "mq": [
+        {
+          "q": "What does the 10th Amendment do?",
+          "o": ["Reserves undelegated powers to the states or the people", "Establishes the Supreme Court", "Gives DC three electors", "Abolishes slavery"],
+          "a": 0
+        },
+        {
+          "q": "Why is Washington, DC not a state?",
+          "o": ["It is a federal district created by Article I", "It is too small to be a state", "It is part of Maryland", "It has no constitution"],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "h": "Parties, campaigns and pressure groups",
+      "p": [
+        "The United States has a two-party system, and the Constitution mentions no parties at all. The Democratic Party (symbol the donkey; founded 1828 from the Democratic-Republicans of Jefferson and Jackson; the oldest continuing party in the world) and the Republican Party (the elephant; founded 1854 in Ripon, Wisconsin, by anti-slavery Whigs and Free-Soilers; 'the GOP — the Grand Old Party'; Lincoln the first Republican President, 1861). The coalitions: Democrats — the cities, big labour unions, ethnic minorities, African Americans, the coasts and the cities, liberal on social issues; Republicans — rural and suburban America, business, the South and the Mountain West in recent decades, conservative on social issues, 'the religious right', 'the Tea Party' (2009), 'MAGA' (Make America Great Again, 2016). The party colours are red (Republican) and blue (Democrat) — the opposite of the usual convention in Europe and in the UK.",
+        "The machine: the national committee (the DNC and the RNC), the chair, the convention, the platform, the 'planks'; the party in Congress (the 'party conference' for Republicans, the 'caucus' for Democrats, the whips); the state parties; the 'machine' of the 19th century (Tammany Hall in New York, Boss Tweed); 'the spoils system' (from Andrew Jackson) and its replacement by the merit system after the Pendleton Act of 1883; 'the primary'; 'the independent voter'; 'the swing voter'; 'the turnout operation'; 'the dark money'; 'the PAC' ('political action committee'), the 'super PAC' (after Citizens United, 2010 — unlimited spending); 'the FEC'; 'the bundler'; 'the 527 organisations'; 'lobbying'; 'the pressure groups' — the NRA (National Rifle Association, 1871), the ACLU (1920), the NAACP (1909), the AFL-CIO, the Sierra Club, AIPAC, the Chamber of Commerce, the National Organization for Women (NOW).",
+        "Third parties and the debate: the Libertarian Party (largest since 1971), the Green Party (1984), independent candidates (George Washington above parties; Ross Perot 1992, 18.9% of the vote — the best showing since 1912; Ralph Nader 2000; Robert F. Kennedy Jr. 2024, then joining Trump). The reasons for the two-party system: single-member districts and winner-take-all (Duverger's law — 'the mechanical and psychological effects' of the electoral system); the ballot access laws; the debates commission; 'the spoiler' role ('Nader spoiled Gore 2000', 'Perot spoiled Bush 1992' — a favourite exam question). The vocabulary of the campaign: 'the stump speech'; 'the whistle-stop' (Truman 1948); 'the debate'; 'the kitchen cabinet'; 'the war room'; 'spin'; 'the exit poll'; 'the exit poll and the networks' 'call' of a state; 'the concession speech'; 'the victory speech'; 'the honeymoon period'; 'the 100 days'; 'the popularity of presidents — the approval rating'."
+      ],
+      "d": [
+        "Party history with dates: Federalists (Hamilton, Adams) vs Democratic-Republicans (Jefferson, Madison) — 1790s; the Era of Good Feelings (1817–25, one party); the Jacksonian Democrats (1828); the Whigs (1834–1854, Clay and Webster; Harrison 1841, Taylor 1849 — the deaths of Harrison and Taylor brought the succession issues); the Republicans (1854, Lincoln 1860); the Gilded Age (two close parties; 'the bloody shirt'); the Progressive Era (Roosevelt, Wilson, the 1912 four-way election); the New Deal coalition (1932–68 — the Democrats' majority); the 'Southern Strategy' (Nixon 1968 — white Southern voters to the Republicans); the Reagan realignment (1980); the 'culture wars' (from the 1990s); the divided government (the House in the Republicans' hands 1995–2007, 2011–19, 2023–27); the 2020 election and its contest; the 2023 'Speaker fight' (McCarthy ousted on 3 October 2023 — the first in history); the 2026 Democratic midterm sweep.",
+        "The 'Donkey and Elephant' story: Thomas Nast, the cartoonist of Harper's Weekly, drew the Democratic donkey in 1870 ('A Live Jackass Kicking a Dead Lion') and the Republican elephant in 1874 ('The Third-Term Panic'), and the symbols stuck. The classic exam matching of 'party — symbol — colour — animal — founder — first president': Democrats — donkey — blue — 1828 — Andrew Jackson (though Jefferson is called the first Democratic-Republican); Republicans — elephant — red — 1854 — Abraham Lincoln. 'Spoils system' — Jackson's rotation of office-holders; 'the Pendleton Civil Service Act 1883' — after Garfield's assassination by a disappointed office-seeker; 'the Hatch Act 1939' — limits political activity by federal employees.",
+        "Exam answers on 'why two parties': the constitutional checks and balances make third parties weak because a president is elected individually; a single-member district makes it hard for small parties to win anything; the 'wasted vote' argument; 'Duverger's law'; state laws on ballot access; the historical reasons (the Federalist–Jeffersonian split, the Civil War). 'A divided government' — the President of one party, Congress of another: the norm since 1968 (e.g. Obama 2011–17 with a Republican House; Trump 2019–21 with a Democratic House; Biden 2023–25 with a Republican House)."
+      ],
+      "ex": [
+        "Trap: the US colours are reversed — red = Republican, blue = Democrat.",
+        "Trap: the Constitution says nothing about parties — they are extra-constitutional."
+      ],
+      "f": [
+        "Two parties; the Constitution mentions none",
+        "Democrats — donkey — blue — founded 1828 — Andrew Jackson",
+        "Republicans — elephant — red — founded 1854 — Abraham Lincoln (1861)",
+        "GOP — Grand Old Party — the Republican nickname",
+        "Thomas Nast — the donkey (1870) and the elephant (1874) cartoons",
+        "Democrats: cities, unions, minorities, coasts; Republicans: business, rural, suburbs",
+        "Spoils system → Pendleton Act 1883 (civil service); Hatch Act 1939",
+        "Ross Perot 1992 — 18.9% of the popular vote, the best third-party result since 1912",
+        "Duverger's law — single-member districts produce two parties",
+        "Super PACs — after Citizens United, 2010; unlimited spending",
+        "Pressure groups: NRA, ACLU, NAACP (1909), AFL-CIO, NOW, Sierra Club",
+        "Divided government — the norm since 1968; e.g. Obama and a Republican House",
+        "The first Speaker ousted — Kevin McCarthy, 3 October 2023",
+        "2026 midterms — the Democratic sweep of both houses",
+        "Third parties: Libertarian (1971), Green (1984); RFK Jr. 2024"
+      ],
+      "imgq": "Republican Party elephant symbol",
+      "mq": [
+        {
+          "q": "Which party is symbolised by the donkey and the colour blue?",
+          "o": ["The Democratic Party", "The Republican Party", "The Libertarian Party", "The Whig Party"],
+          "a": 0
+        },
+        {
+          "q": "What was the spoils system?",
+          "o": ["Giving government jobs to political supporters — ended by the Pendleton Act 1883", "A system of tribal voting", "The Electoral College system", "The division of powers between the states"],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "h": "Exam workshop: US government questions, solved",
+      "p": [
+        "Olympiad questions on US government come in three shapes: the definition (judicial review, federalism, filibuster, gerrymander, caucus); the number (435, 100, 538, 270, 9, 27, 2/3 + 3/4); and the date (1787, 1789, 1791, 1803, 1865/68/70, 1920, 1951, 1965, 2000, 2021). Here is a worked set. (1) 'What is the supreme law of the land?' — the Constitution (Article VI). (2) 'How many members does the House of Representatives have?' — 435 voting members, plus 6 non-voting delegates. (3) 'How many Senators does each state have?' — two, whatever its population (100 in all). (4) 'What is the minimum age for the President / a Senator / a Representative?' — 35 / 30 / 25. (5) 'Who declares war?' — Congress. (6) 'Who is the Commander-in-Chief?' — the President. (7) 'How is the President elected?' — by the Electoral College (538 electors, 270 to win). (8) 'How many amendments does the Constitution have?' — 27. (9) 'What are the first ten amendments called?' — the Bill of Rights. (10) 'What is judicial review?' — the power of the courts to declare acts of government unconstitutional (Marbury v. Madison, 1803).",
+        "The trickier items and the model answers: 'Why does the United States have a two-party system?' — single-member districts, winner-take-all, ballot laws, the constitutional structure (Duverger's law); 'What is the difference between the House and the Senate?' — size (435 vs 100), term (2 vs 6 years), the Senate's advice and consent, the filibuster, the House's revenue power; 'What is a filibuster and how is it ended?' — a Senate delaying tactic, ended by cloture with 60 votes (three-fifths); 'What is a pocket veto?' — the President refuses to sign a bill within ten days when Congress has adjourned; 'What is gerrymandering?' — redrawing electoral districts for partisan advantage (Elbridge Gerry, Massachusetts, 1812); 'What are the checks and balances?' — the legislative, executive and judicial branches limiting each other (override 2/3, impeachment, confirmation, judicial review); 'Who is the President of the Senate?' — the Vice President, who votes only to break a tie; 'Who is second in the line of succession?' — the Speaker of the House; 'What does the 22nd Amendment do?' — two-term limit; 'What does the 19th Amendment do?' — women's suffrage (1920); 'What is the 26th amendment?' — the vote at 18 (1971).",
+        "Current-affairs items your classmates will miss in December 2026: the President — Donald J. Trump (47th, inaugurated 20 January 2025), Vice President — JD Vance; the 119th Congress is ending, the 120th opens on 3 January 2027 with a Democratic House (about 260 seats; Hakeem Jeffries the Speaker-designate, who would be the first Black Speaker) and a Democratic Senate (56–44, Chuck Schumer Majority Leader); the Supreme Court — Roberts, Thomas, Alito, Sotomayor, Kagan, Gorsuch, Kavanaugh, Barrett, Jackson; the Speaker in 2025–26 — Mike Johnson (56th), who announced he would step down as Republican leader after the midterm loss; the Cabinet's most-quoted posts — Secretary of State, Secretary of Defense, Treasury, and the Attorney General; the 'One Big Beautiful Bill Act' (2025) as the administration's budget law; the 2026 midterms, held 3 November 2026, as a historic Democratic return after only two years — the largest House majority since 1990."
+      ],
+      "d": [
+        "A quick reference for the 'explain the Constitution' essay: Article I, section 8 (enumerated powers); Article II, sections 2–3 (Commander-in-Chief, treaties, the State of the Union); Article III, section 1 (the courts, life tenure); Article V (amendment); the Preamble ('We the People... in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty'). The 27 amendments in one line each: 1–10 the Bill of Rights; 11 (1795, states cannot be sued in federal court); 12 (1804, separate ballots for President and Vice President); 13 (1865, slavery); 14 (1868, citizenship, due process, equal protection); 15 (1870, Black suffrage); 16 (1913, income tax); 17 (1913, direct election of Senators); 18 (1919, Prohibition); 19 (1920, women vote); 20 (1933, lame duck, January 20); 21 (1933, repeal of Prohibition); 22 (1951, two terms); 23 (1961, DC electors); 24 (1964, no poll tax); 25 (1967, presidential inability and vacancy); 26 (1971, vote at 18); 27 (1992, congressional pay rises).",
+        "The 'which branch does what' table for a matching task: LEGISLATIVE (Congress) — passes laws, levies taxes, declares war, creates courts, confirms appointments (the Senate), ratifies treaties, approves the budget; EXECUTIVE (President) — commands the armed forces, makes treaties, appoints officials and judges, vetoes bills, pardons, issues executive orders, conducts diplomacy; JUDICIAL (the courts) — decides cases, interprets the law, reviews the constitutionality of acts (judicial review). The 'checks': a veto can be overridden; a treaty needs the Senate; an appointment needs the Senate; an impeachment takes the House and the Senate; a law needs both houses; a presidential action must be lawful; the courts must follow the Constitution; a constitutional amendment can reverse a court's decision."
+      ],
+      "ex": [
+        "Trap: the Speaker is second in the line of succession but not 'the Vice Speaker' — the Speaker belongs to the majority party.",
+        "Trap: 'the Senate ratifies treaties by 2/3' — 67 votes of 100."
+      ],
+      "f": [
+        "The supreme law of the land — the Constitution (Article VI)",
+        "House 435 + 6 delegates; Senate 100; ages 25 / 30 / 35",
+        "Electoral College 538 — 270 to win; a state's electors = Reps + 2",
+        "27 amendments; the first ten = the Bill of Rights (1791)",
+        "Judicial review — Marbury v. Madison, 1803",
+        "Filibuster → cloture with 60 votes; pocket veto — 10 days after adjournment",
+        "Gerrymandering — Elbridge Gerry, 1812",
+        "Checks: veto override 2/3; Senate confirms; impeachment; review",
+        "Vice President presides over the Senate, tie-break vote; Speaker second in succession",
+        "22nd — two terms; 19th — women vote 1920; 26th — vote at 18",
+        "President Trump (47th, 20 January 2025); VP JD Vance",
+        "Speaker 2023–27 Mike Johnson; Speaker-designate Hakeem Jeffries (first Black Speaker)",
+        "120th Congress from 3 January 2027: House about 260 Democrat; Senate 56–44",
+        "Senate Majority Leader — Chuck Schumer; his whips — Brian Schatz, Katherine Clark",
+        "Supreme Court 2026: Roberts, Thomas, Alito, Sotomayor, Kagan, Gorsuch, Kavanaugh, Barrett, Jackson",
+        "2026 midterms — 3 November 2026; the largest Democratic House majority since 1990"
+      ],
+      "imgq": "US Capitol west front",
+      "mq": [
+        {
+          "q": "Who is the President of the Senate?",
+          "o": ["The Vice President", "The Majority Leader", "The Speaker of the House", "The president pro tempore"],
+          "a": 0
+        },
+        {
+          "q": "Which amendment gave women the right to vote?",
+          "o": ["The 19th (1920)", "The 15th (1870)", "The 26th (1971)", "The 14th (1868)"],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

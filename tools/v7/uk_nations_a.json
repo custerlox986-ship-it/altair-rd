@@ -1,0 +1,120 @@
+{
+  "key": "uk-nations",
+  "group": "uk",
+  "order": 11,
+  "title": "Scotland, Wales & Northern Ireland",
+  "icon": "🏔️",
+  "desc": "The three Celtic nations: symbols and stories, kilts and Eisteddfodau, the Troubles and the Good Friday Agreement, must-see places.",
+  "intro": "The ЦПМ syllabus devotes its regional block to the three nations: Eisteddfod and Highland Games, Hogmanay and Burns Night, Fermanagh and the Giant's Causeway, the Troubles and the Good Friday Agreement. ЧелГУ asks the same things from the other side ('Highland Games', 'Eisteddfod' were among the missing terms of 2024/25). This topic gathers the regional culture that distinguishes Scotland, Wales and Northern Ireland from England — the symbols, the traditions, the places and the conflict.",
+  "blocks": [
+    {
+      "h": "Scotland: the land, the symbols, the story",
+      "p": [
+        "Scotland (Alba) is the northern nation: about 5.5 million people, 32 council areas, the capital Edinburgh, the largest city Glasgow. The geography in names: the Highlands and the Lowlands divided by the Highland Boundary Fault; Ben Nevis (1,345 m) the highest mountain; the two great lochs — Loch Ness (the deepest by volume, with its Monster, 'Nessie') and Loch Lomond (the largest by surface); the Hebrides — the Isle of Skye, Mull, Islay, and the Outer Hebrides with Stornoway; Orkney and Shetland; the Firth of Forth and the Firth of Clyde; the cities Edinburgh, Glasgow, Aberdeen (the 'Granite City' and 'oil capital of Europe'), Dundee ('the City of Discovery'), Stirling, Inverness ('the capital of the Highlands'). The national symbols: St Andrew's Day, 30 November (a bank holiday since 2006); the Saltire — a white diagonal cross on blue, the flag of St Andrew, one of the oldest flags in Europe; the thistle and the motto 'Nemo me impune lacessit' ('no one attacks me with impunity'); the unicorn; the Royal Banner with the Lion Rampant; 'Flower of Scotland' (by Roy Williamson of The Corries, 1967) sung at rugby and football matches; the Honours of Scotland — the crown, sceptre and sword, the oldest crown jewels in Britain.",
+        "The story in dates: the Romans never conquered the north (the Antonine Wall, AD 142, was given up by about 160); the kingdom of the Scots (Dalriada) and the Picts united under Kenneth MacAlpin (c. 843); the Wars of Independence — William Wallace's victory at Stirling Bridge (1297) and the defeat at Falkirk (1298), Robert the Bruce's victory at Bannockburn (1314), the Declaration of Arbroath (1320 — the letter to the Pope asserting Scottish independence); the Stewarts; Mary, Queen of Scots (1542–1587, executed by Elizabeth I); the Union of the Crowns in 1603, when James VI of Scotland became James I of England; the Act of Union of 1707, which created the Kingdom of Great Britain (the Scottish Parliament dissolved, 45 Scottish MPs to Westminster); the Jacobite risings — 1715 and 1745–46, Bonnie Prince Charlie, the defeat at Culloden on 16 April 1746; the Highland Clearances of the 18th–19th centuries (people evicted to make way for sheep); the Scottish Enlightenment — David Hume, Adam Smith (The Wealth of Nations, 1776), Adam Ferguson, James Hutton; the industrial Clyde (shipbuilding, 'the Second City of the Empire'); the discovery of North Sea oil (1969–70) and the rise of the SNP (founded 1934); the devolution referendum of 1997 and the Scotland Act 1998 (the Parliament at Holyrood from 1999); the independence referendum of 18 September 2014 (55.3% No, turnout 84.6%).",
+        "The people every exam expects: Robert Burns (1759–1796) — 'Scotland's national poet', the ploughman poet of Ayrshire, 'Auld Lang Syne' (1788), 'To a Mouse', 'Tam o' Shanter', 'A Red, Red Rose'; Sir Walter Scott (1771–1832) — the historical novel (Waverley, 1814; Rob Roy; Ivanhoe, 1819), the builder of the Scott Monument in Edinburgh; Robert Louis Stevenson (1850–1894) — Treasure Island, Kidnapped, Dr Jekyll and Mr Hyde; Arthur Conan Doyle (1859–1930) — born in Edinburgh, the creator of Sherlock Holmes; David Livingstone; Alexander Fleming; John Logie Baird (the television, 1926); Alexander Graham Bell (born Edinburgh, 1847 — the telephone, patented 1876 in the USA); Andrew Carnegie (born Dunfermline — steel and libraries); James Watt (Greenock); Mary Somerville; Irvine Welsh (Trainspotting, 1993); J. K. Rowling wrote Harry Potter in Edinburgh; Ian Rankin; Val McDermid; the actors Sean Connery, Ewan McGregor, James McAvoy; the singers Annie Lennox, Calvin Harris, Susan Boyle; the bands Simple Minds, The Proclaimers ('I'm Gonna Be (500 Miles)'), Belle and Sebastian, Franz Ferdinand; Paolo Nutini, Lewis Capaldi."
+      ],
+      "d": [
+        "The symbols in detail: St Andrew — the apostle, the patron saint of Scotland, his feast 30 November; the Saltire ('St Andrew's Cross') — legend has it that the white cross appeared in the sky on the eve of the battle of Athelstaneford (832); the thistle — the story that a Norse night attack was betrayed by a barefoot soldier who stepped on a thistle and cried out; 'Nemo me impune lacessit' — the motto of the Order of the Thistle (the order founded by James VII/II, 1687); the Royal Coat of Arms — the lion rampant within a double tressure; the unicorn supporter with the chain; the Stone of Destiny (the Stone of Scone) — the coronation stone taken by Edward I in 1296, returned in 1996, used at the coronation of Charles III in 2023; the Honours of Scotland — the crown (made for James V, remade 1540), the sceptre (1494), the sword (1507) — on display in Edinburgh Castle; the Scottish Parliament's own symbol — the 'Saltire' and the mace (2006, silver, with the words 'There shall be a Scottish Parliament — Scotland Act 1998'); 'Alba' and 'Alba gu bràth' ('Scotland for ever'); 'Caledonia' the Roman name; 'North Britain' (18th-century usage); 'Scotch' for whisky only; people are 'Scottish' (not 'Scotch').",
+        "The geography numbers: total area about 77,900 km² (about a third of the UK); the coastline about 9,900 km with its islands; Ben Nevis 1,345 m (the first ascent 1771); Loch Ness about 37 km long, 230 m deep (the deepest in Scotland by volume); Loch Lomond 71 km²; the population density the lowest in the UK (about 70 per km²); Edinburgh and Glasgow about 530,000 and 630,000 (the greater Glasgow about 1.8 million; the central belt of Scotland has about 80% of the population); the Outer Hebrides about 26,000 people; the highest village — Wanlockhead; the rain — about 3,000 mm in the western Highlands; the 'midges'; the Old Man of Hoy; the sea lochs and the firths.",
+        "The words an essay on 'Scottish identity' will use: 'the Kirk' (the Church of Scotland — Presbyterian, the established national church, governed by the General Assembly); 'the Free Church of Scotland'; 'the Wee Free'; the 'moderator'; 'the Church of Scotland Act 1921'; 'the Edinburgh Festival' (from 1947 — the Edinburgh International Festival and the Fringe, the world's largest arts festival, and the Military Tattoo at the Castle); 'the Scottish National Party (SNP)' (founded 1934, in government since 2007; its aim — independence within the EU); 'the Yes campaign' and the 'Better Together' campaign; 'Scottish Labour', 'the Scottish Conservatives', 'the Scottish Greens', 'the Scottish Liberal Democrats'; the 'Smith Commission' (2014) and the Scotland Act 2016; 'the Vow' (the unionist promise of 2014); 'the Barnett formula'; 'fiscal framework'; 'the 2026 Holyrood election — SNP 58, Reform 17, Labour 17, Greens 15, Conservatives 12, Lib Dems 10 of the 129 seats; John Swinney (SNP) the First Minister, the SNP short of a majority, with the Greens holding a pro-independence majority."
+      ],
+      "ex": [
+        "Trap: St Andrew is the patron of Scotland; the Saltire is his cross (a white X on blue).",
+        "Trap: 'Scotch' describes whisky — the people and the language are Scottish (or Scots)."
+      ],
+      "f": [
+        "Scotland (Alba): about 5.5 million; capital Edinburgh; largest city Glasgow",
+        "Ben Nevis 1,345 m; Loch Ness; Loch Lomond; the Hebrides; Orkney, Shetland",
+        "St Andrew's Day — 30 November; a bank holiday since 2006",
+        "The Saltire — a white diagonal cross on blue; St Andrew's cross",
+        "The thistle — 'Nemo me impune lacessit'",
+        "The unicorn; the Royal Banner — the Lion Rampant",
+        "'Flower of Scotland' — Roy Williamson, The Corries, 1967",
+        "The Honours of Scotland — crown, sceptre, sword — the oldest crown jewels in Britain",
+        "The Stone of Destiny — taken 1296, returned 1996, used 6 May 2023",
+        "Wallace — Stirling Bridge 1297; Bruce — Bannockburn 1314",
+        "The Declaration of Arbroath 1320",
+        "James VI of Scotland = James I of England, 1603 — the Union of the Crowns",
+        "The Act of Union 1707 — the Kingdom of Great Britain; 45 Scottish MPs",
+        "The '45 — Bonnie Prince Charlie; Culloden, 16 April 1746",
+        "The Highland Clearances; the Scottish Enlightenment — Hume, Adam Smith 1776",
+        "Robert Burns 1759–1796 — 'Auld Lang Syne'; 'To a Mouse'",
+        "Walter Scott 1771–1832 — Waverley 1814; Ivanhoe 1819",
+        "R. L. Stevenson — Treasure Island, Jekyll and Hyde; Conan Doyle — born Edinburgh",
+        "John Logie Baird — the television, 1926; Alexander Graham Bell — born Edinburgh 1847",
+        "The SNP 1934; Holyrood from 1999; the 2014 referendum — 55.3% No",
+        "Holyrood 2026: SNP 58 of 129; John Swinney First Minister; Greens 15"
+      ],
+      "imgq": "Edinburgh Castle Scotland",
+      "mq": [
+        {
+          "q": "What is the Scottish flag (the Saltire)?",
+          "o": ["A white diagonal cross on blue", "A red dragon on green and white", "A red cross on white", "A white cross on red"],
+          "a": 0
+        },
+        {
+          "q": "When was the independence referendum in Scotland held?",
+          "o": ["18 September 2014", "5 July 2024", "23 June 2016", "1 March 1999"],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "h": "Scotland's traditions: the kilt, the pipes, the Games, the ceilidh",
+      "p": [
+        "The kilt — the 'little kilt' or feileadh beag — is the knee-length pleated garment of Highland dress, worn with a sporran (the pouch), a belt, a skean dhu (the small knife in the sock), a cairngorm brooch, a sgian-dubh and, for the full dress, the fly plaid over the shoulder. The tartan — the pattern of crossed stripes — marks a 'clan' (the clan system: the chief, the septs, the tartan 'setts'; each clan has its own), and today there are official tartans for families, regiments, cities and even corporations and American states. The phrase 'clan' comes from the Gaelic 'clann' — children, family. The kilt is a 19th-century development of the great kilt (feileadh mór), and was popularised by Queen Victoria at Balmoral and by the novels of Sir Walter Scott; 'tartan' is now also the name of the official symbol of Scotland in the Parliament's own tartan.",
+        "The bagpipes — the Great Highland Bagpipe, pìob mhór — with the chanter, three drones (two tenors and one bass), the air bag and the blowpipe: the national instrument; the piobaireachd (the 'big music', the classical long piece); Highland dress was banned after the Jacobite rising (the Disarming Act 1746 banned 'the wearing of the plaid'; the kilt and tartan were legal again from 1782); the Army pipe bands (the Pipe Major); popular tunes 'Scotland the Brave', 'The Bonnie Banks o' Loch Lomond', 'Highland Cathedral'; the Glenfiddich Piping Championship; the bagpipes are not the only instrument — the fiddle, the clàrsach (harp), the accordion, the 'ceilidh band'.",
+        "The Highland Games: the athletic festivals of the Highlands — the most famous the Braemar Gathering (the 'Royal' Braemar Gathering, attended by the King, the first gathering 1832, now in September) and the Lonach Gathering, the Cowal Highland Gathering (Dunoon). The events: tossing the caber (the 6-metre pole, about 50 kg, thrown to turn end-over-end), the hammer throw, the shot put, the 'sheaf' (the sheaf toss), the 'stone of strength', the tug-of-war, the sack race, the 'caber'; the Highland dancing (the Highland Fling, the Sword Dance — the Gillie Callum — the Seann Triubhas, the 'real' and the 'new' dances), the solo piping competitions, the ceilidh bands, the clans' parades, the 'Chieftain of the Games'. A favourite ЧелГУ term: the 'Highland Games' — the answer to 'which Scottish event features tossing the caber?'",
+        "The ceilidh (pronounced 'kay-lee', from the Gaelic for a visit) — an informal evening of music, song and dancing: the 'ceilidh band', the dances — the Dashing White Sergeant, the Gay Gordons, the Canadian Barn Dance, the Strip the Willow, the Orcadian Strip the Willow, the 'Eightsome Reel', the 'wee bit'; the 'ceilidh' at a wedding, at the Highland Games, at the Hogmanay party. Hogmanay — the Scottish New Year's Eve (31 December): the 'first-footing' (the first visitor after midnight should be a dark-haired man, bearing coal, salt, shortbread or whisky, and a silver coin for luck; the 'redding the house' before midnight, and the singing of 'Auld Lang Syne'); the 'Hogmanay' name perhaps from the French 'hoguinané' — a Norman French New Year's cry; Edinburgh's Hogmanay street party; the 2 January bank holiday in Scotland (since 1973); the great meals — the New Year steak pie, the black bun, the Atholl brose (the oatmeal, honey, cream and whisky drink). Burns Night — the supper of 25 January: the haggis on a platter, piped in, the 'Address to a Haggis' ('Fair fa' your honest, sonsie face, Great chieftain o' the puddin-race!'), the cutting with a dirk, the 'Selkirk Grace' ('Some hae meat and canna eat...'), the 'Immortal Memory' speech, the 'Toast to the Lassies' and the reply, the singing of 'Auld Lang Syne'; the haggis is made from sheep's 'pluck' (heart, lungs, liver) with oatmeal, suet and spices boiled in a stomach; the neeps and tatties (turnips and potatoes)."
+      ],
+      "d": [
+        "Whisky (from the Gaelic 'uisge beatha' — 'water of life') — Scotland's great export: the first written record is the Exchequer Rolls of 1494 (Friar John Cor, 'eight bolls of malt to make aqua vitae'); the two kinds — single malt from one distillery (the pot still) and blended (malt + grain); the five regions: Speyside (more than half the distilleries — Glenfiddich, The Macallan, Glenlivet, Balvenie), Highland (Glenmorangie, Oban, Dalmore), Islay (the peaty whiskies — Laphroaig, Lagavulin, Ardbeg, Bowmore), Lowland (Auchentoshan, Glenkinchie), Campbeltown (Springbank); the rules — Scotch whisky must be made in Scotland, aged at least three years in oak; spelled 'whisky' in Scotland, 'whiskey' in Ireland and the USA; the 'angel's share' (the 2% a year that evaporates); 'peat' and 'peat reek'; the Scotch Whisky Association; about 40 bottles exported per second; the 'dram'; 'whisky tourism' (Speyside's Malt Whisky Trail); the new distilleries; the 'No Age Statement' debate. The whisky in the ЧелГУ list of 'things the exam may ask' — the answer to 'which drink is called the water of life?' — 'whisky / uisge beatha'.",
+        "The traditional food and the 'Scottish' question: the haggis; 'neeps and tatties'; the 'Arbroath smokie' (the smoked haddock); the 'Finnan haddie'; the 'Cullen skink' (the smoked haddock soup); the 'Scotch broth'; the 'stovies'; the 'deep-fried Mars bar' (the joke of the 'Glasgow effect'); the 'tattie scone' and the 'full Scottish breakfast'; the 'Irn-Bru' — Scotland's other national drink (from 1901, A. G. Barr, an orange-coloured 'iron brew', the great hangover cure; the Irn-Bru adverts); 'Tunnock's' — the teacakes and caramel wafers (1956, Uddingston, the family firm); 'Shortbread' (the 'petticoat tails', the 'fingers'; the Walkers brand; the first printed recipe — Mrs McLintock's 'Scotch shortbread', 1736); the 'tablet' (the sugary fudge); the 'black bun'; the 'Dundee cake'; the 'Edinburgh rock'; the 'Barr's' cola.",
+        "The calendar: 1 January (New Year's Day), 2 January (a Scottish bank holiday), 25 January — Burns Night; February — the 'six nations' rugby starts; May — the 'May Day' and the 'Spring bank holiday'; 30 November — St Andrew's Day; 31 December — Hogmanay; the 'Edinburgh Festival' (from early August, three weeks — the International Festival, the Fringe, the Tattoo, the Book Festival, the Jazz); the 'Up Helly Aa' (the Viking fire festival of Shetland, the last Tuesday of January — the burning of the galley); 'Beltane' (the Gaelic May Day fire festival, on Calton Hill, Edinburgh); 'Samhain' (the Gaelic origin of Halloween — the 31 October eve, the guising, the neep lanterns (turnip lanterns — the original jack-o'-lanterns); 'Halloween' now an American-style festival); the 'St Andrew's Day celebration'; 'Burns suppers' worldwide; the 'Tartan Day' (6 April — the American-Scottish day).",
+        "The exam matching list for this chapter: kilt — the knee-length Highland dress; sporran — the pouch; tartan — the clan pattern; bagpipes — the drone-and-chanter instrument; ceilidh — the evening of music and dance; Hogmanay — New Year's Eve; first-footing — the first visitor of the year; Burns Night — 25 January, the haggis; haggis — the sheep's-pluck pudding; 'Auld Lang Syne' — Burns's song; Highland Games — tossing the caber; Braemar — the Royal Gathering; sword dance — the Gillie Callum; whisky — 'uisge beatha'; single malt; Irn-Bru; Tunnock's; shortbread; Harris Tweed (the cloth from the Outer Hebrides, the Orb mark); Fair Isle knitting (the island between Orkney and Shetland)."
+      ],
+      "ex": [
+        "Trap: the kilt is Highland dress; 'tartan' is the pattern, not the cloth — and the tartan is the clan's pattern.",
+        "Trap: 'whisky' is the Scotch spelling; 'whiskey' is Irish/American."
+      ],
+      "f": [
+        "Kilt — the feileadh beag, knee-length; the sporran, the pouch",
+        "Tartan — the clan pattern; 'clan' from the Gaelic 'clann' — children",
+        "The great kilt (feileadh mór); the kilt popularised by Queen Victoria",
+        "Highland dress banned after the 1745 rising (the Disarming Act 1746; repeal 1782)",
+        "Bagpipes — the Great Highland Bagpipe; the chanter and three drones",
+        "The piobaireachd — the 'big music' of the pipes",
+        "Highland Games — tossing the caber, the hammer throw, the sheaf toss",
+        "The Braemar Gathering — the Royal one, 1832; the Royal Family attends",
+        "Highland Fling, Sword Dance (Gillie Callum), Seann Triubhas",
+        "Ceilidh — an evening of music, song and dance (pronounced 'kay-lee')",
+        "Hogmanay — 31 December; the first-footing (a dark-haired visitor with coal)",
+        "'Auld Lang Syne' — Robert Burns, 1788; sung at Hogmanay",
+        "2 January — a bank holiday in Scotland only",
+        "Burns Night — 25 January; the haggis, 'Address to a Haggis', the Selkirk Grace",
+        "Haggis — sheep's pluck, oatmeal, suet, spices in a stomach",
+        "Whisky — uisge beatha, 'water of life'; first record 1494",
+        "Single malt vs blended; Speyside, Islay, Highland, Lowland, Campbeltown",
+        "Scotch whisky — aged at least 3 years in oak; 'angel's share'",
+        "Irn-Bru — 'Scotland's other national drink', from 1901",
+        "Tunnock's teacakes (1956); shortbread; Harris Tweed",
+        "Up Helly Aa — Shetland, the last Tuesday of January, a Viking fire festival",
+        "Samhain — the Gaelic origin of Halloween (turnip lanterns)"
+      ],
+      "imgq": "Highland Games caber toss",
+      "mq": [
+        {
+          "q": "What happens at the Braemar Gathering?",
+          "o": ["The Highland Games — tossing the caber, piping, Highland dancing", "The Scottish Parliament opens", "The Queen's Balmoral ball", "A famous whisky auction"],
+          "a": 0
+        },
+        {
+          "q": "What is 'first-footing'?",
+          "o": ["The first visitor of the New Year, bringing coal or whisky for luck", "The first legal whisky of the year", "The first ceilidh of the season", "A Burns Night speech"],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

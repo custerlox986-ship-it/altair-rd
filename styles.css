@@ -134,6 +134,7 @@ html[data-theme="dark"] body { background-image: linear-gradient(180deg, var(--b
 .menu-card.usa .mc-ico { background: linear-gradient(150deg, #3f8fe0, #1b5fae); }
 .menu-card.uk .mc-ico { background: linear-gradient(150deg, #45b088, #1a7a55); }
 .menu-card.idiom .mc-ico { background: linear-gradient(150deg, #9b7ae0, #6a46b8); }
+.menu-card.exam .mc-ico { background: linear-gradient(150deg, #e8a13c, #c2661a); }
 .mc-body { flex: 1; min-width: 0; }
 .mc-title { font-size: 18px; font-weight: 800; color: var(--heading); line-height: 1.2; }
 .mc-desc { font-size: 12.5px; color: var(--muted-2); margin-top: 3px; line-height: 1.45; }

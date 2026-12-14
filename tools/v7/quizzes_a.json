@@ -1,0 +1,2192 @@
+{
+ "uk-gov": [
+  {
+   "q": "What kind of constitution does the UK have?",
+   "o": [
+    "uncodified — no single written document",
+    "codified, like the US one",
+    "a federal constitution",
+    "no constitution at all"
+   ],
+   "a": 0,
+   "why": "Statutes, common law, conventions and works of authority, not one text."
+  },
+  {
+   "q": "Which document of 1689 barred taxation without Parliament's consent?",
+   "o": [
+    "the Bill of Rights",
+    "Magna Carta",
+    "the Act of Settlement",
+    "the Parliament Act"
+   ],
+   "a": 0,
+   "why": "1689 — the settlement of the Glorious Revolution."
+  },
+  {
+   "q": "Who wrote The English Constitution (1867)?",
+   "o": [
+    "Walter Bagehot",
+    "A. V. Dicey",
+    "Erskine May",
+    "John Stuart Mill"
+   ],
+   "a": 0,
+   "why": "Bagehot: the dignified and efficient parts; the three rights of the monarch."
+  },
+  {
+   "q": "Who has the right to be consulted, to encourage and to warn?",
+   "o": [
+    "the monarch",
+    "the Speaker",
+    "the Leader of the Opposition",
+    "the Lord Chancellor"
+   ],
+   "a": 0,
+   "why": "Bagehot's formula on the sovereign's rights."
+  },
+  {
+   "q": "How many MPs sit in the House of Commons?",
+   "o": [
+    "650",
+    "600",
+    "435",
+    "100"
+   ],
+   "a": 0,
+   "why": "One per constituency; England 543, Scotland 57, Wales 32, NI 18."
+  },
+  {
+   "q": "How far apart are the Red Lines in the Commons?",
+   "o": [
+    "3.96 metres — two sword-lengths and an inch",
+    "1.5 metres",
+    "5 metres",
+    "10 metres"
+   ],
+   "a": 0,
+   "why": "A medieval safety measure between Government and Opposition benches."
+  },
+  {
+   "q": "What is the Mace?",
+   "o": [
+    "the symbol of royal authority — the House cannot sit without it",
+    "the Speaker's chair",
+    "the voting box",
+    "the record of debates"
+   ],
+   "a": 0,
+   "why": "Carried by the Serjeant at Arms; rests on the Table during sittings."
+  },
+  {
+   "q": "Who is the Speaker of the House of Commons (from 2019)?",
+   "o": [
+    "Sir Lindsay Hoyle",
+    "John Bercow",
+    "Sir Edward Leigh",
+    "Penny Mordaunt"
+   ],
+   "a": 0,
+   "why": "Elected 4 November 2019, re-elected unopposed in 2024."
+  },
+  {
+   "q": "What does 'Hansard' mean?",
+   "o": [
+    "the official verbatim record of parliamentary debates",
+    "the parliamentary calendar",
+    "the list of MPs",
+    "the budget"
+   ],
+   "a": 0,
+   "why": "Published since 1803."
+  },
+  {
+   "q": "Which Act of 1999 removed most hereditary peers from the Lords?",
+   "o": [
+    "the House of Lords Act",
+    "the Life Peerages Act",
+    "the Parliament Act",
+    "the Act of Settlement"
+   ],
+   "a": 0,
+   "why": "It kept 92 excepted hereditary peers until 2026."
+  },
+  {
+   "q": "Which Act ended the right of the remaining hereditary peers to sit?",
+   "o": [
+    "the House of Lords (Hereditary Peers) Act 2026",
+    "the House of Lords Act 1999",
+    "the Constitutional Reform Act 2005",
+    "the Peerage Act 1963"
+   ],
+   "a": 0,
+   "why": "Royal Assent 18 March 2026; they left when the session ended on 29 April 2026."
+  },
+  {
+   "q": "The Woolsack is the seat of…",
+   "o": [
+    "the Lord Speaker in the House of Lords",
+    "the Speaker in the Commons",
+    "the Archbishop of Canterbury",
+    "the monarch"
+   ],
+   "a": 0,
+   "why": "A red cloth cushion stuffed with wool of the UK and the Commonwealth."
+  },
+  {
+   "q": "What comes first in making a law?",
+   "o": [
+    "a Green Paper — a consultation document",
+    "a White Paper",
+    "a Bill",
+    "an Act of Parliament"
+   ],
+   "a": 0,
+   "why": "Green Paper → White Paper → Bill → Amendment → Act."
+  },
+  {
+   "q": "How much can the House of Lords delay an ordinary bill?",
+   "o": [
+    "about one year — it has no veto",
+    "indefinitely",
+    "seven years",
+    "it cannot delay at all"
+   ],
+   "a": 0,
+   "why": "Parliament Acts 1911 and 1949."
+  },
+  {
+   "q": "Who ends a Parliament and triggers a general election?",
+   "o": [
+    "dissolution — requested by the Prime Minister since 2022",
+    "the Speaker",
+    "the monarch alone",
+    "the Cabinet by a vote"
+   ],
+   "a": 0,
+   "why": "Dissolution and Calling of Parliament Act 2022."
+  },
+  {
+   "q": "How often must a general election be held at least?",
+   "o": [
+    "every five years",
+    "every four years",
+    "every six years",
+    "every two years"
+   ],
+   "a": 0,
+   "why": "Since 2022 the PM may request an earlier dissolution."
+  },
+  {
+   "q": "What is the voting system for the House of Commons?",
+   "o": [
+    "first-past-the-post in single-member constituencies",
+    "proportional representation",
+    "single transferable vote",
+    "the additional member system"
+   ],
+   "a": 0,
+   "why": "The candidate with the most votes wins."
+  },
+  {
+   "q": "What is a hung parliament?",
+   "o": [
+    "a parliament with no single-party majority",
+    "a parliament dissolved early",
+    "a parliament with no Speaker",
+    "a parliament of one party"
+   ],
+   "a": 0,
+   "why": "2010 produced the Conservative–Liberal Democrat coalition."
+  },
+  {
+   "q": "Who is the 59th Prime Minister (from 20 July 2026)?",
+   "o": [
+    "Andy Burnham",
+    "Keir Starmer",
+    "Rishi Sunak",
+    "Ed Davey"
+   ],
+   "a": 0,
+   "why": "Labour leader from 17 July, invited by the King three days later."
+  },
+  {
+   "q": "Who was the first Prime Minister (1721–42)?",
+   "o": [
+    "Robert Walpole",
+    "William Pitt the Younger",
+    "Lord North",
+    "Benjamin Disraeli"
+   ],
+   "a": 0,
+   "why": "First Lord of the Treasury; the title recognised formally in 1905."
+  },
+  {
+   "q": "Which Prime Minister served only 49 days in 2022?",
+   "o": [
+    "Liz Truss",
+    "Theresa May",
+    "Rishi Sunak",
+    "Boris Johnson"
+   ],
+   "a": 0,
+   "why": "September–October 2022, the shortest tenure."
+  },
+  {
+   "q": "What is collective responsibility?",
+   "o": [
+    "ministers must support Cabinet decisions in public or resign",
+    "the Cabinet must obey the monarch",
+    "the PM answers to Parliament weekly",
+    "ministers are elected by the party"
+   ],
+   "a": 0,
+   "why": "Individual responsibility is answerability for one's own department."
+  },
+  {
+   "q": "What is the Prime Minister's country house?",
+   "o": [
+    "Chequers",
+    "No 10 North",
+    "Camp David",
+    "Windsor"
+   ],
+   "a": 0,
+   "why": "In Buckinghamshire; given for the office in 1917."
+  },
+  {
+   "q": "What is judicial review?",
+   "o": [
+    "a court checks whether a public authority acted lawfully",
+    "the Supreme Court striking down Acts of Parliament",
+    "Parliament reviewing the courts",
+    "the monarch reviewing laws"
+   ],
+   "a": 0,
+   "why": "The UK courts cannot strike down Acts — Parliament is sovereign."
+  },
+  {
+   "q": "Which court replaced the Law Lords in 2009?",
+   "o": [
+    "the Supreme Court of the United Kingdom",
+    "the Court of Appeal",
+    "the Judicial Committee of the Privy Council",
+    "the Crown Court"
+   ],
+   "a": 0,
+   "why": "Constitutional Reform Act 2005; 12 justices from 1 October 2009."
+  },
+  {
+   "q": "What did the Supreme Court rule about the 2019 prorogation?",
+   "o": [
+    "it was unlawful",
+    "it was lawful",
+    "it was a prerogative the courts cannot review",
+    "it needed the Lords' consent"
+   ],
+   "a": 0,
+   "why": "Miller/Cherry judgment — the prorogation was void."
+  },
+  {
+   "q": "Which is NOT a power transferred by the Scotland Act 1998?",
+   "o": [
+    "defence and foreign affairs",
+    "health and education",
+    "the police and courts of Scotland",
+    "agriculture and tourism"
+   ],
+   "a": 0,
+   "why": "Reserved matters stay at Westminster."
+  },
+  {
+   "q": "What was the result of the 2014 Scottish independence referendum?",
+   "o": [
+    "55.3% No to 44.7% Yes",
+    "50.1% Yes",
+    "62% Yes",
+    "73% No"
+   ],
+   "a": 0,
+   "why": "18 September 2014, turnout 84.6%."
+  },
+  {
+   "q": "Who became First Minister of Wales after the 2026 Senedd election?",
+   "o": [
+    "Rhun ap Iorwerth (Plaid Cymru)",
+    "Eluned Morgan (Labour)",
+    "Mark Drakeford (Labour)",
+    "Rebecca Evans (Labour)"
+   ],
+   "a": 0,
+   "why": "Plaid won 43 of 96 seats; Eluned Morgan lost her own seat."
+  },
+  {
+   "q": "Who is the First Minister of Northern Ireland from February 2024?",
+   "o": [
+    "Michelle O'Neill (Sinn Féin)",
+    "Emma Little-Pengelly (DUP)",
+    "Arlene Foster (DUP)",
+    "Jeffrey Donaldson (DUP)"
+   ],
+   "a": 0,
+   "why": "The first nationalist First Minister; the DUP's Emma Little-Pengelly is deputy First Minister."
+  },
+  {
+   "q": "What gave the red lines their length?",
+   "o": [
+    "two sword-lengths and one inch",
+    "two spear-lengths",
+    "one sword-length",
+    "the width of the Speaker's chair"
+   ],
+   "a": 0,
+   "why": "3.96 metres: a lesson in the tests — spear-lengths and arrow-lengths were distractors."
+  },
+  {
+   "q": "Which of these is the correct order?",
+   "o": [
+    "Green Paper → White Paper → Bill → Amendment → Act",
+    "White Paper → Green Paper → Act → Bill",
+    "Bill → Green Paper → Act → Amendment",
+    "Petition → Bill → Manifesto → Act"
+   ],
+   "a": 0,
+   "why": "Petition and Manifesto were the two extra boxes in the ЧелГУ summary."
+  }
+ ],
+ "usa-gov": [
+  {
+   "q": "When was the US Constitution signed?",
+   "o": [
+    "17 September 1787",
+    "4 July 1776",
+    "4 March 1789",
+    "1 January 1791"
+   ],
+   "a": 0,
+   "why": "Philadelphia; ratified in 1788, in force 4 March 1789."
+  },
+  {
+   "q": "What are the first three words of the Constitution?",
+   "o": [
+    "We the People",
+    "In God we trust",
+    "All men are",
+    "Four score and"
+   ],
+   "a": 0,
+   "why": "The Preamble — popular sovereignty."
+  },
+  {
+   "q": "Which branch is established by Article I?",
+   "o": [
+    "the legislative — Congress",
+    "the executive — the President",
+    "the judicial — the courts",
+    "the states"
+   ],
+   "a": 0,
+   "why": "Article I Congress, II President, III judiciary."
+  },
+  {
+   "q": "Which amendment abolished slavery?",
+   "o": [
+    "the 13th (1865)",
+    "the 14th (1868)",
+    "the 15th (1870)",
+    "the 19th (1920)"
+   ],
+   "a": 0,
+   "why": "The 14th gave citizenship and equal protection, the 15th the vote."
+  },
+  {
+   "q": "How many amendments does the Constitution have?",
+   "o": [
+    "27",
+    "10",
+    "50",
+    "21"
+   ],
+   "a": 0,
+   "why": "The first ten are the Bill of Rights, 1791."
+  },
+  {
+   "q": "How is the Constitution amended?",
+   "o": [
+    "2/3 of both houses + 3/4 of the states",
+    "a simple majority in Congress",
+    "a national referendum",
+    "by the Supreme Court"
+   ],
+   "a": 0,
+   "why": "Article V — the contrast with Britain's flexible constitution."
+  },
+  {
+   "q": "How many voting members are in the House of Representatives?",
+   "o": [
+    "435",
+    "100",
+    "650",
+    "538"
+   ],
+   "a": 0,
+   "why": "Plus six non-voting delegates; apportioned after each census."
+  },
+  {
+   "q": "How many Senators does each state have?",
+   "o": [
+    "two, whatever its population",
+    "one per million people",
+    "proportional to population",
+    "at least one, at most six"
+   ],
+   "a": 0,
+   "why": "100 in the Senate; six-year terms, one third elected every two years."
+  },
+  {
+   "q": "How many votes end a Senate filibuster?",
+   "o": [
+    "60 of 100 — cloture",
+    "51 of 100",
+    "67 of 100",
+    "two-thirds of both houses"
+   ],
+   "a": 0,
+   "why": "Cloture admitted by Rule 22 in 1917."
+  },
+  {
+   "q": "What is a pocket veto?",
+   "o": [
+    "a veto left unsigned in the last ten days while Congress has adjourned",
+    "a veto overridden by 2/3",
+    "a veto by the House Speaker",
+    "the President's refusal to run"
+   ],
+   "a": 0,
+   "why": "Without the President's signature and with Congress gone, the bill dies."
+  },
+  {
+   "q": "Who is second in the line of presidential succession?",
+   "o": [
+    "the Speaker of the House",
+    "the Vice President",
+    "the president pro tempore of the Senate",
+    "the Secretary of State"
+   ],
+   "a": 0,
+   "why": "The Vice President is first, then the Speaker."
+  },
+  {
+   "q": "Which amendment limits a President to two terms?",
+   "o": [
+    "the 22nd",
+    "the 20th",
+    "the 25th",
+    "the 12th"
+   ],
+   "a": 0,
+   "why": "1951 — after Franklin Roosevelt's four terms."
+  },
+  {
+   "q": "Who is the President of the Senate?",
+   "o": [
+    "the Vice President",
+    "the Majority Leader",
+    "the Speaker",
+    "the president pro tempore"
+   ],
+   "a": 0,
+   "why": "Votes only to break a tie."
+  },
+  {
+   "q": "How many electors are there in the Electoral College?",
+   "o": [
+    "538",
+    "435",
+    "100",
+    "270"
+   ],
+   "a": 0,
+   "why": "435 + 100 + 3 for Washington, DC; 270 to win."
+  },
+  {
+   "q": "When is the federal general election day?",
+   "o": [
+    "the Tuesday after the first Monday in November",
+    "the first Tuesday in November",
+    "the first Monday in November",
+    "the last Tuesday in October"
+   ],
+   "a": 0,
+   "why": "Fixed in 1845."
+  },
+  {
+   "q": "What happens on 6 January after a presidential election?",
+   "o": [
+    "Congress counts the electoral votes in a joint session",
+    "the President is inaugurated",
+    "the Electoral College meets",
+    "the primaries begin"
+   ],
+   "a": 0,
+   "why": "The 2021 count was interrupted by the attack on the Capitol."
+  },
+  {
+   "q": "How many electoral votes did Trump win in 2024?",
+   "o": [
+    "312 to Harris's 226",
+    "270 to 268",
+    "306 to 232",
+    "538 to 0"
+   ],
+   "a": 0,
+   "why": "He also won the popular vote — about 49.8% to 48.3%."
+  },
+  {
+   "q": "What happened in the November 2026 midterms?",
+   "o": [
+    "the Democrats won both the House and the Senate",
+    "the Republicans held both chambers",
+    "the Republicans won the House only",
+    "the Senate stayed 50–50"
+   ],
+   "a": 0,
+   "why": "About 260 House seats and a 56–44 Senate; the 120th Congress opens 3 January 2027."
+  },
+  {
+   "q": "Which case established judicial review?",
+   "o": [
+    "Marbury v. Madison (1803)",
+    "Brown v. Board of Education",
+    "Dred Scott v. Sandford",
+    "Miranda v. Arizona"
+   ],
+   "a": 0,
+   "why": "Chief Justice John Marshall: the courts say what the law is."
+  },
+  {
+   "q": "How many Justices sit on the Supreme Court?",
+   "o": [
+    "nine",
+    "seven",
+    "twelve",
+    "fifteen"
+   ],
+   "a": 0,
+   "why": "One Chief Justice and eight Associate Justices, for life."
+  },
+  {
+   "q": "Which 1954 case struck down 'separate but equal' in schools?",
+   "o": [
+    "Brown v. Board of Education",
+    "Plessy v. Ferguson",
+    "Roe v. Wade",
+    "Loving v. Virginia"
+   ],
+   "a": 0,
+   "why": "The Warren Court; 'with all deliberate speed'."
+  },
+  {
+   "q": "Which decision returned abortion law to the states?",
+   "o": [
+    "Dobbs v. Jackson Women's Health Organization (2022)",
+    "Roe v. Wade (1973)",
+    "Casey v. Planned Parenthood",
+    "Obergefell v. Hodges"
+   ],
+   "a": 0,
+   "why": "Roe v. Wade was overruled on 24 June 2022."
+  },
+  {
+   "q": "Who is Chief Justice of the United States?",
+   "o": [
+    "John G. Roberts Jr.",
+    "Clarence Thomas",
+    "Samuel Alito",
+    "John Marshall"
+   ],
+   "a": 0,
+   "why": "Since 29 September 2005; the newest Justice is Ketanji Brown Jackson (2022)."
+  },
+  {
+   "q": "What does the 10th Amendment reserve?",
+   "o": [
+    "powers not delegated to the federal government go to the states or the people",
+    "the right to bear arms",
+    "the two-term limit",
+    "the income tax"
+   ],
+   "a": 0,
+   "why": "The heart of federalism."
+  },
+  {
+   "q": "How many states are there — and which was the last?",
+   "o": [
+    "50 — Hawaii, August 1959",
+    "48 — Alaska, 1959",
+    "52 — Puerto Rico",
+    "51 — Washington, DC"
+   ],
+   "a": 0,
+   "why": "Alaska became the 49th in January 1959, Hawaii the 50th in August."
+  },
+  {
+   "q": "What is special about Washington, DC?",
+   "o": [
+    "it is a federal district, not a state; it has three electoral votes",
+    "it is a state since 1790",
+    "it has no electoral votes",
+    "it is part of Maryland"
+   ],
+   "a": 0,
+   "why": "The 23rd Amendment (1961)."
+  },
+  {
+   "q": "Which is the USA's oldest party and which the younger?",
+   "o": [
+    "Democrats (1828) and Republicans (1854)",
+    "Republicans (1828) and Democrats (1854)",
+    "Whigs and Federalists",
+    "Democrats and Know-Nothings"
+   ],
+   "a": 0,
+   "why": "Republicans: founded 1854, Lincoln the first Republican President."
+  },
+  {
+   "q": "What are the party symbols and colours?",
+   "o": [
+    "Democrats — donkey, blue; Republicans — elephant, red",
+    "Democrats — elephant, red; Republicans — donkey, blue",
+    "both use the eagle",
+    "Democrats — star, Republicans — lion"
+   ],
+   "a": 0,
+   "why": "Thomas Nast drew the donkey in 1870 and the elephant in 1874."
+  },
+  {
+   "q": "What did the Pendleton Act of 1883 do?",
+   "o": [
+    "replaced the spoils system with a civil service",
+    "created the Electoral College",
+    "banned alcohol",
+    "gave women the vote"
+   ],
+   "a": 0,
+   "why": "After Garfield's assassination by a disappointed office-seeker."
+  },
+  {
+   "q": "Who wrote the Declaration of Independence?",
+   "o": [
+    "Thomas Jefferson",
+    "James Madison",
+    "George Washington",
+    "Alexander Hamilton"
+   ],
+   "a": 0,
+   "why": "Adopted 4 July 1776 — not part of the Constitution."
+  },
+  {
+   "q": "Which are the Federalist Papers?",
+   "o": [
+    "85 essays by Hamilton, Madison and Jay for ratification (1787–88)",
+    "the 27 amendments",
+    "the Constitution's seven Articles",
+    "the Bill of Rights"
+   ],
+   "a": 0,
+   "why": "Under the pen name 'Publius' — No. 10, 51, 78."
+  },
+  {
+   "q": "What is the 'elastic clause'?",
+   "o": [
+    "the necessary and proper clause of Article I",
+    "the supremacy clause",
+    "the 10th Amendment",
+    "the commerce clause"
+   ],
+   "a": 0,
+   "why": "It lets Congress make all laws 'necessary and proper' for its powers."
+  },
+  {
+   "q": "Who would be the first Black Speaker of the House if elected on 3 January 2027?",
+   "o": [
+    "Hakeem Jeffries",
+    "Jim Jordan",
+    "Chuck Schumer",
+    "Mike Johnson"
+   ],
+   "a": 0,
+   "why": "Nominated 251–11 after the Democratic midterm win; Johnson stepped down as Republican leader."
+  }
+ ],
+ "uk-music": [
+  {
+   "q": "Who composed the forty-part motet Spem in alium?",
+   "o": [
+    "Thomas Tallis",
+    "William Byrd",
+    "John Dowland",
+    "Thomas Morley"
+   ],
+   "a": 0,
+   "why": "Tallis, c. 1570, for forty separate voices."
+  },
+  {
+   "q": "Which Elizabethan composed the lute song 'Flow, my tears'?",
+   "o": [
+    "John Dowland",
+    "Thomas Campion",
+    "Orlando Gibbons",
+    "Henry Purcell"
+   ],
+   "a": 0,
+   "why": "Lachrimae, 1596; 'semper Dowland, semper dolens'."
+  },
+  {
+   "q": "Which work is the first English opera?",
+   "o": [
+    "Dido and Aeneas (Purcell)",
+    "The Fairy Queen",
+    "King Arthur",
+    "Venus and Adonis"
+   ],
+   "a": 0,
+   "why": "Purcell, c. 1689; the lament 'When I am laid in earth'."
+  },
+  {
+   "q": "Where is Henry Purcell buried?",
+   "o": [
+    "Westminster Abbey",
+    "St Paul's Cathedral",
+    "the Chapel Royal",
+    "Windsor Castle"
+   ],
+   "a": 0,
+   "why": "Died 1695, at 36."
+  },
+  {
+   "q": "Which Handel work is performed at every coronation since 1727?",
+   "o": [
+    "Zadok the Priest",
+    "Messiah",
+    "Water Music",
+    "Music for the Royal Fireworks"
+   ],
+   "a": 0,
+   "why": "Written for George II's coronation."
+  },
+  {
+   "q": "Where was Handel born?",
+   "o": [
+    "Halle, Germany",
+    "London",
+    "Dresden",
+    "Vienna"
+   ],
+   "a": 0,
+   "why": "1685, the same year as Bach; a British subject from 1727."
+  },
+  {
+   "q": "Who wrote the words of the Savoy operas?",
+   "o": [
+    "W. S. Gilbert",
+    "Arthur Sullivan",
+    "Richard D'Oyly Carte",
+    "W. S. Gilbert and Sullivan together"
+   ],
+   "a": 0,
+   "why": "Sullivan composed the music; D'Oyly Carte produced."
+  },
+  {
+   "q": "Which opera includes the song of the 'modern Major-General'?",
+   "o": [
+    "The Pirates of Penzance",
+    "H.M.S. Pinafore",
+    "The Mikado",
+    "Iolanthe"
+   ],
+   "a": 0,
+   "why": "'I am the very model of a modern Major-General'."
+  },
+  {
+   "q": "Where did the Proms begin in 1895?",
+   "o": [
+    "the Queen's Hall",
+    "the Royal Albert Hall",
+    "the Royal Festival Hall",
+    "Covent Garden"
+   ],
+   "a": 0,
+   "why": "Henry Wood's Promenade Concerts; the Royal Albert Hall from 1941."
+  },
+  {
+   "q": "Whose music is 'Land of Hope and Glory'?",
+   "o": [
+    "Edward Elgar's — the trio of Pomp and Circumstance No. 1",
+    "Arthur Sullivan's",
+    "Hubert Parry's",
+    "Thomas Arne's"
+   ],
+   "a": 0,
+   "why": "Words by A. C. Benson, 1902."
+  },
+  {
+   "q": "Which work contains 'Nimrod'?",
+   "o": [
+    "Elgar's Enigma Variations",
+    "Holst's The Planets",
+    "Vaughan Williams's The Lark Ascending",
+    "Britten's War Requiem"
+   ],
+   "a": 0,
+   "why": "1899 — variations on an enigma, each a portrait of a friend."
+  },
+  {
+   "q": "Which planet is missing from Holst's The Planets?",
+   "o": [
+    "Earth",
+    "Mars",
+    "Venus",
+    "Neptune"
+   ],
+   "a": 0,
+   "why": "Seven movements: Mars to Neptune."
+  },
+  {
+   "q": "Which work is a set of variations on a theme by Purcell?",
+   "o": [
+    "Britten's The Young Person's Guide to the Orchestra",
+    "Elgar's Enigma Variations",
+    "Holst's The Planets",
+    "Vaughan Williams's Fantasia"
+   ],
+   "a": 0,
+   "why": "1945, for the film Instruments of the Orchestra."
+  },
+  {
+   "q": "Which Britten work was written for the new Coventry Cathedral in 1962?",
+   "o": [
+    "the War Requiem",
+    "Peter Grimes",
+    "The Turn of the Screw",
+    "A Ceremony of Carols"
+   ],
+   "a": 0,
+   "why": "With the poems of Wilfred Owen."
+  },
+  {
+   "q": "Which composer founded the Aldeburgh Festival in 1948?",
+   "o": [
+    "Benjamin Britten",
+    "Edward Elgar",
+    "Ralph Vaughan Williams",
+    "Michael Tippett"
+   ],
+   "a": 0,
+   "why": "With Peter Pears in Suffolk."
+  },
+  {
+   "q": "Who composed 'The Lark Ascending' (1914)?",
+   "o": [
+    "Ralph Vaughan Williams",
+    "Gustav Holst",
+    "Edward Elgar",
+    "Frederick Delius"
+   ],
+   "a": 0,
+   "why": "A rhapsody for violin and orchestra."
+  },
+  {
+   "q": "Which hymn tune by Holst carries 'I Vow to Thee, My Country'?",
+   "o": [
+    "Thaxted, from Jupiter in The Planets",
+    "Sine Nomine",
+    "Down Ampney",
+    "Bunessan"
+   ],
+   "a": 0,
+   "why": "Cecil Spring Rice's words, 1921."
+  },
+  {
+   "q": "Which musical is based on Gaston Leroux's 1910 novel?",
+   "o": [
+    "The Phantom of the Opera",
+    "Cats",
+    "Evita",
+    "Les Misérables"
+   ],
+   "a": 0,
+   "why": "Lloyd Webber, 1986, Her Majesty's Theatre."
+  },
+  {
+   "q": "Who wrote the lyrics of Jesus Christ Superstar and Evita?",
+   "o": [
+    "Tim Rice",
+    "Cameron Mackintosh",
+    "Trevor Nunn",
+    "Don Black"
+   ],
+   "a": 0,
+   "why": "Lloyd Webber wrote the music."
+  },
+  {
+   "q": "Which Lloyd Webber musical is based on poems by T. S. Eliot?",
+   "o": [
+    "Cats",
+    "Starlight Express",
+    "Aspects of Love",
+    "Sunset Boulevard"
+   ],
+   "a": 0,
+   "why": "Old Possum's Book of Practical Cats; 'Memory'."
+  },
+  {
+   "q": "Which is the longest-running West End musical (since 1985)?",
+   "o": [
+    "Les Misérables",
+    "Cats",
+    "The Phantom of the Opera",
+    "Mamma Mia!"
+   ],
+   "a": 0,
+   "why": "Boublil and Schönberg's French work became a British institution."
+  },
+  {
+   "q": "Where did the Beatles come from, and when was their first single?",
+   "o": [
+    "Liverpool; 'Love Me Do', 5 October 1962",
+    "London; 'Love Me Do'",
+    "Liverpool; 'She Loves You' 1962",
+    "Manchester; 'Please Please Me'"
+   ],
+   "a": 0,
+   "why": "Formed from the Quarrymen; manager Brian Epstein, producer George Martin."
+  },
+  {
+   "q": "Which album has the famous zebra-crossing cover?",
+   "o": [
+    "Abbey Road",
+    "Sgt. Pepper's Lonely Hearts Club Band",
+    "Revolver",
+    "Let It Be"
+   ],
+   "a": 0,
+   "why": "1969 — the last album recorded, released before Let It Be."
+  },
+  {
+   "q": "Which band recorded The Dark Side of the Moon (1973)?",
+   "o": [
+    "Pink Floyd",
+    "Led Zeppelin",
+    "Queen",
+    "The Rolling Stones"
+   ],
+   "a": 0,
+   "why": "Formed in Cambridge, 1965 — one of the best-selling albums ever."
+  },
+  {
+   "q": "Who was the lead singer of Queen?",
+   "o": [
+    "Freddie Mercury",
+    "David Bowie",
+    "Roger Waters",
+    "Mick Jagger"
+   ],
+   "a": 0,
+   "why": "'Bohemian Rhapsody', 1975."
+  },
+  {
+   "q": "Which band led the punk explosion with 'God Save the Queen' (1977)?",
+   "o": [
+    "the Sex Pistols",
+    "the Clash",
+    "the Ramones",
+    "Blur"
+   ],
+   "a": 0,
+   "why": "Manager Malcolm McLaren; the King's Road shop SEX."
+  },
+  {
+   "q": "Which two bands fought the 1995 'Battle of Britpop'?",
+   "o": [
+    "Blur and Oasis",
+    "the Stone Roses and the Smiths",
+    "Pulp and Radiohead",
+    "Coldplay and Keane"
+   ],
+   "a": 0,
+   "why": "'Country House' v 'Wonderwall'."
+  },
+  {
+   "q": "Which girl group sang 'Wannabe' (1996)?",
+   "o": [
+    "the Spice Girls",
+    "All Saints",
+    "Eternal",
+    "Bananarama"
+   ],
+   "a": 0,
+   "why": "'Girl Power'; Geri Halliwell's Union Jack dress."
+  },
+  {
+   "q": "Which composer wrote 'Rule, Britannia!' (1740)?",
+   "o": [
+    "Thomas Arne",
+    "George Frideric Handel",
+    "Henry Purcell",
+    "Edward Elgar"
+   ],
+   "a": 0,
+   "why": "From the masque Alfred; words by James Thomson."
+  },
+  {
+   "q": "What is the oldest licensed theatre in continuous use in London?",
+   "o": [
+    "the Theatre Royal Drury Lane (1663)",
+    "the Old Vic",
+    "Her Majesty's Theatre",
+    "Shakespeare's Globe"
+   ],
+   "a": 0,
+   "why": "The first theatre on the site 1663."
+  },
+  {
+   "q": "Which composer wrote the music for the James Bond films' theme?",
+   "o": [
+    "John Barry",
+    "John Williams",
+    "Danny Elfman",
+    "Hans Zimmer"
+   ],
+   "a": 0,
+   "why": "Eleven Bond scores, five Oscars."
+  },
+  {
+   "q": "Which of these did Purcell NOT write?",
+   "o": [
+    "Messiah",
+    "Dido and Aeneas",
+    "The Fairy Queen",
+    "King Arthur"
+   ],
+   "a": 0,
+   "why": "Messiah is Handel's — Dublin, 1742."
+  }
+ ],
+ "usa-music": [
+  {
+   "q": "What was the Bay Psalm Book (1640)?",
+   "o": [
+    "the first book printed in British North America",
+    "the first American opera",
+    "the first shape-note tunebook",
+    "the first jazz record"
+   ],
+   "a": 0,
+   "why": "Cambridge, Massachusetts; music printed first in the 9th edition, 1698."
+  },
+  {
+   "q": "Who composed The New-England Psalm-Singer (1770)?",
+   "o": [
+    "William Billings",
+    "Lowell Mason",
+    "John Tufts",
+    "Justin Morgan"
+   ],
+   "a": 0,
+   "why": "The first tune-book by a single American composer; 'Chester'."
+  },
+  {
+   "q": "What is a 'fuguing tune'?",
+   "o": [
+    "a hymn tune with short imitative entries between voices",
+    "a march for a brass band",
+    "a twelve-bar blues",
+    "a shape-note page"
+   ],
+   "a": 0,
+   "why": "The signature form of the First New England School."
+  },
+  {
+   "q": "Who introduced music into the Boston public schools (1838)?",
+   "o": [
+    "Lowell Mason",
+    "William Billings",
+    "Stephen Foster",
+    "Horatio Parker"
+   ],
+   "a": 0,
+   "why": "The first such programme in the country."
+  },
+  {
+   "q": "Who wrote 'Oh! Susanna' and 'Camptown Races'?",
+   "o": [
+    "Stephen Foster",
+    "Stephen Sondheim",
+    "John Philip Sousa",
+    "George Gershwin"
+   ],
+   "a": 0,
+   "why": "The 'father of American music', 1848–1850."
+  },
+  {
+   "q": "What is the National March of the United States?",
+   "o": [
+    "'The Stars and Stripes Forever'",
+    "'The Star-Spangled Banner'",
+    "'Semper Fidelis'",
+    "'The Washington Post'"
+   ],
+   "a": 0,
+   "why": "Sousa, 1896; by an Act of Congress in 1987."
+  },
+  {
+   "q": "Who composed The Unanswered Question and Three Places in New England?",
+   "o": [
+    "Charles Ives",
+    "Aaron Copland",
+    "Leonard Bernstein",
+    "Samuel Barber"
+   ],
+   "a": 0,
+   "why": "The insurance executive who won the Pulitzer in 1947."
+  },
+  {
+   "q": "When and where did Rhapsody in Blue receive its premiere?",
+   "o": [
+    "12 February 1924, Aeolian Hall, New York",
+    "1928, Paris",
+    "1935, Boston",
+    "1957, Broadway"
+   ],
+   "a": 0,
+   "why": "Paul Whiteman's 'Experiment in Modern Music'; orchestrated by Ferde Grofé."
+  },
+  {
+   "q": "Which Gershwin opera contains 'Summertime'?",
+   "o": [
+    "Porgy and Bess",
+    "Of Thee I Sing",
+    "Girl Crazy",
+    "An American in Paris"
+   ],
+   "a": 0,
+   "why": "1935, after DuBose Heyward's novel; lyrics by Ira Gershwin."
+  },
+  {
+   "q": "Who composed West Side Story?",
+   "o": [
+    "Leonard Bernstein",
+    "George Gershwin",
+    "Stephen Sondheim alone",
+    "Aaron Copland"
+   ],
+   "a": 0,
+   "why": "1957 — lyrics Sondheim, book Laurents, choreography Robbins."
+  },
+  {
+   "q": "Which Bernstein work is based on Romeo and Juliet?",
+   "o": [
+    "West Side Story",
+    "On the Town",
+    "Candide",
+    "Mass"
+   ],
+   "a": 0,
+   "why": "The Jets and the Sharks on the West Side of Manhattan."
+  },
+  {
+   "q": "Which composer wrote 'Sleigh Ride' (1948), 'The Typewriter' and 'Blue Tango'?",
+   "o": [
+    "Leroy Anderson",
+    "Aaron Copland",
+    "John Williams",
+    "Philip Glass"
+   ],
+   "a": 0,
+   "why": "The master of the short orchestral piece."
+  },
+  {
+   "q": "Who composed 4′33″ (1952)?",
+   "o": [
+    "John Cage",
+    "Steve Reich",
+    "Philip Glass",
+    "Elliott Carter"
+   ],
+   "a": 0,
+   "why": "In 4 minutes 33 seconds the performer plays nothing; the ambient sound is the music."
+  },
+  {
+   "q": "Which composer is known for the prepared piano?",
+   "o": [
+    "John Cage",
+    "Henry Cowell",
+    "George Crumb",
+    "John Adams"
+   ],
+   "a": 0,
+   "why": "Sonatas and Interludes, 1948 — screws, bolts, rubber in the strings."
+  },
+  {
+   "q": "Which composer is NOT a minimalist?",
+   "o": [
+    "Elliott Carter",
+    "Philip Glass",
+    "Steve Reich",
+    "Terry Riley"
+   ],
+   "a": 0,
+   "why": "Carter was a rigorous modernist; Glass, Reich and Riley are minimalists."
+  },
+  {
+   "q": "Who composed the opera Einstein on the Beach (1976)?",
+   "o": [
+    "Philip Glass",
+    "John Adams",
+    "Steve Reich",
+    "John Cage"
+   ],
+   "a": 0,
+   "why": "With Robert Wilson; 'Koyaanisqatsi' (1982) followed."
+  },
+  {
+   "q": "Which British-born composer wrote the theme of 'The Simpsons' and the score of Tim Burton's Batman?",
+   "o": [
+    "Danny Elfman",
+    "John Williams",
+    "Bernard Herrmann",
+    "Henry Mancini"
+   ],
+   "a": 0,
+   "why": "Elfman — also the leader of Oingo Boingo."
+  },
+  {
+   "q": "Who composed Jaws, Star Wars and Schindler's List?",
+   "o": [
+    "John Williams",
+    "Danny Elfman",
+    "Bernard Herrmann",
+    "Hans Zimmer"
+   ],
+   "a": 0,
+   "why": "Five Academy Awards; 'Hedwig's Theme' for Harry Potter."
+  },
+  {
+   "q": "Who composed the score of Psycho (1960) — the shrieking strings?",
+   "o": [
+    "Bernard Herrmann",
+    "John Williams",
+    "Max Steiner",
+    "Elmer Bernstein"
+   ],
+   "a": 0,
+   "why": "Also Citizen Kane and Vertigo."
+  },
+  {
+   "q": "Which city is the birthplace of jazz?",
+   "o": [
+    "New Orleans",
+    "New York",
+    "Chicago",
+    "Kansas City"
+   ],
+   "a": 0,
+   "why": "Brass bands, ragtime and the blues met there around 1900."
+  },
+  {
+   "q": "Who is called the 'King of Ragtime'?",
+   "o": [
+    "Scott Joplin",
+    "W. C. Handy",
+    "Louis Armstrong",
+    "Duke Ellington"
+   ],
+   "a": 0,
+   "why": "'Maple Leaf Rag' 1899, 'The Entertainer' 1902."
+  },
+  {
+   "q": "Who is called the 'Father of the Blues'?",
+   "o": [
+    "W. C. Handy",
+    "Robert Johnson",
+    "Muddy Waters",
+    "B. B. King"
+   ],
+   "a": 0,
+   "why": "'Memphis Blues' 1912, 'St. Louis Blues' 1914."
+  },
+  {
+   "q": "Which album by Miles Davis (1959) is the best-selling jazz album ever?",
+   "o": [
+    "Kind of Blue",
+    "Bitches Brew",
+    "Birth of the Cool",
+    "A Love Supreme"
+   ],
+   "a": 0,
+   "why": "Modal jazz; 'A Love Supreme' (1964) is Coltrane's."
+  },
+  {
+   "q": "Which trumpeter was nicknamed 'Satchmo'?",
+   "o": [
+    "Louis Armstrong",
+    "Dizzy Gillespie",
+    "Miles Davis",
+    "Charlie Parker"
+   ],
+   "a": 0,
+   "why": "Hot Five, 'West End Blues' 1928, 'What a Wonderful World' 1967."
+  },
+  {
+   "q": "Who led the Cotton Club orchestra (1927–31)?",
+   "o": [
+    "Duke Ellington",
+    "Count Basie",
+    "Benny Goodman",
+    "Glenn Miller"
+   ],
+   "a": 0,
+   "why": "'Mood Indigo', 'It Don't Mean a Thing'."
+  },
+  {
+   "q": "Who was 'the King of Rock and Roll'?",
+   "o": [
+    "Elvis Presley",
+    "Chuck Berry",
+    "Buddy Holly",
+    "Little Richard"
+   ],
+   "a": 0,
+   "why": "Born Tupelo, 1935; Sun Records 1954; Graceland."
+  },
+  {
+   "q": "Which event is called 'the day the music died'?",
+   "o": [
+    "the plane crash of 3 February 1959 that killed Buddy Holly",
+    "the Beatles' split",
+    "Elvis's death",
+    "Woodstock"
+   ],
+   "a": 0,
+   "why": "Don McLean's 'American Pie' (1971)."
+  },
+  {
+   "q": "Which label was founded by Berry Gordy in Detroit in 1959?",
+   "o": [
+    "Motown",
+    "Sun Records",
+    "Stax",
+    "Atlantic"
+   ],
+   "a": 0,
+   "why": "'Hitsville U.S.A.' — the Supremes, the Temptations, Marvin Gaye, Stevie Wonder."
+  },
+  {
+   "q": "Who was the lead singer of the Doors?",
+   "o": [
+    "Jim Morrison",
+    "Joey Ramone",
+    "Ray Manzarek",
+    "John Densmore"
+   ],
+   "a": 0,
+   "why": "'Light My Fire' 1967; died in Paris, 1971, aged 27."
+  },
+  {
+   "q": "Where did the Ramones form, and what is their debut album's chant?",
+   "o": [
+    "Queens, New York; 'Hey! Ho! Let's Go!'",
+    "London; 'Anarchy in the U.K.'",
+    "Los Angeles; 'Light My Fire'",
+    "Detroit; 'Born to Run'"
+   ],
+   "a": 0,
+   "why": "Debut album 23 April 1976 — fourteen songs in under half an hour."
+  },
+  {
+   "q": "Who won the Nobel Prize in Literature in 2016?",
+   "o": [
+    "Bob Dylan",
+    "Kendrick Lamar",
+    "Toni Morrison",
+    "John le Carré"
+   ],
+   "a": 0,
+   "why": "The first musician to win it."
+  },
+  {
+   "q": "Which festival took place on a farm in Bethel, New York, in August 1969?",
+   "o": [
+    "Woodstock",
+    "Monterey Pop",
+    "Coachella",
+    "Newport Jazz"
+   ],
+   "a": 0,
+   "why": "About 400,000 people; Hendrix's 'Star-Spangled Banner'."
+  },
+  {
+   "q": "Who was awarded the Pulitzer Prize for music in 2018?",
+   "o": [
+    "Kendrick Lamar",
+    "John Adams",
+    "Philip Glass",
+    "Wynton Marsalis"
+   ],
+   "a": 0,
+   "why": "For 'DAMN.' — the first for a rapper."
+  }
+ ],
+ "uk-nations": [
+  {
+   "q": "What is the Scottish flag?",
+   "o": [
+    "the Saltire — a white diagonal cross on blue",
+    "a red dragon on green and white",
+    "a red cross on white",
+    "a white cross on red"
+   ],
+   "a": 0,
+   "why": "St Andrew's cross; St Andrew's Day 30 November."
+  },
+  {
+   "q": "Which is the highest mountain in Scotland?",
+   "o": [
+    "Ben Nevis, 1,345 m",
+    "Snowdon",
+    "Schiehallion",
+    "Cairn Gorm"
+   ],
+   "a": 0,
+   "why": "Also the highest in the UK."
+  },
+  {
+   "q": "What happens to the haggis at a Burns Night supper?",
+   "o": [
+    "it is piped in, addressed with Burns's poem and cut with a dirk",
+    "it is thrown into the sea",
+    "it is served cold as a dessert",
+    "it is buried in the garden"
+   ],
+   "a": 0,
+   "why": "25 January: the Address to a Haggis, the Selkirk Grace, the Immortal Memory."
+  },
+  {
+   "q": "What is the 'first-footing'?",
+   "o": [
+    "the first visitor of the year after midnight at Hogmanay, bringing coal or whisky",
+    "the first ceilidh of the season",
+    "the first whisky of the year",
+    "a Burns Night speech"
+   ],
+   "a": 0,
+   "why": "A dark-haired man is preferred for luck."
+  },
+  {
+   "q": "What happens at a Highland Gathering such as Braemar?",
+   "o": [
+    "tossing the caber, hammer throwing, piping and Highland dancing",
+    "the Scottish Parliament opens",
+    "a whisky auction",
+    "the Queen's Christmas broadcast"
+   ],
+   "a": 0,
+   "why": "The Royal Braemar Gathering, from 1832."
+  },
+  {
+   "q": "What is a ceilidh?",
+   "o": [
+    "an informal evening of music, song and dancing",
+    "a Highland castle",
+    "a bagpipe",
+    "a Scottish whisky measure"
+   ],
+   "a": 0,
+   "why": "Pronounced 'kay-lee'; from the Gaelic for a visit."
+  },
+  {
+   "q": "What is a sporran?",
+   "o": [
+    "the pouch worn with the kilt",
+    "the kilt itself",
+    "the knife in the sock",
+    "the tartan pattern"
+   ],
+   "a": 0,
+   "why": "'Skean dhu' is the knife; tartan is the pattern."
+  },
+  {
+   "q": "How much of the Scottish population lives in the central belt?",
+   "o": [
+    "about 80% between Edinburgh and Glasgow",
+    "about 20%",
+    "about half",
+    "about 40%"
+   ],
+   "a": 0,
+   "why": "A common exam number; the Highlands are sparsely peopled."
+  },
+  {
+   "q": "Which Parliament did the Act of Union 1707 dissolve?",
+   "o": [
+    "the Scottish Parliament — 45 Scottish MPs went to Westminster",
+    "the Irish Parliament",
+    "the Welsh Parliament",
+    "the English Parliament only"
+   ],
+   "a": 0,
+   "why": "It created the Kingdom of Great Britain."
+  },
+  {
+   "q": "Which battle of 1746 crushed the Jacobite rising?",
+   "o": [
+    "Culloden",
+    "Bannockburn",
+    "Stirling Bridge",
+    "Flodden"
+   ],
+   "a": 0,
+   "why": "16 April 1746, against Bonnie Prince Charlie's army."
+  },
+  {
+   "q": "Who wrote 'Auld Lang Syne'?",
+   "o": [
+    "Robert Burns (1788)",
+    "Walter Scott",
+    "Robert Louis Stevenson",
+    "James Thomson"
+   ],
+   "a": 0,
+   "why": "Sung everywhere at New Year."
+  },
+  {
+   "q": "What is the Welsh national flag?",
+   "o": [
+    "the Red Dragon on a green-and-white field",
+    "the Saltire",
+    "a red cross on white",
+    "a white cross on green"
+   ],
+   "a": 0,
+   "why": "Y Ddraig Goch; Wales is not part of the Union Jack."
+  },
+  {
+   "q": "What is the Welsh national Eisteddfod?",
+   "o": [
+    "an annual festival of poetry and music where the Chair and Crown are awarded",
+    "a week of sporting games",
+    "a parliament sitting",
+    "a choir contest only"
+   ],
+   "a": 0,
+   "why": "Held in early August, alternating north and south; the Gorsedd of Bards."
+  },
+  {
+   "q": "Who won the Chair at the 1917 National Eisteddfod, posthumously?",
+   "o": [
+    "Hedd Wyn — the poet Ellis Evans, killed at Passchendaele",
+    "Dylan Thomas",
+    "Iolo Morganwg",
+    "Owain Glyndŵr"
+   ],
+   "a": 0,
+   "why": "The 'black chair' of Birkenhead; the film Hedd Wyn (1992)."
+  },
+  {
+   "q": "When is St David's Day?",
+   "o": [
+    "1 March",
+    "17 March",
+    "30 November",
+    "23 April"
+   ],
+   "a": 0,
+   "why": "The leek and the daffodil; 'Gwnewch y pethau bychain'."
+  },
+  {
+   "q": "Who led the Welsh revolt of 1400–1415 and is called the last Welsh Prince of Wales?",
+   "o": [
+    "Owain Glyndŵr",
+    "Llywelyn the Great",
+    "Dafydd ap Llywelyn",
+    "Henry Tudor"
+   ],
+   "a": 0,
+   "why": "His rising began in 1400; he was never captured."
+  },
+  {
+   "q": "Where was the first recorded eisteddfod held in 1176?",
+   "o": [
+    "Cardigan Castle, under Lord Rhys",
+    "Caernarfon",
+    "Conwy",
+    "Bangor"
+   ],
+   "a": 0,
+   "why": "The tradition's origin is given as 1176."
+  },
+  {
+   "q": "What does 'Cymru' mean?",
+   "o": [
+    "Wales, in Welsh",
+    "Welsh language",
+    "dragon",
+    "parliament"
+   ],
+   "a": 0,
+   "why": "'Cymru am byth' — Wales for ever."
+  },
+  {
+   "q": "Who was the first nationalist First Minister of Northern Ireland, from February 2024?",
+   "o": [
+    "Michelle O'Neill (Sinn Féin)",
+    "Emma Little-Pengelly (DUP)",
+    "Arlene Foster (DUP)",
+    "Paul Givan (DUP)"
+   ],
+   "a": 0,
+   "why": "The DUP's Emma Little-Pengelly is deputy First Minister."
+  },
+  {
+   "q": "On what date was the Good Friday Agreement signed?",
+   "o": [
+    "10 April 1998",
+    "22 May 1998",
+    "1 July 1690",
+    "15 August 1998"
+   ],
+   "a": 0,
+   "why": "Ratified by referendum on 22 May 1998."
+  },
+  {
+   "q": "What was the result of the 1998 referendums?",
+   "o": [
+    "71% in Northern Ireland and 94% in the Republic",
+    "50.1% and 51%",
+    "99% and 99%",
+    "40% and 60%"
+   ],
+   "a": 0,
+   "why": "On the Agreement itself, 22 May 1998."
+  },
+  {
+   "q": "What is the 'consent principle'?",
+   "o": [
+    "Northern Ireland stays in the UK until a majority votes for a united Ireland",
+    "the British Parliament decides the border",
+    "the DUP holds a veto on everything",
+    "the Republic can annex the north"
+   ],
+   "a": 0,
+   "why": "A 'border poll' needs a majority."
+  },
+  {
+   "q": "Which body approved the Good Friday Agreement in 2023 to keep goods moving after Brexit?",
+   "o": [
+    "the Windsor Framework — green and red lanes",
+    "the Northern Ireland Protocol",
+    "the Stormont brake only",
+    "the Act of Union"
+   ],
+   "a": 0,
+   "why": "Agreed February 2023; the DUP returned to Stormont in 2024."
+  },
+  {
+   "q": "What is the Twelfth of July?",
+   "o": [
+    "the Orange Order parades marking the Battle of the Boyne (1690)",
+    "the Twelfth Night festival",
+    "the anniversary of the Agreement",
+    "the opening of the Assembly"
+   ],
+   "a": 0,
+   "why": "The 'marching season'; parades regulated by the Parades Commission."
+  },
+  {
+   "q": "What is the Giant's Causeway?",
+   "o": [
+    "about 40,000 basalt columns in County Antrim — UNESCO, 1986",
+    "a bridge in Belfast",
+    "a castle of the O'Neills",
+    "a lake in Fermanagh"
+   ],
+   "a": 0,
+   "why": "The legend of Finn McCool; 'the Eighth Wonder'."
+  },
+  {
+   "q": "What is Lough Neagh?",
+   "o": [
+    "the largest lake in the British Isles",
+    "the deepest lake in Britain",
+    "a sea inlet near Belfast",
+    "a river in Fermanagh"
+   ],
+   "a": 0,
+   "why": "In the centre of Northern Ireland, about 390 km²."
+  },
+  {
+   "q": "Where is St Patrick said to be buried?",
+   "o": [
+    "Downpatrick, County Down",
+    "Armagh",
+    "Derry",
+    "Belfast"
+   ],
+   "a": 0,
+   "why": "The patron saint of Ireland; 17 March."
+  },
+  {
+   "q": "What is the Red Hand of Ulster?",
+   "o": [
+    "the emblem on the Ulster banner — the O'Neill heraldry",
+    "a road sign",
+    "a badge of the police",
+    "the symbol of the Republic"
+   ],
+   "a": 0,
+   "why": "With the six-pointed star and the crown."
+  },
+  {
+   "q": "Which city's walls are the only complete walled city in Ireland?",
+   "o": [
+    "Derry/Londonderry",
+    "Belfast",
+    "Armagh",
+    "Enniskillen"
+   ],
+   "a": 0,
+   "why": "Built 1613–18; 'Free Derry Corner' on the Bogside."
+  },
+  {
+   "q": "Which of these places is in Wales?",
+   "o": [
+    "Snowdon",
+    "Ben Nevis",
+    "Scafell Pike",
+    "Slieve Donard"
+   ],
+   "a": 0,
+   "why": "Scafell Pike is England's, Slieve Donard Northern Ireland's."
+  },
+  {
+   "q": "What is the Severn?",
+   "o": [
+    "the longest river in the UK (354 km)",
+    "the largest lake in the UK",
+    "the highest mountain in Wales",
+    "the border river between Scotland and England"
+   ],
+   "a": 0,
+   "why": "Flows into the Bristol Channel; the Thames is next at 346 km."
+  },
+  {
+   "q": "Which UNESCO site is a Neolithic village on Orkney?",
+   "o": [
+    "Skara Brae",
+    "Hadrian's Wall",
+    "Stonehenge",
+    "Newgrange"
+   ],
+   "a": 0,
+   "why": "'Heart of Neolithic Orkney' — Skara Brae, Maeshowe, the Stones of Stenness, the Ring of Brodgar."
+  },
+  {
+   "q": "Which Welsh village is famous for its 58-letter name?",
+   "o": [
+    "Llanfairpwllgwyngyll…",
+    "Cwmystwyth",
+    "Portmeirion",
+    "Hay-on-Wye"
+   ],
+   "a": 0,
+   "why": "On Anglesey; the railway-station sign."
+  }
+ ],
+ "exam-lab": [
+  {
+   "q": "In Высшая проба 2025, 'hardtack' meant…",
+   "o": [
+    "a salty dry biscuit for sailors",
+    "a tax on fireplaces",
+    "a tool for making fire",
+    "a cart driver"
+   ],
+   "a": 0,
+   "why": "The navy sent ships' biscuits to the shelters — people sent them back."
+  },
+  {
+   "q": "In Высшая проба 2025, 'hearth tax' was based on…",
+   "o": [
+    "the number of fireplaces in a house",
+    "the number of windows",
+    "the size of the land",
+    "the number of cattle"
+   ],
+   "a": 0,
+   "why": "Two shillings per hearth a year, 1662–1689."
+  },
+  {
+   "q": "In Высшая проба 2025, 'strike-a-light' means…",
+   "o": [
+    "a metal instrument to make a spark for a fire",
+    "a fire brigade",
+    "a candle holder",
+    "a fire-insurance mark"
+   ],
+   "a": 0,
+   "why": "Steel struck on flint."
+  },
+  {
+   "q": "In Высшая проба 2025, 'alderman' was…",
+   "o": [
+    "a senior official and member of the City of London's council",
+    "a firefighter",
+    "a baker of the King",
+    "a fire-court judge"
+   ],
+   "a": 0,
+   "why": "The Court of Aldermen of the Square Mile."
+  },
+  {
+   "q": "Which two notions had NO description in the 2025 task?",
+   "o": [
+    "ember and looter",
+    "hardtack and ember",
+    "alderman and hearth tax",
+    "carterer and ember"
+   ],
+   "a": 0,
+   "why": "Seven notions, five descriptions, two left over."
+  },
+  {
+   "q": "When did the Great Fire of London begin?",
+   "o": [
+    "2 September 1666, in Pudding Lane",
+    "24 August 1610",
+    "5 November 1605",
+    "1 September 1665"
+   ],
+   "a": 0,
+   "why": "In Thomas Farriner's bakehouse; it burned until 6 September."
+  },
+  {
+   "q": "About how many people lost their homes in the Great Fire?",
+   "o": [
+    "about 100,000",
+    "about 10,000",
+    "about 500,000",
+    "about 1,200"
+   ],
+   "a": 0,
+   "why": "About a fifth of London's population; officially only 6 deaths were recorded."
+  },
+  {
+   "q": "What did Samuel Pepys famously bury in his garden?",
+   "o": [
+    "his Parmesan cheese",
+    "his gold coins",
+    "his diaries",
+    "his gin"
+   ],
+   "a": 0,
+   "why": "Along with his wine and his watch."
+  },
+  {
+   "q": "Which machine is Richard Arkwright's (1769)?",
+   "o": [
+    "the water frame",
+    "the spinning mule",
+    "the spinning jenny",
+    "the power loom"
+   ],
+   "a": 0,
+   "why": "The mule (Crompton, 1779) combined the jenny and the water frame."
+  },
+  {
+   "q": "Who built the assembly line of 1913?",
+   "o": [
+    "Henry Ford",
+    "James Watt",
+    "Eli Whitney",
+    "Samuel Crompton"
+   ],
+   "a": 0,
+   "why": "The Highland Park plant, the Model T."
+  },
+  {
+   "q": "What does 'tutelage' mean?",
+   "o": [
+    "instruction and guardianship — being under a tutor",
+    "a tax on wool",
+    "a type of ship",
+    "a medieval court"
+   ],
+   "a": 0,
+   "why": "A 'tutor' is a private teacher; 'tutorial' — the Oxford and Cambridge session."
+  },
+  {
+   "q": "Which invention was Samuel Crompton's (1779)?",
+   "o": [
+    "the spinning mule",
+    "the water frame",
+    "the steam engine",
+    "the cotton gin"
+   ],
+   "a": 0,
+   "why": "Jenny + water frame = mule."
+  },
+  {
+   "q": "In Высшая проба 2024, a 'burh' was…",
+   "o": [
+    "a fortified settlement built for protection from the Vikings",
+    "a Norman castle on a mound",
+    "the king's council",
+    "a knight's land"
+   ],
+   "a": 0,
+   "why": "Alfred's burhs; the word lives in '-bury'."
+  },
+  {
+   "q": "In Высшая проба 2024, the 'witan' was…",
+   "o": [
+    "the council of the Anglo-Saxon king",
+    "an Anglo-Saxon minstrel",
+    "a type of land-holding",
+    "a fortified town"
+   ],
+   "a": 0,
+   "why": "The 'wise men' — archbishops, bishops, ealdormen, thegns."
+  },
+  {
+   "q": "In Высшая проба 2024, a 'thane' was…",
+   "o": [
+    "an aristocrat who owned land and served the king",
+    "a peasant",
+    "a Norman baron",
+    "a priest"
+   ],
+   "a": 0,
+   "why": "Before it named a class, a military companion of the king."
+  },
+  {
+   "q": "In Высшая проба 2024, a 'gleeman' was…",
+   "o": [
+    "an Anglo-Saxon minstrel, the singer of the hall",
+    "a landowner",
+    "a council member",
+    "a fortified town"
+   ],
+   "a": 0,
+   "why": "The 'scop' is the poet; a gleeman the entertainer."
+  },
+  {
+   "q": "Which two notions had no description in the 2024 task?",
+   "o": [
+    "wedlock and gleeman",
+    "fiefdom and burh",
+    "thane and witan",
+    "principality and fiefdom"
+   ],
+   "a": 0,
+   "why": "Wedlock (the married state) and gleeman (the minstrel) were the distractors."
+  },
+  {
+   "q": "On what date was the Battle of Hastings?",
+   "o": [
+    "14 October 1066",
+    "25 December 1066",
+    "25 September 1066",
+    "5 January 1066"
+   ],
+   "a": 0,
+   "why": "Harold Godwinson was killed; William was crowned on Christmas Day."
+  },
+  {
+   "q": "What was the Domesday Book (1086)?",
+   "o": [
+    "the survey of land and wealth for taxation — 'the Great Survey'",
+    "the first English law code",
+    "the record of the Battle of Hastings",
+    "the first map of Britain"
+   ],
+   "a": 0,
+   "why": "It recorded who held what: 'there was no single hide... not set down'."
+  },
+  {
+   "q": "Why do we eat 'mutton' but farm 'sheep'?",
+   "o": [
+    "the living animal words are Old English; the meat words came with the French-speaking Normans",
+    "it is a dialect accident",
+    "the words come from Latin",
+    "the Normans bred the animals"
+   ],
+   "a": 0,
+   "why": "sheep/cow/pig/calf (OE) vs mutton/beef/pork/veal (French)."
+  },
+  {
+   "q": "In Высшая проба 2023, 'auxiliary' meant…",
+   "o": [
+    "a non-citizen soldier who got citizenship on discharge",
+    "a senator",
+    "a priest",
+    "a Roman knight"
+   ],
+   "a": 0,
+   "why": "The auxilia — archers, slingers, cavalry; the 'diploma militaria'."
+  },
+  {
+   "q": "In Высшая проба 2023, 'portent' meant…",
+   "o": [
+    "a natural occurrence read as a sign from the gods",
+    "a gate of Rome",
+    "a tax",
+    "a military standard"
+   ],
+   "a": 0,
+   "why": "signa oblativa and signa imperativa; the augurs and haruspices."
+  },
+  {
+   "q": "In Высшая проба 2023, 'equestrian' meant…",
+   "o": [
+    "a knight — of the class associated with cavalry service",
+    "a legionary",
+    "a plebeian",
+    "a priest"
+   ],
+   "a": 0,
+   "why": "The equites; 400,000 sesterces to qualify."
+  },
+  {
+   "q": "In Высшая проба 2023, 'Saturnalia' was…",
+   "o": [
+    "the Roman midwinter festival with gifts and role reversal",
+    "the Senate house",
+    "the army pay",
+    "the temple of Mars"
+   ],
+   "a": 0,
+   "why": "17–23 December; the ancestor of Christmas — 'Io Saturnalia'."
+  },
+  {
+   "q": "Which two notions had no description in the 2023 task?",
+   "o": [
+    "Pontiff and Saturnalia",
+    "Plebeian and Patrician",
+    "Auxiliary and Portent",
+    "Equestrian and Pontiff"
+   ],
+   "a": 0,
+   "why": "Seven notions, five definitions."
+  },
+  {
+   "q": "When did the Visigoths sack Rome, and when did the Western Empire end?",
+   "o": [
+    "410 and 476",
+    "476 and 410",
+    "A.D. 79 and 410",
+    "330 and 395"
+   ],
+   "a": 0,
+   "why": "Alaric's Salarian Gate, 24 August 410; Romulus Augustulus deposed 476."
+  },
+  {
+   "q": "Which city's 'SoHo' means 'South of Houston Street'?",
+   "o": [
+    "New York",
+    "London",
+    "Boston",
+    "Washington, DC"
+   ],
+   "a": 0,
+   "why": "The name was coined by the planner Chester Rapkin."
+  },
+  {
+   "q": "What is the London 'Mall' named after?",
+   "o": [
+    "pall-mall — the game played with a ball and a mallet",
+    "a shopping arcade",
+    "a royal palace",
+    "a market"
+   ],
+   "a": 0,
+   "why": "The 17th-century game gave the street its name; Washington's Mall is the National Mall."
+  },
+  {
+   "q": "Dickens's description of the Washington of his day is found in…",
+   "o": [
+    "Martin Chuzzlewit",
+    "Bleak House",
+    "American Notes",
+    "The Pickwick Papers"
+   ],
+   "a": 0,
+   "why": "The satire of 1843–44 after his 1842 tour; American Notes (1842) also mocked 'the City of Magnificent Distances'."
+  },
+  {
+   "q": "What is the Prime Meridian connected with?",
+   "o": [
+    "Greenwich, London",
+    "Greenwich Village, New York",
+    "the Mall, Washington",
+    "Boston"
+   ],
+   "a": 0,
+   "why": "The Royal Observatory — GMT, the Meridian Conference of 1884."
+  },
+  {
+   "q": "Which character is the orphan who plays 'the glad game'?",
+   "o": [
+    "Pollyanna",
+    "Matilda",
+    "Becky Sharp",
+    "Alice"
+   ],
+   "a": 0,
+   "why": "Eleanor H. Porter, 1913."
+  },
+  {
+   "q": "Who wrote the novel Martin Eden (1909)?",
+   "o": [
+    "Jack London",
+    "Mark Twain",
+    "F. Scott Fitzgerald",
+    "Charles Dickens"
+   ],
+   "a": 0,
+   "why": "The self-taught sailor who becomes a disappointed writer."
+  },
+  {
+   "q": "Which character is the greedy schoolboy of Greyfriars School?",
+   "o": [
+    "Billy Bunter",
+    "Tom Sawyer",
+    "Scrooge",
+    "Peter Pan"
+   ],
+   "a": 0,
+   "why": "Frank Richards, the Magnet — specs, tuck, 'I say, you fellows!'."
+  },
+  {
+   "q": "Who is Gatsby's creator?",
+   "o": [
+    "F. Scott Fitzgerald",
+    "Mark Twain",
+    "Jack London",
+    "Roald Dahl"
+   ],
+   "a": 0,
+   "why": "1925 — the mysterious millionaire, the green light, 'old sport'."
+  },
+  {
+   "q": "Which character is the clever, amoral heroine of 'a novel without a hero'?",
+   "o": [
+    "Becky Sharp",
+    "Matilda",
+    "Pollyanna",
+    "Jane Eyre"
+   ],
+   "a": 0,
+   "why": "Thackeray, Vanity Fair, 1847–48."
+  }
+ ]
+}

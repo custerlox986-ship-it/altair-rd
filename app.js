@@ -5,8 +5,9 @@
   const app = () => document.getElementById('app');
 
   const GROUPS = {
-    usa:    { title: 'USA',    icon: '🇺🇸', cls: 'usa',   desc: 'Geography, history, literature, science, people, education and culture.' },
-    uk:     { title: 'UK',     icon: '🇬🇧', cls: 'uk',    desc: 'Geography, history, literature, science, people, culture, education and economy.' },
+    usa:    { title: 'USA',    icon: '🇺🇸', cls: 'usa',   desc: 'Geography, history, literature, science, people, education, culture, government and music.' },
+    uk:     { title: 'UK',     icon: '🇬🇧', cls: 'uk',    desc: 'Geography, history, literature, science, people, culture, education, economy, government, music and the nations.' },
+    exam:   { title: 'Exam lab', icon: '🎯', cls: 'exam',  desc: 'Real olympiad papers solved: notions from Высшая проба, twin toponyms, characters.' },
     idioms: { title: 'Idioms', icon: '🗯️', cls: 'idiom', desc: 'Idioms by theme, proverbs and their Russian equivalents.' }
   };
 
@@ -123,7 +124,7 @@
         '<div class="hero-emblem">' + emblem() + '</div>' +
         '<span class="tag">Olympiad prep · ВсОШ & перечневые</span>' +
         '<h1>Country Studies for Olympiads</h1>' +
-        '<p>Everything an olympiad needs about the USA and the UK — plus idioms by theme. Every chapter is a full page; every topic has a test.</p>' +
+        '<p>Everything an olympiad needs about the USA and the UK — plus an Exam lab that solves real Высшая проба and ВсОШ papers, and idioms by theme. Every chapter is a full page; every topic has a test.</p>' +
       '</div>' +
       '<div class="menu-cards">' +
         Object.keys(GROUPS).map(g => {
@@ -133,13 +134,13 @@
             '<div class="mc-ico">' + m.icon + '</div>' +
             '<div class="mc-body"><div class="mc-title">' + m.title + '</div>' +
             '<div class="mc-desc">' + m.desc + '</div>' +
-            '<div class="mc-meta">' + n + ' topics</div></div>' +
+            '<div class="mc-meta">' + n + (n === 1 ? ' topic' : ' topics') + '</div></div>' +
             '<span class="mc-arrow">›</span>' +
           '</button>';
         }).join('') +
       '</div>' +
       '<p class="note">' + Object.keys(DATA).length + ' topics · ' + totalBlocks + ' chapter pages · ' + totalQ +
-      ' test questions · ' + totalMq + ' in-chapter questions. Compiled from the ЦПМ country-studies syllabus (2023), Upwego and olympiad papers.</p>';
+      ' test questions · ' + totalMq + ' in-chapter questions. Compiled from the ЦПМ country-studies syllabus (2023) and real olympiad papers (ВсОШ, Высшая проба, ЧелГУ).</p>';
     v.querySelectorAll('[data-g]').forEach(b => {
       b.onclick = () => go('#/g/' + b.getAttribute('data-g'));
     });
