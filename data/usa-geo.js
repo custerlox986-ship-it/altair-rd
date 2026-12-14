@@ -12,7 +12,7 @@ window.DATA["usa-geo"] = {
    "p": [
     "The United States of America is a federal republic of 50 states plus the District of Columbia, where the capital, Washington, is located. DC is not a state: it has no senators and no vote in Congress, only a non-voting delegate in the House. Its full name, the District of Columbia, refers to Christopher Columbus, a fact that appears in culture tests.",
     "Forty-eight states form one continuous block between Canada and Mexico and are called \"the contiguous states\" or \"the lower 48\". Alaska and Hawaii are outside it: Alaska was bought from Russia in 1867 for $7.2 million and Hawaii was annexed in 1898 and became a state in 1959. The two are the only states not connected by road to the rest, and the only two that are not in the contiguous block — an exam favourite.",
-    "The numbers: about 9.8 million square kilometres, the third or fourth largest country in the world depending on how inland water is counted; population about 335 million (the 2020 census recorded 331.4 million). Six time zones: Eastern, Central, Mountain, Pacific, Alaska and Hawaii-Aleutian. Three coastlines: the Atlantic, the Pacific and the Arctic, plus the Gulf of Mexico in the south-east."
+    "The numbers: about 9.8 million square kilometres, the third or fourth largest country in the world depending on how inland water is counted; population about 341.8 million (the Census Bureau estimate for 1 July 2025; the 2020 census recorded 331.4 million). Six time zones: Eastern, Central, Mountain, Pacific, Alaska and Hawaii-Aleutian. Three coastlines: the Atlantic, the Pacific and the Arctic, plus the Gulf of Mexico in the south-east."
    ],
    "f": [
     "50 states + the District of Columbia (not a state, no vote in Congress)",
@@ -20,7 +20,7 @@ window.DATA["usa-geo"] = {
     "Alaska was bought from Russia in 1867 for $7.2 million",
     "Hawaii was annexed in 1898 and became the 50th state in 1959",
     "Area about 9.8 million km² — 3rd or 4th largest in the world",
-    "Population about 335 million; the 2020 census: 331.4 million",
+    "Population about 341.8 million (2025 estimate); the 2020 census: 331.4 million",
     "Six time zones: Eastern, Central, Mountain, Pacific, Alaska, Hawaii",
     "Coastlines on the Atlantic, the Pacific and the Arctic, plus the Gulf of Mexico",
     "Borders only two countries: Canada in the north, Mexico in the south",
@@ -61,7 +61,7 @@ window.DATA["usa-geo"] = {
    "d": [
     "The three-tier structure of American government explains almost every number in this chapter. The Constitution of 1787 lists exactly which powers belong to the federal government — war, treaties, currency, post offices, the census, interstate trade — and the Tenth Amendment says that everything else is left to the states. So the federal capital is a special district, not a state, while each state has its own capital, its own constitution, its own supreme court and its own criminal law; a marriage licence or a car registration belongs to the state, a passport or an income-tax return to Washington. The census that decides the number of seats in the House of Representatives is taken every ten years, most recently in 2020.",
     "The geography of names is full of traps that reappear every year in olympiad papers. The country's full legal name is 'the United States of America', abbreviated USA or US; 'America' is the informal short form and also the name of two continents, which is why a careful candidate writes 'the USA' in a formal essay. There is a District of Columbia and there is a state of Washington on the Pacific coast, 4,000 km away, named after the same first president; there are also 112 towns and cities called Washington. Alaska is the largest state by area but is 48th by population, Hawaii is the only state entirely made of islands, and Rhode Island is the smallest state although its full name — the State of Rhode Island and Providence Plantations — is the longest.",
-    "The numbers that examiners expect are worth learning as a set: 50 states, 48 of them contiguous; about 9.8 million square kilometres of land, the third or fourth largest country in the world depending on whether water is counted; about 335 million people, the third largest population after India and China; 13 stripes and 50 stars on the flag, one star per state. The original thirteen colonies became the original thirteen states, from Delaware in 1787 to Rhode Island in 1790, and the newest two are Alaska and Hawaii, both admitted in 1959 — that is why the flag carried only 48 stars in the Second World War."
+    "The numbers that examiners expect are worth learning as a set: 50 states, 48 of them contiguous; about 9.8 million square kilometres of land, the third or fourth largest country in the world depending on whether water is counted; about 341.8 million people (2025 estimate), the third largest population after India and China; 13 stripes and 50 stars on the flag, one star per state. The original thirteen colonies became the original thirteen states, from Delaware in 1787 to Rhode Island in 1790, and the newest two are Alaska and Hawaii, both admitted in 1959 — that is why the flag carried only 48 stars in the Second World War."
    ]
   },
   {

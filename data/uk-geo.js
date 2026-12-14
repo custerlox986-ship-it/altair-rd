@@ -12,7 +12,7 @@ window.DATA["uk-geo"] = {
    "p": [
     "The United Kingdom of Great Britain and Northern Ireland is a sovereign state made of four parts: England, Scotland, Wales and Northern Ireland. Its capital is London. Great Britain is the largest island of the group and contains England, Scotland and Wales — but not Northern Ireland. The British Isles is the geographical name for the whole group of islands, including the Republic of Ireland, the Isle of Man and the Channel Islands, which are not part of the UK.",
     "The Republic of Ireland (Eire) is an independent country since 1949; it shares a land border with Northern Ireland. The Isle of Man and the Channel Islands are Crown Dependencies: they belong to the Crown but are not part of the UK and are not in the EU. The Commonwealth of Nations is a voluntary association of 56 countries, most of them former British colonies — the UK is one member among many, not the owner of the others.",
-    "The exam trap is always the same: England is one of four \"home nations\" and not a synonym for the country. A correct sentence says \"the UK has a population of about 67 million\"; an incorrect one says \"England has a population of 67 million\". British people are sensitive about this, and so are examiners — a country-studies essay that confuses the two loses points immediately."
+    "The exam trap is always the same: England is one of four \"home nations\" and not a synonym for the country. A correct sentence says \"the UK has a population of about 69.5 million\"; an incorrect one says \"England has a population of 69.5 million\". British people are sensitive about this, and so are examiners — a country-studies essay that confuses the two loses points immediately."
    ],
    "f": [
     "The UK = England + Scotland + Wales + Northern Ireland; capital London",
@@ -69,13 +69,13 @@ window.DATA["uk-geo"] = {
   {
    "h": "Numbers, borders and travel links",
    "p": [
-    "The UK covers about 244,000 square kilometres — smaller than most people expect, roughly the size of Oregon. The population is about 67 million, and about 84% of it lives in England. The only land border is with the Republic of Ireland, about 499 km long. Everything else is coast: the islands have no land connection to the continent.",
+    "The UK covers about 244,000 square kilometres — smaller than most people expect, roughly the size of Oregon. The population is about 69.5 million (ONS, mid-2025), and about 84.5% of it lives in England. The only land border is with the Republic of Ireland, about 499 km long. Everything else is coast: the islands have no land connection to the continent.",
     "The English Channel separates Britain from France; the narrowest point is the Strait of Dover (33 km). The Channel Tunnel (\"the Chunnel\"), opened in 1994, carries trains between Folkestone and Calais. The Irish Sea separates Great Britain from Ireland, and the North Sea lies between Britain and Scandinavia.",
     "The physical records: Ben Nevis in Scotland (1,345 m) is the highest peak — \"ben\" is Gaelic for mountain; the longest river is the Severn (354 km), and the most famous the Thames (346 km), which flows through London; the largest lake is Lough Neagh in Northern Ireland, and the largest in Great Britain is Loch Lomond; the deepest is Loch Morar. The Prime Meridian, 0° longitude, passes through Greenwich in London."
    ],
    "f": [
-    "Area about 244,000 km²; population about 67 million",
-    "84% of the population lives in England",
+    "Area about 244,000 km²; population about 69.5 million (mid-2025)",
+    "84.5% of the population lives in England",
     "Only land border: the Republic of Ireland, about 499 km",
     "The English Channel; the Strait of Dover is 33 km at its narrowest",
     "The Channel Tunnel (the Chunnel), 1994, Folkestone — Calais",
@@ -85,7 +85,7 @@ window.DATA["uk-geo"] = {
     "Largest lake: Lough Neagh; deepest: Loch Morar",
     "The Prime Meridian (0°) passes through Greenwich, London",
     "Area: 243,610 km² — England 53%, Scotland 32%, Wales 8.5%, NI 5.5%",
-    "Population about 68 million — England 84%; London about 9 million",
+    "Population about 69.5 million (mid-2025) — England 84.5%; London about 9 million",
     "Land's End to John o' Groats about 1,400 km by road; about 500 km across",
     "Ben Nevis 1,345 m; the Fens the lowest point; the Cairngorm plateau",
     "Longest river: the Severn (354 km), the Thames (346 km)",
@@ -113,7 +113,7 @@ window.DATA["uk-geo"] = {
     }
    ],
    "d": [
-    "The numbers in detail: area 243,610 km² (about 94,000 square miles), of which England 130,279 km² (53.4 per cent), Scotland 77,933 km² (32.4 per cent), Wales 20,779 km² (8.5 per cent) and Northern Ireland 14,130 km² (5.5 per cent). Coastline: about 17,820 km with the islands. Population about 68 million (England about 57 million, 84 per cent; Scotland 5.5 million; Wales 3.1 million; Northern Ireland 1.9 million); the population of London about 9 million, and of the 'Greater South East' about 16 million. The island of Great Britain is about 960 km long from Land's End to John o' Groats (about 1,400 km by road — the classic charity walk) and about 500 km across at its widest. The lowest point is the Fens of East Anglia (about −4 m at Holme Fen); the highest is Ben Nevis, 1,345 m (Scotland, 1883 m before the 2016 re-survey — now 1,345 m exactly by Ordnance Survey measurement); the longest river is the Severn (354 km), then the Thames (346 km); the largest lake by area is Lough Neagh in Northern Ireland (about 392 km²), and the longest lake is Lough Neagh too, while the deepest is Loch Morar in Scotland (310 m).",
+    "The numbers in detail: area 243,610 km² (about 94,000 square miles), of which England 130,279 km² (53.4 per cent), Scotland 77,933 km² (32.4 per cent), Wales 20,779 km² (8.5 per cent) and Northern Ireland 14,130 km² (5.5 per cent). Coastline: about 17,820 km with the islands. Population about 69.5 million at mid-2025 (ONS) — England 58.8 million, 84.5 per cent; Scotland 5.5 million; Wales 3.2 million; Northern Ireland 1.9 million; the population of London about 9 million, and of the 'Greater South East' about 16 million. The island of Great Britain is about 960 km long from Land's End to John o' Groats (about 1,400 km by road — the classic charity walk) and about 500 km across at its widest. The lowest point is the Fens of East Anglia (about −4 m at Holme Fen); the highest is Ben Nevis, 1,345 m (Scotland, 1883 m before the 2016 re-survey — now 1,345 m exactly by Ordnance Survey measurement); the longest river is the Severn (354 km), then the Thames (346 km); the largest lake by area is Lough Neagh in Northern Ireland (about 392 km²), and the longest lake is Lough Neagh too, while the deepest is Loch Morar in Scotland (310 m).",
     "The borders: the only land border between the UK and another state is the 499 km between Northern Ireland and the Republic of Ireland (the 'Irish border' — and after Brexit, the 'backstop' and the Northern Ireland Protocol, a dispute of its own); the borders inside the UK are the Welsh–English border (about 260 km, the line of Offa's Dyke) and the Scottish–English border (about 154 km from Marshall Meadows Bay to the Solway Firth). The cross-Channel links: the Channel Tunnel ('the Chunnel'), 50.5 km long with 37.9 km under the sea, opened 6 May 1994, carrying the Eurostar trains and the Le Shuttle car trains; the ferry ports — Dover–Calais (33 km, the shortest crossing at about 90 minutes), Portsmouth, Southampton, Hull, Harwich, Holyhead (to Dublin), Stranraer/Cairnryan, Larne; the Eurostar journey from London to Paris is about 2 h 15 min, to Brussels about 2 hours.",
     "The extremes and records for the quiz: the northernmost point of the UK is Out Stack in Shetland; the southernmost is the Isles of Scilly; the westernmost is Rockall (annexed in 1955 — a rock 25 m high, about 300 km into the Atlantic); the easternmost is Lowestoft Ness in Suffolk; the highest road is the Cairnwell Pass in Scotland (about 665 m); the highest village is Flash in Staffordshire (the highest 'village' at 463 m); the smallest county is Rutland (back to a county in 1997); the largest county by area is North Yorkshire, and the largest 'county' is Inverness-shire historically; the 'centre of the island' is at Dunsop Bridge in Lancashire (marked by a plaque and a telephone box); and the Ordnance Survey, founded 1791, maps the country at 'OS Landranger 1:50,000' scale."
    ]
@@ -555,14 +555,14 @@ window.DATA["uk-geo"] = {
    "f": [
     "Most tested: the UK vs Great Britain vs England; the four nations and their saints",
     "Second most tested: the Union Jack and Wales; London landmarks",
-    "Numbers: 244,000 km²; 67 million; Ben Nevis 1,345 m; the Severn 354 km",
+    "Numbers: 244,000 km²; 69.5 million; Ben Nevis 1,345 m; the Severn 354 km",
     "Cities: Edinburgh, Glasgow, Cardiff, Belfast, Manchester, Liverpool, Oxford, Cambridge",
     "Empire dates: 1776–83, 1920, 1947, 1960, 1997",
     "Trap: Tower Bridge ≠ London Bridge; Big Ben is the bell",
     "Trap: the Republic of Ireland is not in the UK or the Commonwealth",
     "Definitions: GB, the UK, the British Isles, the Commonwealth; England ≠ Britain",
     "Four capitals, four saints, four flags, four emblems; three languages — English, Welsh, Gaelic",
-    "Numbers: 243,610 km²; 68 million; London 9 million; Ben Nevis 1,345 m; Severn 354 km; Thames 346 km",
+    "Numbers: 243,610 km²; 69.5 million; London 9 million; Ben Nevis 1,345 m; Severn 354 km; Thames 346 km",
     "Traps: Ben Nevis is in Scotland; the Severn is the longest; the Isle of Man is not the UK",
     "Traps: Scotland's flag is the Saltire; the UK has no written constitution; driving on the left",
     "The UK joined the EEC in 1973, left on 31 January 2020",
@@ -597,7 +597,7 @@ window.DATA["uk-geo"] = {
     }
    ],
    "d": [
-    "The olympiad chapter is a set of drills. The definitions: Great Britain, the United Kingdom, the British Isles, the Commonwealth; the difference between England and Britain; the four capitals (London, Edinburgh, Cardiff, Belfast); the patron saints and their days; the flags' names (the Union Flag, the Saltire, Y Ddraig Goch, the Cross of St George, the Ulster Banner); the emblems (rose, thistle, leek/daffodil, shamrock); the anthem names. The number drill: area 243,610 km²; population about 68 million; four nations' shares 53/32/8.5/5.5; London about 9 million; Ben Nevis 1,345 m; the Severn 354 km, the Thames 346 km; the Channel Tunnel 50.5 km; the M25 188 km; the Isle of Wight 380 km².",
+    "The olympiad chapter is a set of drills. The definitions: Great Britain, the United Kingdom, the British Isles, the Commonwealth; the difference between England and Britain; the four capitals (London, Edinburgh, Cardiff, Belfast); the patron saints and their days; the flags' names (the Union Flag, the Saltire, Y Ddraig Goch, the Cross of St George, the Ulster Banner); the emblems (rose, thistle, leek/daffodil, shamrock); the anthem names. The number drill: area 243,610 km²; population about 69.5 million; four nations' shares 53/32/8.5/5.5; London about 9 million; Ben Nevis 1,345 m; the Severn 354 km, the Thames 346 km; the Channel Tunnel 50.5 km; the M25 188 km; the Isle of Wight 380 km².",
     "The 'odd one out' and 'true or false' types: the highest mountain is in Wales (false — Scotland); the longest river is the Thames (false — the Severn); Northern Ireland shares a border with the Republic (true); the Isle of Man is part of the United Kingdom (false — a Crown Dependency); the Channel Islands are part of the UK (false); Scotland's flag is the Union Jack (false — the Saltire); London is in the south-east of England (true); England is the largest nation by area (true); snow can fall in June (true — it has in the Highlands); the UK has no written constitution (true); the UK drives on the right (false); the UK uses the pound sterling (true), and the '£' sign; the UK joined the EEC in 1973 and left in 2020 (true); the UK is a monarchy and a parliamentary democracy (true).",
     "The writing tasks: 'The four nations: one country, four identities' (the facts: the four capitals, four flags, four saints, three languages — English, Welsh, Gaelic — and the devolved parliaments); 'The British coastline and its seas' (island geography, the Gulf Stream, the ports); 'Why the British talk about the weather' (the maritime climate: changeable, mild, wet, with the figures); 'London: capital of the world?' (9 million, 300 languages, 32 boroughs, the financial City, the 2012 Olympics); 'The Commonwealth: what is left of the Empire?' (56 states, the Royal Commonwealth, the debate about the past). The map task: place the ten cities — London, Birmingham, Manchester, Liverpool, Leeds, Newcastle, Glasgow, Edinburgh, Cardiff, Belfast — and the seven rivers."
    ]

@@ -1,11 +1,13 @@
-const CACHE = 'altair-rd-v7';
-const IMG_CACHE = 'altair-rd-img-v7';
+const CACHE = 'altair-rd-v8';
+const IMG_CACHE = 'altair-rd-img-v8';
 const ASSETS = [
   './', './index.html', './styles.css', './app.js', './manifest.json',
   './data/usa-geo.js', './data/usa-hist.js', './data/usa-lit.js', './data/usa-sci.js',
-  './data/usa-people.js', './data/usa-education.js', './data/usa-culture.js', './data/usa-gov.js', './data/usa-music.js', './data/exam-lab.js',
+  './data/usa-people.js', './data/usa-education.js', './data/usa-culture.js', './data/usa-gov.js', './data/usa-music.js',
+  './data/usa-soc.js', './data/usa-econ.js', './data/exam-lab.js',
   './data/uk-geo.js', './data/uk-hist.js', './data/uk-lit.js', './data/uk-sci.js',
   './data/uk-people.js', './data/uk-culture.js', './data/uk-education.js', './data/uk-economy.js', './data/uk-gov.js', './data/uk-music.js', './data/uk-nations.js',
+  './data/uk-lang.js', './data/uk-soc.js', './data/uk-media.js', './data/uk-arts.js', './data/uk-world.js',
   './data/idioms-1.js', './data/idioms-2.js', './data/idioms-3.js', './data/idioms-4.js',
   './data/idioms-5.js', './data/idioms-6.js', './data/idioms-7.js', './data/idioms-8.js',
   './data/idioms-9.js', './data/idioms-10.js', './data/idioms-11.js'

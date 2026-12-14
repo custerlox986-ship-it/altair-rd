@@ -1,0 +1,184 @@
+{
+ "key": "uk-world",
+ "group": "uk",
+ "order": 16,
+ "title": "Empire, Commonwealth & world role",
+ "icon": "🌍",
+ "desc": "The British Empire and its legacy, the Commonwealth, the 'special relationship', the UN, NATO, the EU and Brexit, defence and the nuclear deterrent.",
+ "intro": "O'Driscoll's «Britain» has chapters on International relations and on the Commonwealth; the «Высшая проба» themes include 'world civilisations' and the English-speaking world; and every ВсОШ paper has a foreign-policy question ('the special relationship', the Commonwealth, the UN Security Council, NATO, Brexit). This topic tells the story from the Empire to the present: how Britain became the largest empire in history, how it left, what the Commonwealth is today, and where Britain stands in the world now.",
+ "blocks": [
+  {
+   "h": "The Empire: how Britain ruled a quarter of the world",
+   "p": [
+    "At its height (about 1920–22, after the First World War) the British Empire covered about a quarter of the world's land surface and ruled about a quarter of its people — some 450–460 million people, 'the empire on which the sun never sets'. It began with the overseas colonies of the 17th century: Jamestown, Virginia (1607), the 'plantation of Ulster' (1609–), the Mayflower Pilgrims at Plymouth, Massachusetts (1620), and the sugar islands — Barbados (1627), Jamaica (1655, taken from Spain). The East India Company (chartered 1600) became a state within a state in India: after the Battle of Plassey (1757, Robert Clive) it ruled Bengal and then most of the subcontinent, until the Indian Rebellion of 1857 led to the Government of India Act 1858 and the Company's abolition: India became the 'British Raj' under the Crown, proclaimed in 1877 when Victoria became Empress of India.",
+    "The map of empire: the 'white dominions' — Canada (the British North America Act 1867, Confederation), Australia (Federation 1901), New Zealand (1840, the Treaty of Waitangi), South Africa (the Union 1910) — which became self-governing; the Crown colonies (India, the West Indies, Hong Kong 1841, Singapore 1819, Ceylon, Burma, Malta, Gibraltar); the protectorates and mandates (Egypt 1882, Sudan, Kenya, Uganda, Nigeria, Palestine and Iraq after 1918 as League of Nations mandates); the 'settler colonies' in Africa (Rhodesia, named after Cecil Rhodes; the Cape Colony). The Scramble for Africa (1884–85, the Berlin Conference) gave Britain the 'Cape to Cairo' dream (Rhodes), the Suez Canal (opened 1869; bought by Disraeli 1875 — 'the lifeline to India'), the Boer War (1899–1902, the first 'total war' of the century, and the origin of the concentration camp), and after 1918 the greatest territorial extent: Britain also held the mandates of Palestine, Mesopotamia (Iraq), Tanganyika and parts of Cameroon and Togo.",
+    "The turning point: the Second World War left Britain victorious but bankrupt — the Lend-Lease debt, the 1945 loan from the USA, the end of the imperial economy. The great decolonisation: India and Pakistan independent in August 1947 (the Partition; Mountbatten the last viceroy; Gandhi's assassination in January 1948); Ireland — the Irish Free State in 1922 (the Anglo-Irish Treaty), the Republic in 1949; Burma 1948; Ceylon 1948; Ghana 1957 (the first of the new African states 'the wind of change'); Suez 1956 (the Suez Crisis — Britain, France and Israel invaded Egypt after Nasser nationalised the canal; the USA and the USSR forced a withdrawal: the moment the empire's era ended); Harold Macmillan's 'wind of change' speech to the South African Parliament (3 February 1960); Nigeria 1960; the 'Year of Africa' 1960 (17 colonies independent); Kenya 1963; Malaysia 1963; Rhodesia's UDI (1965) and Zimbabwe 1980; the 'East of Suez' withdrawal (1967–71); Hong Kong returned to China on 1 July 1997 ('the handover'), the last great colony; the Falklands War 1982 (Argentina's invasion of 2 April, the British task force, the surrender on 14 June)."
+   ],
+   "d": [
+    "Empire names and dates: Jamestown 1607; the Mayflower 1620; Barbados 1627; Jamaica 1655; the East India Company 1600; Plassey 1757 (Clive); the 1857 Rebellion and the Government of India Act 1858; Victoria Empress of India 1877; the Suez Canal 1869; the Berlin Conference 1884–85; the Boer War 1899–1902; the Union of South Africa 1910; the Statute of Westminster 1931 (the dominions 'autonomous communities within the British Empire' — the foundation of the Commonwealth); the British Commonwealth of Nations named at the 1926 Imperial Conference (Lord Balfour's declaration — 'equal in status'); India's independence 1947; the Irish Free State 1922; Pakistan 1947; Burma and Ceylon 1948; Ghana 1957; the Suez Crisis 1956; the 'wind of change' 1960; Nigeria 1960; Kenya 1963; Hong Kong 1997; the Falklands 1982.",
+    "The vocabulary of empire: 'colony', 'Crown colony', 'dominion', 'protectorate', 'mandate', 'dependency', 'commonwealth', 'the Raj' (Hindi 'rule'), 'viceroy' (the Crown's representative in India), 'the Governor-General', 'the colonial service', 'mercantilism', 'the Navigation Acts' (1651 — the trade must be carried on English ships), 'the Middle Passage' (the slave trade's Atlantic crossing), 'the abolition of slavery' (the Slave Trade Act 1807 — the trade; the Slavery Abolition Act 1833 — the institution; William Wilberforce; £20 million compensation to the slave-owners — the 'slavery compensation' debate today), 'the East India Company', 'the Opium Wars' (1839–42, 1856–60 — Hong Kong ceded 1841; the 'unequal treaties').",
+    "The legacy question (the essay): 'the Commonwealth', the English language, the legal systems (common law), cricket, railways, the diaspora, the borders drawn by the British (India–Pakistan, the Middle East), the 'Rhodes Must Fall' and 'statue' controversies, the 2020 Black Lives Matter protests and the toppling of the slave-trader Edward Colston's statue in Bristol; the 2023 'Windrush' scandal link; the reparations debate (the CARICOM ten-point plan; the 2024–25 'reparatory justice' conversation — the UK government's position is 'no apologies, no reparations'?). 'Empire 2.0' — the phrase for the Brexit-era wish to trade with the old Commonwealth; 'the Anglosphere'."
+   ],
+   "ex": [
+    "Trap: the Statute of Westminster is 1931 — it began the Commonwealth's 'equal in status' doctrine; it did not end the Empire.",
+    "Trap: the 'sun never sets' empire at its height was a quarter of the world — not half — and 1947 is decolonisation's hinge year."
+   ],
+   "f": [
+    "At its height (c. 1920–22): c. quarter of the world's land and population — c. 450–460 million",
+    "Jamestown 1607; the Mayflower 1620; East India Company 1600; Plassey 1757",
+    "1857 Indian Rebellion → Government of India Act 1858 → the Raj; 1877 Victoria Empress of India",
+    "Suez Canal opened 1869; bought by Disraeli 1875",
+    "Berlin Conference 1884–85; the Scramble for Africa; Rhodes and 'Cape to Cairo'",
+    "Boer War 1899–1902; concentration camps",
+    "1926 Balfour Declaration — the dominions 'equal in status'; Statute of Westminster 1931",
+    "1919–22: the greatest extent (mandates: Palestine, Iraq, Tanganyika)",
+    "Irish Free State 1922; India and Pakistan 1947 (Partition); Burma, Ceylon 1948",
+    "Ghana 1957 — the first African colony freed; Macmillan's 'wind of change' 3 February 1960",
+    "Suez Crisis 1956 — the end of the imperial era in the Middle East",
+    "Kenya 1963; Rhodesia UDI 1965; Zimbabwe 1980; Hong Kong handover 1 July 1997",
+    "Falklands War 1982: invasion 2 April, surrender 14 June",
+    "Slave Trade Act 1807 (Wilberforce); Slavery Abolition Act 1833; £20m to the owners",
+    "Opium Wars 1839–42, 1856–60; Hong Kong ceded 1841",
+    "Legacy: Commonwealth, English language, common law, cricket, the Commonwealth diaspora"
+   ],
+   "imgq": "British Empire map 1920",
+   "mq": [
+    {
+     "q": "Which year is the hinge of decolonisation, when India and Pakistan became independent?",
+     "o": [
+      "1947",
+      "1931",
+      "1957",
+      "1960"
+     ],
+     "a": 0
+    },
+    {
+     "q": "The Statute of Westminster (1931) declared the dominions…",
+     "o": [
+      "equal in status — autonomous communities within the Empire",
+      "independent republics",
+      "colonies under Crown rule",
+      "subject to the Viceroy of India"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "h": "The Commonwealth: from Empire to family of nations",
+   "p": [
+    "The Commonwealth of Nations is a voluntary association of 56 member states, almost all former territories of the British Empire, with about 2.7 billion people between them — a third of humanity. It evolved from the idea of the 'British Commonwealth of Nations' proclaimed at the 1926 Imperial Conference (the Balfour Declaration — the dominions were 'autonomous communities within the British Empire, equal in status, in no way subordinate to one another') and the Statute of Westminster 1931, which made that idea law. After India became a republic in 1950 and stayed in the Commonwealth, the formula was born: 'the Head of the Commonwealth' as a symbol, not a monarch — the London Declaration of 1949 allowed republican members. The Head of the Commonwealth is King Charles III (the title passed from Elizabeth II, 'Head of the Commonwealth' since 1952); the Secretary-General is Shirley Ayorkor Botchwey of Ghana, elected at CHOGM in Samoa (2024) and in office since 1 April 2025 — the first African woman and the first Ghanaian to hold the post.",
+    "The members: the largest are India, Pakistan, Bangladesh, Nigeria; the most recent to join are Mozambique (1995 — the first member with no British colonial past), Rwanda (2009), Togo (2022) and Gabon (2022). 'The Commonwealth family' speaks English (the 'Commonwealth English'), shares the common law, and works through the Commonwealth Secretariat (London, Marlborough House), the Commonwealth Heads of Government Meeting (CHOGM — every two years: Kigali 2022, Apia, Samoa 2024, Antigua and Barbuda 2026), the Commonwealth Games (the 'Friendly Games', held every four years — hosted in 2026 by Glasgow, because Victoria, Australia withdrew), the Commonwealth Parliamentary Association, the Commonwealth Foundation, the Commonwealth of Learning (Vancouver), the Commonwealth Scholarship and Fellowship Plan (the 'Commonwealth Scholarship' — the standard exam fact). The principles: the Commonwealth Charter (2012 — democracy, human rights, the rule of law, development, the environment); the Commonwealth has suspended members for coups and rights abuses (Fiji, Pakistan, Zimbabwe, Nigeria, Zimbabwe again; Zimbabwe left in 2003 and applied to rejoin in 2025).",
+    "The Commonwealth today: the 'three C's' — consultation, cooperation, consensus. Its work: development and the 'Commonwealth countries' (about a third of UN members), the 'Commonwealth Eminent Persons Group', the 'Commonwealth Youth', climate negotiation (the Commonwealth's 'small and vulnerable' islands), the 'Commonwealth advantage' (trade inside the Commonwealth is faster — the Commonwealth Trade Review). The exam likes: 'How many members?' (56 after the Maldives rejoined in 2020 and Gabon and Togo joined in 2022); 'Who is the Head?' (King Charles III); 'What is CHOGM?' (the Heads of Government meeting); 'Name a member that was not a British colony' (Mozambique, Rwanda, Togo, Gabon); 'What are the Commonwealth Games?' (the multi-sport event — 2026 Glasgow); 'What is the Commonwealth's oldest member in the Pacific?' (NZ 1931? Australia 1931)."
+   ],
+   "d": [
+    "The dates: 1926 Balfour Declaration ('British Commonwealth of Nations'); 1931 Statute of Westminster; 1949 London Declaration (India's republic formula); 1952 Elizabeth II becomes Head of the Commonwealth; 1965 the Commonwealth Secretariat founded (1965, London); 1971 the Singapore Declaration (the principles); 1977 the Gleneagles Agreement (against apartheid in sport); 1986 the Commonwealth Games — the 'Friendly Games' name; 1991 the Harare Declaration; 1995 Mozambique joined; 1997 the Commonwealth suspended Nigeria; 2002 the Commonwealth Games in Manchester; 2009 Rwanda joined; 2012 the Commonwealth Charter (signed by the Queen on 11 March 2012); 2014 Glasgow Games; 2018 the Games on the Gold Coast; 2022 Birmingham; 2022 Kigali CHOGM (Rwanda); 2024 Apia CHOGM (Samoa); 2025 Shirley Ayorkor Botchwey Secretary-General from 1 April 2025; 2026 Glasgow Games (August 2026); 2026 CHOGM in Antigua and Barbuda.",
+    "The lists: the Commonwealth's 56 members (2026) range from India (1.4 billion) to Tuvalu (about 11,000). The Commonwealth's institutions: the Secretariat (the Secretary-General — Shirley Ayorkor Botchwey; the first African woman), the Foundation, the Parliamentary Association, the Games Federation, the of Learning (COL), the Scholarship and Fellowship Plan, the Association of Commonwealth Universities. The colours — the Commonwealth flag (the gold globe on blue); the Commonwealth Day — the second Monday in March (a public holiday in some members); the 'Commonwealth Service' at Westminster Abbey.",
+    "The key exam trap: 'the Commonwealth is the British Empire's successor' — it is a voluntary association, its members are not under the Crown (32 of the 56 are republics; 5 have their own monarchies — Brunei, Eswatini, Lesotho, Malaysia, Tonga; 15 are 'Commonwealth realms' with King Charles III as their king — the UK, Canada, Australia, New Zealand, Jamaica, the Bahamas, etc.). The word 'Commonwealth' is also used of some US states (Virginia, Kentucky, Massachusetts, Pennsylvania — 'Commonwealth' in their names); the 'Commonwealth of Independent States' is the post-Soviet CIS, not British."
+   ],
+   "ex": [
+    "Trap: not all Commonwealth members have the British monarch as head of state — most are republics; Charles III is 'Head of the Commonwealth' as a symbol, and king of the 15 'Commonwealth realms'.",
+    "Trap: the Commonwealth Secretariat is in London (Marlborough House) — not Ottawa, not New York."
+   ],
+   "f": [
+    "Commonwealth of Nations: 56 members, c. 2.7 billion people, almost all former British territories",
+    "1926 Balfour Declaration: 'equal in status' → Statute of Westminster 1931",
+    "1949 London Declaration — India stayed as a republic; the 'Head of the Commonwealth' formula",
+    "Head of the Commonwealth: King Charles III; Secretary-General: Shirley Ayorkor Botchwey (Ghana), from 1 April 2025 — first African woman",
+    "Elected at CHOGM Samoa 2024; succeeded Patricia Scotland (the first woman in the post)",
+    "Commonwealth Secretariat, Marlborough House, London; founded 1965",
+    "CHOGM every two years: Kigali 2022, Apia 2024, Antigua and Barbuda 2026",
+    "Commonwealth Games: 'the Friendly Games'; 2026 Glasgow (Victoria withdrew); 2022 Birmingham",
+    "Invited non-British members: Mozambique (1995), Rwanda (2009), Togo and Gabon (2022)",
+    "Commonwealth Charter 2012 — democracy, human rights, rule of law, development, environment",
+    "32 republics, 15 Commonwealth realms (Charles III king), 5 own monarchies",
+    "Suspensions: Fiji, Nigeria, Pakistan, Zimbabwe (left 2003; applied to rejoin 2025)",
+    "Commonwealth Day — second Monday in March; the service at Westminster Abbey",
+    "Commonwealth Scholarships (the Commonwealth Scholarship and Fellowship Plan, 1959)",
+    "The 'three C's': consultation, cooperation, consensus"
+   ],
+   "imgq": "Commonwealth Heads of Government Meeting flag",
+   "mq": [
+    {
+     "q": "How many member states does the Commonwealth have (2026)?",
+     "o": [
+      "56",
+      "32",
+      "15",
+      "100"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who is the Head of the Commonwealth?",
+     "o": [
+      "King Charles III",
+      "the Secretary-General",
+      "the British Prime Minister",
+      "the chair of CHOGM"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "h": "The 'special relationship' and the Atlantic alliance",
+   "p": [
+    "The phrase 'the special relationship' was coined by Winston Churchill in his 'Sinews of Peace' speech at Fulton, Missouri, on 5 March 1946 ('neither the sure prevention of war, nor the continuous rise of world organisation will be gained without what I have called the fraternal association of the English-speaking peoples… a special relationship between the British Commonwealth and Empire and the United States'). It rests on the Second World War alliance (the Lend-Lease Act of March 1941, the Atlantic Charter of August 1941 — Roosevelt and Churchill, the 'Destroyers for Bases' deal of September 1940), the shared language and law, the intelligence alliance, and the nuclear partnership (the Quebec Agreement 1943; the Mutual Defense Agreement 1958). Its institutions: the Five Eyes intelligence alliance (UK, USA, Canada, Australia, New Zealand — created 1946, the UKUSA Agreement); NATO (founded 4 April 1949 by the North Atlantic Treaty — Britain a founding member; its headquarters in Brussels; the Article 5 principle 'an attack on one is an attack on all'; the 'special relationship' is separate from NATO but overlaps).",
+    "The high points: the wartime partnership (Churchill and Roosevelt; the Arcadia Conference 1941; D-Day 1944); the 1962 Nassau Agreement (British Polaris missiles from the USA); Thatcher and Reagan (the 1980s — 'the iron lady and the great communicator', the Cold War alliance); Blair and Bush (Iraq 2003 — the most controversial); the 'special relationship' after Brexit (the 2021 'New Atlantic Charter' signed by Johnson and Biden at Carbis Bay, Cornwall, 10 June 2021). The low points: Suez 1956 (the USA stopped the invasion); Vietnam (Britain refused to send troops; Wilson's 'no'); the 1983 US invasion of Grenada (a Commonwealth realm); the UK's 'pivot' to the Indo-Pacific (the AUKUS alliance of 2021 — the UK, USA and Australia, the nuclear submarine deal with Australia; the tilting of British policy toward the Pacific).",
+    "The present: Britain's alliances and organizations — the UN (a founding member, 1945; one of the five permanent members of the Security Council, with the USA, Russia, China and France — the 'P5', and their veto); NATO (1949); the G7 (the group of seven largest advanced economies — Britain a member) and the G20; the OECD; the Council of Europe (1949; the European Convention on Human Rights 1950 — drafted by British lawyers, the European Court of Human Rights at Strasbourg — NOT an EU body; the UK remains a member); the Commonwealth; the 'Five Power Defence Arrangements' (1971 — UK, Australia, New Zealand, Malaysia, Singapore); AUKUS (2021); the 'Global Gateway' rivals; the CPTPP (the Comprehensive and Progressive Agreement for Trans-Pacific Partnership — the UK joined in 2023, the first new member, in force December 2024). The 'Global Britain' slogan of post-Brexit foreign policy."
+   ],
+   "d": [
+    "The speech and the phrase: Churchill's Fulton speech, 5 March 1946 — 'From Stettin in the Baltic to Trieste in the Adriatic, an iron curtain has descended across the continent' (the 'Iron Curtain' speech). The Atlantic Charter (14 August 1941) — the 'Four Freedoms' and the right of self-determination (the basis of the UN). Lend-Lease (11 March 1941 — 'the arsenal of democracy'). The Destroyers-for-Bases Agreement (2 September 1940). The Quebec Agreement (August 1943) — the atomic partnership; the McMahon Act (1946) ended it; the Mutual Defense Agreement (1958) restarted it. Nassau (December 1962 — Polaris); the UK's Trident (from 1994 — the Trident II missiles bought from the USA; the submarines at Faslane, Scotland; the four Vanguard-class boats and the Dreadnought class being built; 'continuous at-sea deterrence' since 1969 — one boat at sea every day; the 'letter of last resort' the PM writes for each submarine commander).",
+    "The exam's foreign-policy vocabulary: 'the special relationship'; 'the Atlantic alliance'; 'the West'; 'the free world'; 'the Anglosphere'; 'the Five Eyes'; 'the P5' (the five permanent Security Council members); 'the veto'; 'the UN Security Council'; 'the General Assembly'; 'peacekeeping' (the Blue Berets); 'the UN Secretariat' (the Secretary-General — António Guterres, to 31 December 2026); 'NATO's Article 5'; 'the Secretary-General of NATO' (Mark Rutte from October 2024); 'the nuclear deterrent' (Trident).",
+    "The UK's defence: 'the nuclear deterrent' — Trident, the four Vanguard submarines based at HMNB Clyde (Faslane), the Dreadnought class replacing them (the 2021 'Global Britain in a Competitive Age' review raised the warhead cap from 180 to 260); the armed forces (the Army, the Royal Navy, the Royal Air Force — the senior service is the Royal Navy); the Ministry of Defence (Whitehall); the Chief of the Defence Staff; the 'Special Relationship' military: Diego Garcia (the British Indian Ocean Territory — the joint US–UK base); the Cyprus bases (Akrotiri and Dhekelia — Sovereign Base Areas); the 'Five Eyes'; the 'Joint Expeditionary Force'; the 'Lancaster House Treaties' (2010 — the UK–France defence treaties)."
+   ],
+   "ex": [
+    "Trap: the 'special relationship' phrase is Churchill's, from the Fulton speech of 5 March 1946 — not from a treaty.",
+    "Trap: the European Convention on Human Rights and the Strasbourg court are Council of Europe institutions, not EU ones — the UK stayed in the Council of Europe after Brexit."
+   ],
+   "f": [
+    "'Special relationship' — Churchill's Fulton speech, 5 March 1946 ('Iron Curtain')",
+    "Lend-Lease 11 March 1941; the Atlantic Charter 14 August 1941",
+    "Destroyers-for-Bases September 1940; the Quebec Agreement 1943 (atomic)",
+    "Five Eyes: UK, USA, Canada, Australia, New Zealand (UKUSA 1946)",
+    "NATO: North Atlantic Treaty, 4 April 1949, Washington; HQ Brussels; Article 5",
+    "NATO Secretary-General: Mark Rutte (from October 2024)",
+    "Suez 1956 — the USA forced the withdrawal; Vietnam — Wilson said no",
+    "Nassau Agreement 1962 — Polaris; Trident from 1994; Faslane (HMNB Clyde)",
+    "Continuous at-sea deterrence since 1969; four Vanguard boats; Dreadnought class building",
+    "Warhead cap raised to 260 in the 2021 review; the 'letter of last resort'",
+    "Blair–Bush and Iraq 2003; the 2021 'New Atlantic Charter' (Carbis Bay, 10 June 2021)",
+    "AUKUS 2021 — UK, USA, Australia; CPTPP — the UK joined 2023 (in force Dec 2024)",
+    "UN: founding member 1945; P5 permanent Security Council seat with the veto",
+    "UN Secretary-General António Guterres (to 31 December 2026)",
+    "Council of Europe 1949; ECHR 1950; the Strasbourg court — NOT the EU",
+    "UK–France Lancaster House Treaties 2010; Diego Garcia and the Cyprus bases"
+   ],
+   "imgq": "Churchill Roosevelt Atlantic Charter",
+   "mq": [
+    {
+     "q": "Who coined the phrase 'the special relationship'?",
+     "o": [
+      "Winston Churchill",
+      "Franklin D. Roosevelt",
+      "Margaret Thatcher",
+      "Tony Blair"
+     ],
+     "a": 0
+    },
+    {
+     "q": "The Five Eyes is…",
+     "o": [
+      "an intelligence-sharing alliance of five English-speaking states",
+      "a NATO command",
+      "a UN peacekeeping force",
+      "an EU defence pact"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "key": "uk-lang",
+ "blocks": [
+  {
+   "h": "Sounds and spelling: RP, Estuary English and the accents",
+   "p": [
+    "English spelling records a pronunciation of about 1400–1500: that is why 'though', 'through', 'thought' and 'tough' look alike and sound nothing alike, and why 'gh' is silent in 'night' but 'f' in 'laugh'. The 44 sounds of standard English (about 20 vowels and 24 consonants, depending on the count) are written with 26 letters: the mismatch is the single most examined fact about English orthography. Reformers (George Bernard Shaw's will left money for a new alphabet; the Simplified Spelling Society, 1908) have failed: spelling reform is a permanent exam topic.",
+    "Received Pronunciation (RP) — also 'the Queen's/King's English', 'BBC English' or 'Public School English' — is the accent of educated southern England: it is an accent, not a dialect (a dialect has its own grammar and vocabulary). RP was spread by the public schools and the BBC (founded 1922), whose announcers were required to use it until the 1960s–70s. Today only about 2% of the population speak 'traditional RP'; the BBC now uses regional accents; King Charles III speaks a slightly old-fashioned RP. The standard reference is Daniel Jones's English Pronouncing Dictionary (1917).",
+    "The modern picture: Estuary English — the accent of the Thames estuary and the south-east, mixing RP with London features (glottal stop for 't', 'l-vocalisation') — is the most influential 'new' accent; Cockney is the East London accent with its rhyming slang ('apples and pears' = stairs, 'trouble and strife' = wife); Multicultural London English (MLE) is the mixed urban accent of young Londoners. The great regional accents: Geordie (Newcastle), Scouse (Liverpool), Brummie (Birmingham), Mancunian (Manchester), Yorkshire, West Country, Glaswegian, and the Scottish and Irish accents. The exam question is usually recognition: Geordie = Newcastle, Scouse = Liverpool, Cockney = East London, Brummie = Birmingham.",
+    "The sounds worth naming: the 'schwa' /ə/ — the most common vowel in English ('about', 'sofa'); the glottal stop (the Cockney 'bu'er' for 'butter'); h-dropping ('ouse' for 'house'); the 'intrusive r' ('idea-r-of it'); the 'th' sounds (voiced 'this', voiceless 'thin') that learners struggle with. Intonation: the rising tone in yes/no questions; the fall–rise for politeness. And spelling conventions: British '-ise' or '-ize' (the Oxford house style is '-ize'), American '-ize'; 'colour/color', 'centre/center', 'traveller/traveler', 'programme/program', 'catalogue/catalog', 'grey/gray', 'tyre/tire', 'kerb/curb'."
+   ],
+   "d": [
+    "Dialects and dialectology: a dialect is defined by vocabulary, grammar and pronunciation; an accent only by pronunciation. English dialects: Cockney, Estuary, Geordie, Scouse, Brummie, Mancunian, Yorkshire ('t' Yorkshire), West Country ('zummerzet' — the 'z' for 's'), East Anglian, Scottish (with 'wee', 'burn', 'loch'), Northern Irish, Irish English (Hiberno-English: 'grand', 'craic', the tag 'so it is'). The study of regional variation is 'dialectology'; the map of dialect boundaries is the 'dialect atlas' — the first great English one was compiled by Harold Orton and Eugen Dieth (the Survey of English Dialects, 1950s–60s).",
+    "RP's history in names: Daniel Jones (English Pronouncing Dictionary, 1917) coined the term; A. C. Gimson (1917–1985) revised it; the BBC's Advisory Committee on Spoken English (1926) had Shaw, Bridges and Churchill's pronunciation adviser. 'U and non-U' — the 1950s term from Alan Ross's letter to The Times and Nancy Mitford's book (1956) — marked class through words: 'napkin' vs 'serviette', 'lavatory' vs 'toilet', 'looking-glass' vs 'mirror', 'writing paper' vs 'note paper'.",
+    "The sounds of English: 26 letters; 44 phonemes (RP: 24 consonants, 20 vowels incl. 8 diphthongs); 'phoneme' = the smallest sound unit that changes meaning ('pin'/'bin'); 'diphthong' = a glide between two vowels; 'syllable stress' changes meaning: 'REcord' (noun) vs 'reCORD' (verb) — the 'initial-stress-derived noun' pattern: 'PREsent/preSENT', 'OBject/obJECT', 'INcrease/inCREASE'. Spelling reform attempts: the 1908 Simplified Spelling Society; Bernard Shaw's will (1950) funded the Shavian alphabet (40 letters) in 1962. Iceland and Finland reform spelling easily; English never has."
+   ],
+   "ex": [
+    "Trap: RP is an accent, not a dialect — and only about 2% of people speak it.",
+    "Trap: Cockney is East London; Geordie is Newcastle; Scouse is Liverpool; Brummie is Birmingham."
+   ],
+   "f": [
+    "26 letters, 44 sounds (c. 20 vowels, 24 consonants) — the spelling mismatch is the exam point",
+    "'gh' is silent in 'night' and 'f' in 'laugh' — spelling frozen c. 1400–1500",
+    "RP = accent of educated southern England, spread by public schools and the BBC",
+    "RP is an accent, not a dialect; about 2% of speakers; King Charles III speaks a traditional RP",
+    "Daniel Jones, English Pronouncing Dictionary, 1917 — the RP reference",
+    "BBC founded 1922; required RP announcers until the 1960s–70s",
+    "Estuary English: London features (glottal stop) mixed with RP — the modern south-east",
+    "Cockney: East London; rhyming slang 'apples and pears' = stairs",
+    "Geordie = Newcastle; Scouse = Liverpool; Brummie = Birmingham; Mancunian = Manchester",
+    "Schwa /ə/ — the most common vowel in English",
+    "U and non-U (1950s): 'napkin/serviette', 'looking-glass/mirror' — class markers",
+    "British/American spelling: colour/color, centre/center, programme/program, grey/gray, tyre/tire",
+    "Oxford style is '-ize'; British press mostly '-ise'",
+    "Simplified Spelling Society 1908; Shaw's will funded the Shavian alphabet (1962)",
+    "Stress pairs: REcord/reCORD, OBject/obJECT, INcrease/inCREASE"
+   ],
+   "imgq": "Daniel Jones English Pronouncing Dictionary",
+   "mq": [
+    {
+     "q": "Which accent is the Newcastle one?",
+     "o": [
+      "Scouse",
+      "Geordie",
+      "Brummie",
+      "Cockney"
+     ],
+     "a": 1
+    },
+    {
+     "q": "RP is…",
+     "o": [
+      "a dialect with its own grammar",
+      "an accent",
+      "the official language of the UK",
+      "the language of the law courts"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "h": "British and American English: two standards, one language",
+   "p": [
+    "British and American English are two equal standards of one language: British English (BrE) is the reference for the UK, Ireland, Australia, New Zealand, India and much of Africa; American English (AmE) is the reference for the USA and Canada (with its own Canadian raising) and is the world's most taught variety. The differences are systematic in four areas: spelling, vocabulary, grammar and pronunciation.",
+    "Spelling: AmE cuts 'u' from '-our' (color, favor, honor, labor, neighbor), uses '-er' for '-re' (center, theater, meter), '-se' for '-ce' in nouns (defense, offense, license — but BrE 'licence' noun vs 'license' verb), '-l-' single in '-ling' (traveler, canceled — BrE travelling, cancelled), 'pro-' 'prologue/prolog', and 'check' not 'cheque', 'tire' not 'tyre', 'gray' not 'grey', 'jail' not 'gaol', 'plow' not 'plough' (BrE 'plough', AmE 'plow'), 'draft' for both. Webster's 1828 dictionary was the reformer: he chose the simpler forms as a statement of American independence.",
+    "Vocabulary: BrE 'lorry' = AmE 'truck'; 'flat' = 'apartment'; 'lift' = 'elevator'; 'queue' = 'line'; 'autumn' = 'fall'; 'biscuit' = 'cookie'; 'chips' = 'fries' (and BrE 'crisps' = AmE 'chips'); 'pavement' = 'sidewalk'; 'underground/tube' = 'subway'; 'petrol' = 'gas'; 'car park' = 'parking lot'; 'post code' = 'zip code'; 'chemist's' = 'drugstore'; 'nappy' = 'diaper'; 'torch' = 'flashlight'; 'rubbish' = 'trash'; 'holiday' = 'vacation'; 'fortnight' (BrE) does not exist in AmE; 'football' = 'soccer' in America (the game the British call 'football' is 'soccer' to them and 'American football' means the NFL game).",
+    "Grammar: BrE prefers the present perfect with 'just/already/yet' ('I've just seen him') where AmE allows the past simple ('I just saw him'); BrE 'have got' vs AmE 'have gotten'; AmE 'the Monday' is not used (BrE 'on Monday'); collective nouns: BrE 'the government has/have decided' (both), AmE 'has'; 'different from/to/than'; AmE 'gotten' and 'subjunctive' ('if I were you' — in both). Pronunciation: rhotic vs non-rhotic — AmE pronounces the 'r' after a vowel ('car' [kaːr]), BrE does not; the 'a' in 'dance' is broadened in southern BrE; 'tomato' [təˈmeɪtoʊ] AmE vs [təˈmɑːtəʊ] BrE; 'schedule' [ˈskedʒuːl] AmE vs [ˈʃedjuːl] BrE; 'aluminium' (BrE) vs 'aluminum' (AmE).",
+    "The influences: AmE dominates technologies — the internet (e-mail, software, blog, download), business (CEO, start-up, brainstorm), media and films. BrE exports its own — 'queue', 'football' and the cult of 'Britishness' in the Harry Potter books. The Guardian/Telegraph style guides keep BrE; the 'Washington Post' is AmE. For the olympiad, the rule is simple: be consistent; a single variety in one answer, and know the pairs by both columns."
+   ],
+   "d": [
+    "'Divided by a common language' — the phrase is attributed to Shaw and Wilde; the classic book is H. L. Mencken's The American Language (1919). Noah Webster's 'Blue-Backed Speller' (1783) and dictionary (1828) are the instruments of American spelling. The American Dialect Society (founded 1889) chooses the 'Word of the Year' — its 2004 word 'red state/blue state' and 2016 'post-truth' are exam trivia.",
+    "The two pronunciations of 'the': [ðə] before consonants, [ði] before vowels. The 'linking r' and 'intrusive r'. The 'trap–bath split' (southern BrE 'dahnce', northern 'dance') — a discriminator of the accents. The 'cot–caught merger' in AmE. The 'Mary–marry–merry' distinction. 'H-dropping' in working-class BrE and in Cockney; 'h-retention' in AmE. The 'th-stopping' in Irish English ('tree' for 'three'). The 'pin–pen merger' in the southern American states.",
+    "Australia, New Zealand, South Africa, India: 'Englishes' in the plural (World Englishes, Braj Kachru's 'three circles' model — inner circle (UK, USA, Canada, Australia, NZ), outer circle (India, Nigeria, Singapore, the Caribbean), expanding circle (Russia, China, Japan)). The standard exam quote: 'English is the world's lingua franca'; 67 countries have English as an official language; English is one of the six official UN languages; about 1.5 billion speakers, only about 380 million native."
+   ],
+   "ex": [
+    "Trap: 'aluminum' is American; the British 'aluminium' is the standard in the OED.",
+    "Trap: 'two weeks' exists in AmE, but 'fortnight' is British; 'fall' in the British sense of 'autumn' is archaic."
+   ],
+   "f": [
+    "BrE/AmE spelling: colour/color, centre/center, traveller/traveler, programme/program",
+    "BrE 'defence/licence' (noun) vs AmE 'defense/license'",
+    "BrE 'tyre', 'grey', 'cheque', 'plough', 'gaol' vs AmE 'tire', 'gray', 'check', 'plow', 'jail'",
+    "Vocabulary: lorry/truck, flat/apartment, lift/elevator, queue/line, autumn/fall",
+    "Biscuit/cookie, chips/fries, crisps/chips, pavement/sidewalk, petrol/gas",
+    "Torch/flashlight, nappy/diaper, chemist's/drugstore, holiday/vacation",
+    "Grammar: BrE 'I've just seen him' vs AmE 'I just saw him'; 'have got' vs 'gotten'",
+    "Rhotic and non-rhotic: AmE pronounces the r in 'car', BrE does not",
+    "'schedule': AmE [skedʒuːl], BrE [ʃedjuːl]; 'aluminium' BrE vs 'aluminum' AmE",
+    "Webster's speller 1783 and dictionary 1828 — the engine of American spelling",
+    "Mencken, The American Language, 1919; 'divided by a common language' (Shaw/Wilde)",
+    "Trap–bath split: south BrE 'dahnce', north 'dance'",
+    "Kachru's three circles: inner, outer, expanding",
+    "English: about 1.5 billion speakers, c. 380 million native; official in c. 67 countries",
+    "One of the six official languages of the UN",
+    "American Dialect Society Word of the Year; 'post-truth' 2016"
+   ],
+   "imgq": "Noah Webster dictionary 1828",
+   "mq": [
+    {
+     "q": "Which pair is British English first?",
+     "o": [
+      "truck — lorry",
+      "queue — line",
+      "elevator — lift",
+      "cookie — biscuit"
+     ],
+     "a": 1
+    },
+    {
+     "q": "American English is rhotic: that means…",
+     "o": [
+      "the r after a vowel is pronounced",
+      "the t is glottal",
+      "the h is dropped",
+      "the vowels are nasal"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "h": "The languages of the Isles: Welsh, Gaelic, Irish, Scots and Cornish",
+   "p": [
+    "English is the majority language of the British Isles, but it is not the only one. Two Celtic languages are still spoken by communities: Welsh (Cymraeg) in Wales — 538,300 speakers at the 2021 census (17.8% of the population aged three and over), with the Welsh Government's 'Cymraeg 2050' target of one million speakers by 2050; and Scottish Gaelic (Gàidhlig) in Scotland — 69,701 speakers at the 2022 census (1.3%), with 130,161 having some skills; the heartland is the Western Isles (Na h-Eileanan Siar), where 57.2% have some Gaelic skills. The 2022 census recorded the first rise in Gaelic speakers in a century (up from 57,375 in 2011).",
+    "Irish (Gaeilge) is the first official language of the Republic of Ireland (English is a second official language); the 2022 census recorded about 1.87 million people able to speak Irish, though daily speakers outside school are far fewer. In Northern Ireland, the 2021 census recorded 228,617 people (12.4%) with some ability in Irish. Irish and Scottish Gaelic are separate languages descended from a shared Old Irish (with Manx, the language of the Isle of Man); they are not mutually intelligible in their modern forms, though close.",
+    "Scots is not a Celtic language: it is a Germanic sister of English, descended from the Northumbrian dialect of Old English and the language of the Scottish court in the Middle Ages. The 2022 census recorded about 2.44 million people with some Scots skills (46.2%). Robert Burns wrote in Scots ('Auld Lang Syne'). The Scottish Languages Act (passed June 2025, royal assent August 2025) recognised Gaelic and Scots as official languages of Scotland; Scots has no single standard. In Northern Ireland, Ulster Scots is recognised alongside Irish under the Good Friday Agreement; the 2021 census recorded 10.4% with some ability in Ulster Scots.",
+    "The other languages: Cornish (Kernewek) — a Southwestern Brittonic language that died as a community language in the late 18th century (the last traditional speaker, Dolly Pentreath, died in 1777) and was revived in the 20th century; there are now a few hundred speakers, and Cornish is recognised under the European Charter for Regional or Minority Languages (the UK signed in 2000 and ratified in 2001). Manx (Gaelg) on the Isle of Man has a small revived community. And the immigrant languages of modern Britain: Polish is the second most common language in England (census 2021: the most common 'main language other than English' in England and Wales), then Punjabi, Urdu, Bengali and Gujarati. In London more than 300 languages are spoken; the most multilingual city in Britain is London."
+   ],
+   "d": [
+    "The Celts and their languages: Goidelic (Q-Celtic: Irish, Scottish Gaelic, Manx) and Brythonic (P-Celtic: Welsh, Cornish, Breton). 'P-Celtic' and 'Q-Celtic' are named after the treatment of the Proto-Celtic 'kw': Brythonic gives 'p' (Welsh 'pedwar' = four) where Goidelic gives 'c/k' (Irish 'ceathair' = four). The Celtic languages were once spoken across the whole of Britain and Ireland; the Anglo-Saxons pushed them into the west and north (Wales, Cornwall, Cumbria, Strathclyde, Galloway — names survive: 'Cumberland' = land of the Cymry), the Vikings and later the English crown continued the pressure.",
+    "The laws: the Welsh Language Act 1967 allowed Welsh in court; the Welsh Language Act 1993 set the principle that Welsh and English should be treated equally; the Government of Wales Act 1998 and the Welsh Language (Wales) Measure 2011 give Welsh official status in Wales; Welsh-medium education (schools, a Welsh college at Lampeter and Aberystwyth) is the success story; S4C, the Welsh-language TV channel, launched in 1982. Scotland: the Gaelic Language (Scotland) Act 2005, Bòrd na Gàidhlig; the Scottish Languages Act 2025. Ireland: Irish became the EU's 24th official language in 2007; the 'Gaeltacht' areas in the west.",
+    "The Eisteddfod (Welsh, 'a sitting') is the Welsh festival of poetry, music and language — the National Eisteddfod in August, and the Urdd Eisteddfod for young people; the champion of the Chair (the 'bard') is crowned at each. Scotland's equivalent: the Royal National Mòd for Gaelic poetry and song (since 1891). The exam question often pairs them: Eisteddfod — Wales; Mòd — Scotland; Feis — Ireland (a festival of Gaelic arts)."
+   ],
+   "ex": [
+    "Trap: Scots is Germanic (a sister of English), not Celtic; Gaelic is Celtic and is not 'Erse' or 'Irish' — Irish and Scottish Gaelic are different languages.",
+    "Trap: Cornish is not the same as Welsh — both are Brythonic, but Cornish is revived, not extinct in the community sense of 'the last speaker died in 1777'."
+   ],
+   "f": [
+    "Welsh: 538,300 speakers (2021 census), 17.8% of the population aged 3+; 'Cymraeg 2050' target 1 million",
+    "Scottish Gaelic: 69,701 speakers (2022 census), 1.3%; 130,161 with some skills",
+    "Gaelic heartland: Na h-Eileanan Siar (Western Isles), 57.2% with some Gaelic skills",
+    "Irish: official language of the Republic of Ireland; c. 1.87 million able to speak (2022)",
+    "Northern Ireland 2021: 228,617 (12.4%) with some ability in Irish; 10.4% some Ulster Scots",
+    "Goidelic (Q-Celtic): Irish, Scottish Gaelic, Manx. Brythonic (P-Celtic): Welsh, Cornish, Breton",
+    "p/q: Welsh 'pedwar' = four vs Irish 'ceathair' = four",
+    "Scots: Germanic, from Northumbrian Old English — NOT Celtic; c. 2.44 million with some skills",
+    "Scottish Languages Act — passed June 2025, royal assent 1 August 2025; Gaelic and Scots official",
+    "Cornish: last traditional speaker Dolly Pentreath, d. 1777; revived in the 20th century; recognised 2000/2001",
+    "Manx: Isle of Man — small revived community",
+    "Welsh Language Act 1993; Welsh Measure 2011; S4C TV 1982",
+    "Gaelic Language (Scotland) Act 2005; Bòrd na Gàidhlig",
+    "Eisteddfod = Wales; Royal National Mòd = Scotland; Feis = Ireland",
+    "Second most common language in England: Polish (census 2021)",
+    "'Cymru', 'Alba', 'Éire' — the native names of Wales, Scotland and Ireland"
+   ],
+   "imgq": "Welsh language bilingual sign Snowdonia",
+   "mq": [
+    {
+     "q": "Which of these is a Celtic language?",
+     "o": [
+      "Scots",
+      "Ulster Scots",
+      "Scottish Gaelic",
+      "Frisian"
+     ],
+     "a": 2
+    },
+    {
+     "q": "The Eisteddfod is the festival of…",
+     "o": [
+      "Wales",
+      "Scotland",
+      "Ireland",
+      "Cornwall"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "h": "The language in the world — and in the exam",
+   "p": [
+    "English is the world's lingua franca: it is an official language of about 67 countries and of the United Nations (one of the six official languages: English, French, Spanish, Russian, Chinese, Arabic); about 1.5 billion people speak it, only about 380 million of them as a first language. Braj Kachru's model of 'World Englishes' has three circles: the inner circle (UK, USA, Canada, Australia, New Zealand, Ireland), the outer circle (India, Nigeria, Singapore, the Caribbean — English as a second official language), the expanding circle (Russia, China, Japan — English as a foreign language). The standard exam point: 'Englishes' — there is no single correct English; British and American are two standard varieties; the dictionaries on the «Высшая проба» list (Cambridge, Oxford, Macmillan, Longman, Merriam-Webster) are both British and American.",
+    "The language in numbers: Anglo-Saxon roots, French and Latin layers; about 600,000 words in the OED (third edition); the '100 most common words' are almost all Anglo-Saxon (the, be, to, of, and, a, in, that, have, I, it, for, not, on, with, he, as, you, do, at); 'grammar' is the Germanic skeleton: irregular verbs are the oldest layer ('be, was, were', 'go, went' — 'went' is the past of 'wend', a Norse-influenced replacement), and the '-ed' past is the newer regular one. The exam's favourite examples: 'child/children' (Germanic plural -en), 'ox/oxen', 'mouse/mice' (umlaut plural), and the 's' plural from Old English.",
+    "The exam workshop: the standard tasks. (1) True/false on the history: 'English is a Germanic language' (true), 'Chaucer wrote in Old English' (false — Middle), 'Caxton printed the Canterbury Tales in 1476' (true), 'Webster wrote the first English dictionary' (false — Cawdrey). (2) Match the names: Cawdrey — 1604 first dictionary; Johnson — 1755; Webster — 1828; Murray — OED; Daniel Jones — RP; Caxton — the press. (3) Match the accent and the city: Geordie — Newcastle; Scouse — Liverpool; Brummie — Birmingham; Cockney — East London. (4) Complete the pairs: British English / American English (lorry/truck, flat/apartment, autumn/fall). (5) The numbers: Old English 450–1150; Middle English 1150–1500; Early Modern 1500–1700; Modern 1700–present. A final 'why' question usually asks why English has so many words for the same thing — the answer is the three-layer lexicon, Germanic, French, Latin."
+   ],
+   "d": [
+    "Numbers the exam may quote: about 1.5 billion speakers; 380 million native; 67 states with official status; 6 UN official languages; 26 letters; 44 phonemes; OED c. 600,000 words (3rd edition); Shakespeare c. 20,000–25,000 word types used, c. 1,700 attributed coinages (the OED count, contested).",
+    "The chronology to memorise as a staircase: 43 Roman conquest; 410 Romans leave; 449 Anglo-Saxon settlement; 597 Augustine; 731 Bede; 865 Vikings; 878 Danelaw; 1066 Hastings; c. 1150–1500 Middle English; 1362 Statute of Pleading; 1476 Caxton's press; 1526 Tyndale; 1604 Cawdrey; 1611 King James Bible; 1755 Johnson; 1828 Webster; 1884 OED first fascicle; 1928 OED complete; 1922 BBC; 1917 Daniel Jones; 1989 OED2. That single number line answers most language-history questions in country studies papers.",
+    "Glossary to quote: 'lingua franca', 'pidgin' (a trade language with no native speakers), 'creole' (a pidgin that has become a first language), 'standard English', 'dialect', 'accent', 'register', 'orthography', 'etymology', 'cognate', 'loanword', 'calque', 'false friend' (a word that looks like one in Russian but means something else — 'sympathetic' = сочувствующий, not 'nice'), 'bilingualism', 'diglossia' (two varieties used for different functions)."
+   ],
+   "ex": [
+    "Trap: 'English is a Romance language because half its words are Latin' — false: the grammar is Germanic.",
+    "Trap: the UN has six official languages, not two; and English is an official language of about 67 states, not of the EU (the EU's official languages include English because Ireland and Malta named it)."
+   ],
+   "f": [
+    "English: c. 1.5 billion speakers, c. 380 million native, official in c. 67 countries",
+    "Six UN official languages: English, French, Spanish, Russian, Chinese, Arabic",
+    "Kachru's three circles: inner / outer / expanding",
+    "OED 3rd edition: c. 600,000 words",
+    "The 100 most common words are almost all Anglo-Saxon in origin",
+    "Irregular verbs are the oldest layer: 'go/went' ('went' from 'wend'), 'be/was/were'",
+    "Plurals: -s (Old English), -en (children, oxen), umlaut (mouse/mice)",
+    "Timeline: 410/449/597/731/865/878/1066/1362/1476/1526/1604/1611/1755/1828/1884/1928",
+    "Exam names: Cawdrey 1604; Johnson 1755; Webster 1828; Murray OED; Jones RP; Caxton 1476",
+    "Accent pairs: Geordie–Newcastle, Scouse–Liverpool, Brummie–Birmingham, Cockney–East London",
+    "Numbers: 26 letters, 44 phonemes, Old English 450–1150, Middle 1150–1500, Early Modern 1500–1700",
+    "'False friends': sympathetic = сочувствующий; 'pretend' ≠ претендовать",
+    "Glossary: lingua franca, pidgin, creole, diglossia, register, orthography, etymology",
+    "Why so many synonyms: the Germanic–French–Latin triple layer",
+    "'Englishes': there is no single correct English — two standard varieties"
+   ],
+   "imgq": "English language world map countries",
+   "mq": [
+    {
+     "q": "How many official languages does the United Nations have?",
+     "o": [
+      "two",
+      "four",
+      "six",
+      "eight"
+     ],
+     "a": 2
+    },
+    {
+     "q": "In Kachru's model, India and Nigeria belong to the…",
+     "o": [
+      "inner circle",
+      "outer circle",
+      "expanding circle",
+      "neutral circle"
+     ],
+     "a": 1
+    }
+   ]
+  }
+ ]
+}

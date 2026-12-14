@@ -1,0 +1,177 @@
+{
+ "key": "usa-soc",
+ "blocks": [
+  {
+   "h": "Health care: insurance, Medicare, Medicaid and Obamacare",
+   "p": [
+    "The United States is the only rich country without universal health care: health insurance is mostly private, tied to employment, and expensive. The main pieces: employer-sponsored insurance (about 55% of the population get coverage through work); Medicare (1965 — for people 65+ and some younger disabled people, federal, funded by payroll taxes; about 68 million people); Medicaid (1965 — for low-income people, federal–state, about 80 million people; 'together about 140 million'); the Children's Health Insurance Program (CHIP, 1997); the Veterans Health Administration (the VA — the largest integrated health-care system in the US, for veterans); and the individual market created by the Affordable Care Act (Obamacare). About 8–9% of the population (about 26–27 million) was uninsured in 2025 — 7.9%, the lowest share on record, after the ACA's coverage expansion (it was 16% in 2010 and about 49 million uninsured). Health spending is about 17–18% of GDP (c. $4.9 trillion a year) — nearly twice the OECD average — while life expectancy (about 76–78 years) is lower than in most rich countries; the US spends more and gets less, the standard exam line.",
+    "The Affordable Care Act ('Obamacare'), signed on 23 March 2010 by President Obama: it required most Americans to have health insurance (the 'individual mandate', whose penalty was set to zero by Congress in 2017), required insurers to cover people with pre-existing conditions, allowed children to stay on parents' plans to age 26, created the health-insurance 'marketplaces' with subsidies, expanded Medicaid (the Supreme Court's NFIB v. Sebelius, 2012, made the Medicaid expansion optional for the states — 10 states still have not expanded it), and created the 'essential health benefits'. The ACA brought the uninsured rate from about 16% to about 8–9%. The politics: repeal attempts (2017 — John McCain's 'no' saved the law), the 'public option' debate, 'Medicare for All' (Bernie Sanders's proposal for a single-payer system — the 'single-payer' vocabulary), and the 2025 fight over the expiring enhanced subsidies (the question that caused the 43-day government shutdown in October–November 2025: Democrats demanded the extension of the ACA premium subsidies in exchange for funding the government).",
+    "The vocabulary: 'premium' (the monthly payment), 'deductible' (what you pay before insurance kicks in), 'co-pay', 'out-of-pocket', 'the network' (in-network doctors), 'pre-existing condition', 'single-payer' (the government pays — the 'Medicare for All' model), 'the public option', 'universal coverage', 'the uninsured rate', 'medical bankruptcy' (the famous statistic: about 60% of US bankruptcies are tied to medical bills — the 2019 study), 'the emergency room' (EMTALA, 1986 — hospitals must treat emergencies regardless of ability to pay). The 2025 numbers: uninsured 7.9% (26.7 million); health spending c. $4.9 trillion (17.8% of GDP); Medicaid c. 80m; Medicare c. 68m; the ACA marketplaces about 24 million enrollees (record 2025)."
+   ],
+   "d": [
+    "The dates: 1929 the first modern health insurance (Baylor University Hospital's prepaid plan — the origin of Blue Cross); 1935 Social Security Act (the New Deal — did not include health insurance); 1945 Truman's proposal for national health insurance (the AMA's 'socialised medicine' campaign against it); the employer-based system grew from the wartime wage freeze (1942–45: employers offered health benefits instead of higher wages); 1965 Medicare and Medicaid (the Great Society — signed by LBJ on 30 July 1965); 1972 Social Security Amendments — Medicare extended to the disabled/end-stage renal disease; 1986 EMTALA; 1997 CHIP; 2003 Medicare Part D (prescription drugs, under Bush); 2010 ACA (23 March 2010); 2012 NFIB v. Sebelius (the individual mandate upheld as a tax; the Medicaid expansion made optional); 2017 the individual mandate penalty set to zero (Tax Cuts and Jobs Act); 2021 American Rescue Plan — enhanced subsidies; 2025: the enhanced subsidies expired at year end, the shutdown over their extension.",
+    "The names: Teddy Roosevelt (the 1912 Progressive platform — national health insurance); Franklin D. Roosevelt (the 1935 Act left health out); Harry Truman (the 1945–49 national health plan); Lyndon Johnson (Medicare/Medicaid 1965); Richard Nixon (the 1974 employer-mandate proposal — defeated); Bill Clinton (the 1993–94 'Hillarycare' task force — defeated); Barack Obama (the ACA 2010); John McCain (the 2017 'no' vote that saved the ACA); Bernie Sanders ('Medicare for All'); Mitt Romney ('Romneycare' — the 2006 Massachusetts reform that was the ACA's model).",
+    "The numbers: uninsured 7.9% (26.7 million, 2025) — the lowest ever; c. 16% in 2010 (49 million); health spending c. $4.9 trillion (17.8% of GDP, 2024); life expectancy about 78 (2022–23; 76 for men, 81 for women); the US ranks about 40th in the world; the infant mortality rate about 5.5 per 1,000 (higher than most rich countries); the 'health spending per person' about $14,500 a year; the 'Medicare for All' cost estimates; 'medical debt' about $220 billion owed by Americans (the 2024 estimate)."
+   ],
+   "ex": [
+    "Trap: the ACA was signed on 23 March 2010 — not in 2009; and the individual mandate was upheld in 2012 as a TAX, not under the Commerce Clause.",
+    "Trap: Medicare is for the 65+; Medicaid is for the low-income (and Medicaid expansion was made optional in 2012)."
+   ],
+   "f": [
+    "No universal health care — private insurance tied to employment covers c. 55%",
+    "Medicare 1965 — 65+, federal; c. 68 million people",
+    "Medicaid 1965 — low-income, federal–state; c. 80 million; expansion optional after 2012",
+    "Both signed by LBJ on 30 July 1965 — the Great Society",
+    "Uninsured rate 7.9% (26.7 million) in 2025 — lowest on record; it was 16% in 2010",
+    "Health spending c. $4.9 trillion — 17.8% of GDP; about $14,500 per person",
+    "Life expectancy about 78 — lower than most OECD countries",
+    "Affordable Care Act signed 23 March 2010: pre-existing conditions, age 26, marketplaces, mandate",
+    "NFIB v. Sebelius 2012 — the mandate upheld as a tax; Medicaid expansion optional",
+    "The individual mandate penalty set to zero in 2017",
+    "CHIP 1997; EMTALA 1986 (emergency treatment; 'the emergency room')",
+    "The VA — the veterans' health system, the largest in the US",
+    "'Medicare for All' — Bernie Sanders, single-payer; 'the public option'",
+    "About 60% of US bankruptcies tied to medical bills (2019 study)",
+    "2025: the enhanced ACA subsidies fight caused the 43-day shutdown (Oct–Nov 2025)"
+   ],
+   "imgq": "Obamacare Affordable Care Act signing 2010",
+   "mq": [
+    {
+     "q": "Medicare is the federal health programme for…",
+     "o": [
+      "people aged 65 and over",
+      "all low-income families",
+      "veterans only",
+      "federal employees only"
+     ],
+     "a": 0
+    },
+    {
+     "q": "The Affordable Care Act was signed in…",
+     "o": [
+      "March 2010",
+      "January 2009",
+      "July 1965",
+      "January 2017"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "h": "Poverty, inequality and the American Dream",
+   "p": [
+    "The official poverty measure was created in 1965 (Mollie Orshansky's formula — three times the cost of the basic food budget): a family is poor if its income is below the poverty threshold — in 2025, about $32,970 for a family of four. The 2025 figures (Census, September 2026): the official poverty rate 10.2% — about 34.5 million people; the child poverty rate 13.4%, a record low; the Supplemental Poverty Measure (SPM — which includes benefits and regional costs) 13.1%; the uninsured rate 7.9%; real median household income $87,460 (+2.6% after inflation). The pandemic-era Child Tax Credit expansion (2021) briefly cut child poverty to about 5% before it expired — the standard example of policy success. The distribution: the top 1% of households hold about 30% of the wealth; the top 10% about 67–70%; the bottom half about 2–3%; CEOs earn about 290 times the median worker (EPI 2023: 344:1); the Gini coefficient about 0.48 (the highest among G7 countries); about 10% of households are 'food insecure' (USDA).",
+    "The policy: the 'War on Poverty' (Lyndon Johnson, January 1964 — 'unconditional war on poverty'); Social Security (1935 — the old-age pension, the widows, the unemployed); the 'safety net' programmes — SNAP ('food stamps'), TANF ('welfare reform' of 1996 — the Personal Responsibility and Work Opportunity Reconciliation Act, which replaced the Aid to Families with Dependent Children (AFDC) with time-limited welfare: the 'welfare to work' law), the EITC (Earned Income Tax Credit, 1975 — the main anti-poverty cash programme), Section 8 housing vouchers, Medicaid, WIC; 'the minimum wage' — the federal rate $7.25 an hour since 2009 (unchanged for 17 years), while 30+ states set higher rates (California $16.50 in 2025); the 'living wage' (MIT's calculator); 'the gig economy'; 'the working poor'; 'the homeless' (about 770,000 homeless people on a given night, the 2024 count — a record); the 'unemployment rate' 4.0% in November 2026 (4.1% in October 2026); the labor force; 'the Rust Belt' — the decline of manufacturing (about 12.8 million manufacturing jobs in 2025, down from 19.6 million in 1979); 'deindustrialisation'; 'the opioid crisis' (about 80,000 opioid deaths a year; the lawsuits against Purdue Pharma and the Sacklers).",
+    "The American Dream: James Truslow Adams's phrase (1931 — 'life should be better and richer and fuller for every man, with opportunity for each according to his ability or achievement'); the 'self-made man' (Henry Clay's phrase, 1832); Horatio Alger's 'rags-to-riches' novels; 'from log cabin to White House' (Lincoln); the 'land of opportunity'; the critics — 'the American Dream is a lie' arguments (social mobility: about 50% of children of the bottom quintile stay there; 'the Fading American Dream' study, 2017: the odds of earning more than one's parents fell from 90% for those born in 1940 to 50% for those born in the 1980s). The Dream in literature: The Great Gatsby (Fitzgerald, 1925 — the 'green light'), The Grapes of Wrath (Steinbeck, 1939), Death of a Salesman (Miller, 1949 — 'he had the wrong dreams'), A Raisin in the Sun (Hansberry, 1959 — the poem 'Harlem' by Langston Hughes: 'What happens to a dream deferred?'). The exam essay: 'Is the American Dream still alive?' — answer with one number (social mobility: the 2017 study), one programme (the EITC, the Child Tax Credit), and one literary quotation."
+   ],
+   "d": [
+    "Poverty vocabulary: 'the poverty line' (the official 'poverty threshold', 1965 — Orshansky: 3× the food budget; $32,970 for a family of four in 2025); 'the poverty rate'; 'the SPM' (the Supplemental Poverty Measure, 2011 — counts taxes, benefits, geographic costs); 'the working poor'; 'food insecurity' (USDA: about 12–13% of households in the 2025 estimate); 'SNAP' (the Supplemental Nutrition Assistance Program — 'food stamps' — about 42 million recipients); 'TANF' (1996 welfare reform — time limits, work requirements); 'the EITC' (the Earned Income Tax Credit — about 23 million families); 'Medicaid'; 'housing insecurity' and 'eviction'; 'the minimum wage' ($7.25 federal; $16.50 California 2025); 'the 'working woman' poverty gap'; the 'homelessness' count (c. 771,000 in January 2024 — a record; about 37% unsheltered).",
+    "The inequality vocabulary: 'the Gini coefficient' (about 0.48 — the Census's money-income Gini); 'the top 1%' (about 30% of wealth); 'the wealth gap' (the median white household has about $285,000 of net worth; the median Black household about $44,000 — the 2022 Federal Reserve SCF); 'the racial wealth gap'; 'the gender pay gap' (about 82 cents on the dollar, 2024); 'the CEO pay ratio' (about 290:1); 'the middle class' (families between two-thirds and double the median income); 'the shrinking middle class'; 'the 'hollowing out''; 'the 'two Americas'' (John Edwards's 2004 phrase); 'the 'left-behind''; 'upward mobility'; 'the 'American Dream'.'",
+    "The 'safety net' dates: 1935 Social Security; 1964 the War on Poverty; 1965 Medicare, Medicaid; 1972 SSI; 1975 EITC; 1996 TANF (welfare reform under Clinton, 'the end of welfare as we know it'); 1997 CHIP; 2010 ACA; 2021 the American Rescue Plan's Child Tax Credit expansion (child poverty dropped to about 5.2% in the 2021 SPM); 2022 it expired; 2025 child poverty 13.4% official — still a record low for the official measure."
+   ],
+   "ex": [
+    "Trap: the federal minimum wage has been $7.25 since 2009 — states and cities may (and do) set higher rates.",
+    "Trap: the official poverty rate (10.2%) and the SPM (13.1%) are different measures — the SPM counts benefits and regional costs."
+   ],
+   "f": [
+    "Official poverty 10.2% (34.5m); child poverty 13.4% — a record low; SPM 13.1% (2025)",
+    "Median household income $87,460 (real, 2025); threshold $32,970 for a family of four",
+    "Poverty measure created 1965 — Mollie Orshansky's formula (3× the food budget)",
+    "Uninsured 7.9% (26.7m); health spending 17.8% of GDP",
+    "Top 1% hold c. 30% of household wealth; top 10% c. 67–70%",
+    "Gini c. 0.48 — the highest in the G7; CEO pay c. 290:1",
+    "About 10–13% of households food insecure; SNAP c. 42m recipients",
+    "The War on Poverty — LBJ, January 1964; Social Security 1935",
+    "TANF 1996 ('welfare reform' — time limits); EITC 1975",
+    "Federal minimum wage $7.25/hour since 2009; California $16.50 (2025)",
+    "Homelessness: c. 771,000 on a night (2024) — a record; 37% unsheltered",
+    "Unemployment 4.0% (November 2026); manufacturing jobs c. 12.8m (19.6m in 1979)",
+    "The American Dream — James Truslow Adams, 1931; 'the self-made man' — Henry Clay, 1832",
+    "Mobility: c. 50% of children of the bottom quintile stay there; 'the Fading American Dream' 2017",
+    "The Dream in literature: Gatsby 1925, Grapes of Wrath 1939, Death of a Salesman 1949",
+    "Langston Hughes, 'Harlem' (1951): 'What happens to a dream deferred?'; Raisin in the Sun 1959"
+   ],
+   "imgq": "American poverty line food bank",
+   "mq": [
+    {
+     "q": "What is the federal minimum wage in 2026?",
+     "o": [
+      "$7.25 an hour",
+      "$15.00 an hour",
+      "$10.10 an hour",
+      "$12.50 an hour"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who coined the phrase 'the American Dream'?",
+     "o": [
+      "James Truslow Adams",
+      "Horatio Alger",
+      "Henry Clay",
+      "Langston Hughes"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "h": "Society in olympiad tasks",
+   "p": [
+    "The formats: (1) The numbers: population 341.8 million (2025); census 331.4 million (2020); foreign-born 14%; Hispanic 20%; median age 39; uninsured 7.9%; poverty 10.2%; median income $87,460; 400–500 million guns. (2) T/F: 'the US census is every ten years and is written into the Constitution' (true); 'Hispanic is a race on the census' (false — an ethnicity); 'the ACA was signed in 2010' (true); 'Medicare covers all low-income people' (false — that is Medicaid); 'the Second Amendment is in the Bill of Rights' (true, 1791). (3) Definitions: melting pot, census, reapportionment, gerrymandering, the Great Migration, the baby boom, the Sun Belt, the Second Amendment, individual mandate, single-payer, the EITC, the poverty line, the American Dream. (4) Match the year: 1790 first census; 1882 Chinese Exclusion; 1892 Ellis Island; 1924 Johnson–Reed; 1946–64 baby boom; 1956 Interstate Act; 1964 War on Poverty; 1965 Hart–Celler + Medicare/Medicaid; 1996 welfare reform; 2008 Heller; 2010 ACA; 2015 Obergefell; 2022 Bruen.",
+    "The revision set: census — every ten years, in the Constitution, 1790 the first (3.9m), 2020 (331.4m, +7.4%), 2025 (341.8m); immigration — the Irish famine 1845, Ellis Island 1892–1954, Chinese Exclusion 1882, quotas 1921/1924, Hart–Celler 1965; family — married 51%, single-person households 28%, Obergefell 2015; suburbs — Levittown 1947, the Interstate Act 1956, redlining; guns — the Second Amendment 1791, Heller 2008, Bruen 2022, the NRA 1871, about 400–500m firearms, about 40–48,000 gun deaths a year; health — Medicare/Medicaid 1965, the ACA 2010, uninsured 7.9%, 17.8% of GDP; poverty — 10.2% (34.5m), the child rate 13.4%, the minimum wage $7.25, the EITC 1975; the Dream — Adams 1931, mobility 50%.",
+    "The traps: 'the melting pot is assimilation' (the salad bowl is pluralism); 'the census counts citizens' (no — every resident); 'Hispanic is a race' (no — an ethnicity); 'the US has universal health care' (no — 7.9% uninsured, the highest among rich countries); 'the minimum wage is $15' (no — $7.25 federal); 'the Second Amendment was ratified in 1787' (no — 1791); 'Ellis Island processed the Irish Famine immigrants' (no — it opened 1892); 'the baby boom was the 1920s' (no — 1946–64). The essay frames: 'A nation of immigrants'; 'Is the American Dream still alive?'; 'The gun debate'; 'Why does the US spend the most on health care?'"
+   ],
+   "d": [
+    "The 'how to answer' pattern: one number + one date + one term per paragraph. Example: 'The USA is a nation of immigrants: about 14% of its 341.8 million people were born abroad, and the third great wave began with the Immigration and Nationality Act (Hart–Celler) of 1965, which abolished the national-origins quotas of the 1924 Johnson–Reed Act.' The examiner is looking for exactly this density of data.",
+    "The essay vocabulary to quote: 'a nation of immigrants', 'the melting pot', 'the salad bowl', 'the Great Migration', 'the baby boom', 'the Sun Belt', 'the Rust Belt', 'white flight', 'redlining', 'the Second Amendment', 'the gun lobby', 'the safety net', 'the working poor', 'the poverty line', 'income inequality', 'the wealth gap', 'the American Dream', 'upward mobility', 'welfare reform', 'universal coverage', 'single-payer'.",
+    "The historical link: the social questions connect to the history topics — the Great Migration (usa-hist ch6–9), the New Deal's Social Security (usa-hist ch11), the Great Society 1964–65 (usa-hist), the civil-rights movement (usa-people ch3). The society topic is the 'today' end of the same story: the numbers to update each year are the population, the uninsured rate, the poverty rate and the minimum wage — the examiners re-check them every season."
+   ],
+   "ex": [
+    "Trap: 'the US has universal health care' — false: 7.9% uninsured, an employer-based system.",
+    "Trap: 'Hispanic is a race on the US census' — false: it is an ethnicity, asked separately from race."
+   ],
+   "f": [
+    "Population 341.8m (2025); census 331.4m (2020, +7.4%); foreign-born 14%; Hispanic 20%",
+    "Census every 10 years, in the Constitution (Article I, Section 2); 1790 the first",
+    "Ellis Island 1892–1954; Chinese Exclusion 1882; quotas 1921/1924; Hart–Celler 1965",
+    "Baby boom 1946–64 (c. 78m); peak births 1957; median age c. 39",
+    "Levittown 1947; Interstate Highway Act 1956; redlining; Fair Housing Act 1968",
+    "Second Amendment 1791; Heller 2008; McDonald 2010; Bruen 2022; Rahimi 2024; NRA 1871",
+    "Guns: 400–500m; 40–48,000 deaths a year; leading cause of death for children since 2020",
+    "Medicare/Medicaid 1965; ACA 23 March 2010; NFIB v. Sebelius 2012; uninsured 7.9%",
+    "Health spending 17.8% of GDP (c. $4.9 trillion); life expectancy c. 78",
+    "Poverty 10.2% (34.5m); child poverty 13.4% (record low); SPM 13.1%",
+    "Median household income $87,460; poverty line $32,970 for four (2025)",
+    "Minimum wage $7.25 since 2009; EITC 1975; TANF 1996; SNAP c. 42m",
+    "Top 1% ~30% of wealth; Gini 0.48; CEO pay 290:1; homelessness 771,000 (2024)",
+    "The American Dream — Adams 1931; upward mobility c. 50% stay in the bottom quintile",
+    "Traps: Hispanic = ethnicity; no universal health care; minimum wage $7.25 not $15"
+   ],
+   "imgq": "American family suburban home",
+   "mq": [
+    {
+     "q": "What was the uninsured rate in the USA in 2025?",
+     "o": [
+      "7.9%",
+      "16%",
+      "25%",
+      "2%"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which programme is the earned income tax credit for the working poor?",
+     "o": [
+      "the EITC (1975)",
+      "TANF",
+      "Medicare",
+      "the SPM"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "key": "uk-arts",
+ "group": "uk",
+ "order": 15,
+ "title": "Art, architecture & stage",
+ "icon": "🖼️",
+ "desc": "British painting and sculpture, the great museums, architecture from Stonehenge to the Shard, the theatre, the cinema and the national heritage.",
+ "intro": "Christopher's «British Culture» gives separate chapters to Art and sculpture, Architecture and interiors, Theatre, Cinema and Cultural heritage; the «Высшая проба» list includes 'the role of fine art in the modern world'. Olympiad papers ask who painted what, where the Tate is, what 'Georgian' and 'Victorian' architecture mean, what the West End is, who Shakespeare's company was and what a National Trust house is. This topic is the art-and-heritage companion to the literature and music topics.",
+ "blocks": [
+  {
+   "h": "Painting: from the Tudors to Turner and Constable",
+   "p": [
+    "The British painting story begins at court with the German Hans Holbein the Younger (1497–1543), who worked for Henry VIII from 1532 and left the definitive images of the dynasty: the portrait of Henry VIII (the famous frontal pose), The Ambassadors (1533, the anamorphic skull), and the miniature tradition. The Elizabethan and Stuart portraiture that followed: Nicholas Hilliard (miniatures), Anthony van Dyck (Flemish, court painter to Charles I from 1632 — the equestrian portraits), Peter Lely and Godfrey Kneller. The first great native-born British painter is William Hogarth (1697–1764): the satirist of the 'modern moral subjects' — A Rake's Progress, Marriage A-la-Mode, Gin Lane and Beer Street — the inventor of the pictorial story-sequence, and the campaigner whose efforts helped found the Royal Academy in 1768.",
+    "The Royal Academy of Arts (1768) made British art a profession: its first president was Sir Joshua Reynolds (1723–1792), the champion of the 'Grand Style' — history painting and society portraits — whose Discourses on Art were the rulebook of the Academy; his rival Thomas Gainsborough (1727–1788) painted the more lyrical portraits (The Blue Boy, 1770) and landscapes. Then came the golden age of landscape: J. M. W. Turner (1775–1851), the master of light and atmosphere — The Fighting Temeraire (1839, 'the national gallery's favourite painting'), Rain, Steam and Speed (1844), the late Venetian and sea pictures; and John Constable (1776–1837), the painter of the English countryside — The Hay Wain (1821), Salisbury Cathedral from the Meadows, the cloud studies — who said his paintings were 'of the scenes of my boyhood'. The two are the classic exam pair ('Turner = light and the sea; Constable = the English landscape'), and both are in the National Gallery and Tate Britain. The third name is often William Blake (1757–1827) — poet, engraver and visionary (Songs of Innocence, 1789; The Tyger; Jerusalem) — the artist who saw visions and printed his own illuminated books."
+   ],
+   "d": [
+    "Dates and works: Holbein — The Ambassadors 1533; van Dyck — court painter 1632; Hogarth — A Rake's Progress 1735, Gin Lane 1751, Marriage A-la-Mode 1743–45; the Royal Academy 1768, Reynolds its first president; Gainsborough — The Blue Boy c. 1770; Turner — The Fighting Temeraire 1839, Rain Steam and Speed 1844, 'The Slave Ship' 1840; Constable — The Hay Wain 1821; Blake — Songs of Innocence 1789, 'And did those feet in ancient time' (the hymn 'Jerusalem', set to music by Hubert Parry in 1916).",
+    "The Englishness of the landscape: Constable's Suffolk, the 'ferme ornée'; Turner's Thames and the Alps; the picturesque (William Gilpin, 1780s–90s) and the sublime (Edmund Burke, A Philosophical Enquiry, 1757); the 'English garden' (the landscape garden, 'Capability' Brown, 1716–1783 — the natural style that spread across Europe); the watercolour tradition (Cotman, Girtin). The 19th-century collections: the National Gallery founded 1824, the Tate Gallery (now Tate Britain) opened 1897; the Turner Bequest (1856) left about 300 paintings and 30,000 works on paper to the nation — the basis of Tate's Turner collection.",
+    "Vocabulary: 'portrait', 'landscape', 'history painting', 'genre painting', 'the Grand Style', 'the sublime', 'the picturesque', 'the Royal Academy's Summer Exhibition' (since 1769), 'the Royal Society of Arts' (1754), 'the Pre-Raphaelite Brotherhood' (1848 — see the next chapter), 'the Tate', 'the National Gallery', 'the National Portrait Gallery' (1856), 'the Wallace Collection', 'the Royal Collection'."
+   ],
+   "ex": [
+    "Trap: Turner and Constable were contemporaries (both died in the 1830s–40s) — Turner painted light and sea; Constable the English countryside.",
+    "Trap: Hans Holbein was German (from Augsburg), not English — he was Henry VIII's court painter."
+   ],
+   "f": [
+    "Hans Holbein the Younger (1497–1543) — Henry VIII's court painter; The Ambassadors 1533",
+    "Van Dyck — Charles I's court painter from 1632; Hilliard, Lely, Kneller — portraitists",
+    "William Hogarth (1697–1764) — A Rake's Progress, Marriage A-la-Mode, Gin Lane",
+    "Royal Academy of Arts founded 1768; Joshua Reynolds its first president",
+    "Reynolds — the 'Grand Style'; Discourses on Art; Gainsborough — The Blue Boy (c. 1770)",
+    "J. M. W. Turner (1775–1851) — The Fighting Temeraire 1839; Rain, Steam and Speed 1844",
+    "John Constable (1776–1837) — The Hay Wain 1821; cloud studies; Suffolk scenes",
+    "William Blake (1757–1827) — Songs of Innocence 1789; 'Jerusalem' (hymn by Parry, 1916)",
+    "The landscape garden — 'Capability' Brown; the picturesque — William Gilpin; the sublime — Burke 1757",
+    "National Gallery founded 1824; Tate Gallery opened 1897 (the Turner Bequest 1856)",
+    "National Portrait Gallery 1856; the Royal Academy Summer Exhibition since 1769",
+    "Vocabulary: portrait, landscape, history painting, genre painting, the Grand Style",
+    "Turner = light, sea and atmosphere; Constable = the English countryside",
+    "Blake printed his own illuminated books — poet, engraver and painter in one"
+   ],
+   "imgq": "Fighting Temeraire Turner painting",
+   "mq": [
+    {
+     "q": "Who painted The Fighting Temeraire?",
+     "o": [
+      "Turner",
+      "Constable",
+      "Reynolds",
+      "Hogarth"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who was the first president of the Royal Academy?",
+     "o": [
+      "Joshua Reynolds",
+      "Thomas Gainsborough",
+      "William Hogarth",
+      "John Constable"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "h": "The Pre-Raphaelites and the moderns: from 1848 to Hockney and Banksy",
+   "p": [
+    "The Pre-Raphaelite Brotherhood (1848) was a revolt of young painters — Dante Gabriel Rossetti, William Holman Hunt, John Everett Millais — against the academic rules of the Royal Academy: they wanted the sincerity, colour and detail of art 'before Raphael'. Their manifesto images: Millais's Ophelia (1851–52, the drowned Shakespearean heroine, painted from the model Elizabeth Siddal), Holman Hunt's The Light of the World (1851–53), Rossetti's Beata Beatrix. Their followers: William Morris (1834–1896) and Edward Burne-Jones — the second generation, who took the Pre-Raphaelite look into design, wallpaper, stained glass and the Arts and Crafts movement, and founded the Kelmscott Press (1891).",
+    "The 20th century: the Bloomsbury Group (Virginia Woolf, Vanessa Bell, Roger Fry — the 1910 'Manet and the Post-Impressionists' exhibition introduced modern art to Britain), the Vorticists (Wyndham Lewis, 1914), then the great figures: Ben Nicholson (abstract reliefs, 1930s), Henry Moore (1898–1986) — the sculptor of reclining figures and 'shelter drawings' of the Blitz, the most famous British sculptor; Barbara Hepworth (1903–1975), St Ives; Lucian Freud (1922–2011), the grandson of Sigmund Freud, painter of flesh — Benefits Supervisor Sleeping (1995) sold for £17m; Francis Bacon (1909–1992) — the screaming popes and the triptychs (Three Studies for Figures at the Base of a Crucifixion, 1944), the most disturbing and most expensive British painter (Three Studies of Lucian Freud, 1969 sold for $142m in 2013); David Hockney (b. 1937) — the Bradford-born painter of the California swimming pools (A Bigger Splash, 1967), the iPad drawings and the Yorkshire landscapes; and the Young British Artists (YBAs) of the 1990s — the Saatchi generation: Damien Hirst (The Physical Impossibility of Death in the Mind of Someone Living, 1991 — the shark in formaldehyde; For the Love of God, 2007 — the diamond skull), Tracey Emin (My Bed, 1998), Rachel Whiteread (House, 1993 — the Turner Prize 1993), and the anonymous street artist Banksy (b. c. 1974) — the stencil graffiti (girl with balloon; 'Exit Through the Gift Shop', 2010)."
+   ],
+   "d": [
+    "The Turner Prize: founded 1984, named after J. M. W. Turner, awarded by Tate to a contemporary British artist — the most controversial art prize in the world (past winners include Rachel Whiteread 1993, Damien Hirst 1995, Chris Ofili 1998; in 2019 all four nominees shared it; in 2020 the prize money went to ten artists instead). Other prizes: the John Moores Painting Prize; the BP Portrait Award.",
+    "The art market: London is one of the world's art capitals — Sotheby's (founded 1744) and Christie's (1766), both London houses; the big London fairs (Frieze, 2003); the 'YBAs' and the collector Charles Saatchi (the Saatchi Gallery, 1985); the Tate Modern (2000) has become one of the most visited galleries in the world. The auction record for a British artist: Francis Bacon, Three Studies of Lucian Freud — $142.4m, Christie's New York, 2013; Hockney's Portrait of an Artist (Pool with Two Figures) — $90.3m, 2018; Freud's Benefits Supervisor Sleeping — $33.6m (record for a living artist at the time, 2008).",
+    "Vocabulary: 'the Pre-Raphaelite Brotherhood (PRB)' 1848; 'Arts and Crafts movement' — William Morris; 'the Bloomsbury Group'; 'Vorticism' 1914; 'the St Ives School'; 'the Young British Artists (YBAs)'; 'the Turner Prize' (1984); 'the Saatchi Gallery'; 'Tate Modern' (the former Bankside power station, opened 2000); 'the Tate Britain', 'Tate Liverpool', 'Tate St Ives'."
+   ],
+   "ex": [
+    "Trap: Francis Bacon (1909–1992) the painter is not Francis Bacon (1561–1626) the philosopher — the exam likes the coincidence of the name.",
+    "Trap: the Turner Prize is named after the painter Turner, but awarded by Tate, not the National Gallery."
+   ],
+   "f": [
+    "Pre-Raphaelite Brotherhood, 1848: Rossetti, Holman Hunt, Millais",
+    "Millais — Ophelia (1851–52), model Elizabeth Siddal; Holman Hunt — The Light of the World",
+    "William Morris (1834–1896) and Burne-Jones — Arts and Crafts, Kelmscott Press 1891",
+    "Bloomsbury Group — Woolf, Vanessa Bell, Roger Fry; the 1910 Post-Impressionist exhibition",
+    "Vorticists — Wyndham Lewis, 1914",
+    "Henry Moore (1898–1986) — reclining figures, Blitz 'shelter drawings' — the great British sculptor",
+    "Barbara Hepworth (1903–1975) — St Ives",
+    "Lucian Freud (1922–2011) — Benefits Supervisor Sleeping (1995)",
+    "Francis Bacon (1909–1992) — Three Studies for Figures at the Base of a Crucifixion (1944)",
+    "Bacon's Three Studies of Lucian Freud — $142.4m in 2013 (the auction record for a British artist)",
+    "David Hockney (b. 1937) — A Bigger Splash (1967), the iPad drawings, Yorkshire landscapes",
+    "YBAs 1990s — Saatchi generation: Hirst (the shark 1991, the diamond skull 2007), Emin (My Bed 1998)",
+    "Rachel Whiteread — House 1993; Turner Prize 1993; 1984 the Turner Prize founded",
+    "Banksy — anonymous street artist; 'Exit Through the Gift Shop' (2010)",
+    "Tate Modern opened 2000 (Bankside power station); Tate Britain 1897",
+    "Sotheby's 1744, Christie's 1766 — the London auction houses"
+   ],
+   "imgq": "Tate Modern London",
+   "mq": [
+    {
+     "q": "Which painter is famous for the screaming popes and triptychs?",
+     "o": [
+      "Francis Bacon",
+      "Lucian Freud",
+      "David Hockney",
+      "Henry Moore"
+     ],
+     "a": 0
+    },
+    {
+     "q": "The Turner Prize is awarded by…",
+     "o": [
+      "Tate",
+      "the National Gallery",
+      "the Royal Academy",
+      "the British Museum"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "h": "Museums and galleries: the national collections",
+   "p": [
+    "The British Museum (founded 1753, opened 1759, in Montagu House; the present building by Sir Robert Smirke, 1823–52, with the Great Court by Foster + Partners, 2000) is the world's first national public museum and the greatest collection of world antiquities: the Rosetta Stone (196 BC — the key to Egyptian hieroglyphs, deciphered by Champollion in 1822), the Elgin Marbles (the Parthenon sculptures, brought by Lord Elgin 1801–12 — the long-running restitution dispute with Greece), the Egyptian mummies, the Sutton Hoo ship burial treasure (1939, Anglo-Saxon, c. 625), the Lindisfarne Gospels (c. 700), the Lewis Chessmen (in partnership with the National Museum of Scotland). It is free to enter, like all Britain's national museums since 2001.",
+    "The National Gallery (founded 1824; the building on Trafalgar Square, 1838, by William Wilkins) holds the greatest collection of Western European painting — its most famous works: Van Eyck's Arnolfini Portrait, Leonardo's Virgin of the Rocks, Turner's Fighting Temeraire, Constable's Hay Wain, Van Gogh's Sunflowers, Velázquez's Rokeby Venus. The National Portrait Gallery (1856, next door) — portraits of British monarchs and worthies; Tate Britain (1897, Millbank) — British art from 1500 to now; Tate Modern (2000, Bankside — the former power station) — international modern and contemporary art; the Victoria and Albert Museum (V&A, 1852, South Kensington — the museum of decorative arts and design, named after Queen Victoria and Prince Albert); the Science Museum (1857) and the Natural History Museum (1881, the Waterhouse building) next door; the Imperial War Museum (1917); the Royal Museums Greenwich (the National Maritime Museum, the Cutty Sark, the Royal Observatory — the Prime Meridian); the Ashmolean (Oxford, 1683 — the oldest university museum in the world); the Fitzwilliam (Cambridge, 1816); the Wallace Collection (London, Hertford House — Old Master paintings and French furniture); the Courtauld Institute (Somerset House); Sir John Soane's Museum (1833).",
+    "Outside London: the National Museum of Scotland (Edinburgh), the National Museum of Wales (Cardiff — Amgueddfa Cymru), the Ulster Museum (Belfast), the Museum of Liverpool, the Mary Rose Museum (Portsmouth) — and the great visitor numbers: the British Museum and Tate Modern are among the most visited museums in the world (British Museum about 6 million a year; Tate Modern, the National Gallery, the Natural History Museum about 5–6 million each). The museum vocabulary: 'the national collections', 'the trustees', 'the admission charge' (free admission to the national museums since 2001), 'the blockbuster exhibition', 'the restitution debate' (the Elgin Marbles; the Benin Bronzes; the Elgin/Parthenon marbles), 'provenance', 'the National Heritage Memorial Fund', 'the Lottery (the National Lottery Heritage Fund, 1994)'."
+   ],
+   "d": [
+    "Numbers and dates: British Museum 1753 (founded) / 1759 (opened); the Great Court 2000 (Norman Foster); the Rosetta Stone 196 BC — found by Napoleon's soldiers in 1799 at Rashid (Rosetta), ceded to Britain 1801, deciphered by Champollion 1822; the Elgin Marbles — Lord Elgin's removal 1801–12, bought by Parliament for £35,000 in 1816; the Sutton Hoo treasure — found 1939 by Basil Brown, the ship burial of an Anglo-Saxon king (c. 625); the Lindisfarne Gospels c. 700 (British Library); the Magna Carta (1215) — British Library (two originals); the Beowulf manuscript (British Library); the National Gallery 1824; Tate 1897; Tate Modern 2000; the V&A 1852; the Natural History Museum 1881; the Ashmolean 1683the Codex Sinaiticus and the manuscripts of the Beatles's lyrics (including 'Yesterday'). .",
+    "The British Library (1973, the new building at St Pancras 1998, designed by Colin St John Wilson) — the national library, with the manuscripts: Beowulf, the Lindisfarne Gospels, Magna Carta (two), the Codex Sinaiticus and the manuscripts of the Beatles's lyrics (including 'Yesterday'). The other libraries: the Bodleian (Oxford, 1602), the Wren Library (Trinity College, Cambridge), the National Library of Scotland (Edinburgh), the National Library of Wales (Aberystwyth).",
+    "The museum-list for the quiz: 'the Rosetta Stone — the British Museum'; 'the Elgin Marbles — the British Museum'; 'the Sutton Hoo treasure — the British Museum'; 'the Lindisfarne Gospels — the British Library'; 'the Rokeby Venus — the National Gallery'; 'the Arnolfini Portrait — the National Gallery (Van Eyck)'; 'Sunflowers — the National Gallery'; 'the Great Court — the British Museum (Foster)'; 'the Waterhouse building — the Natural History Museum'; 'the Prime Meridian — the Royal Observatory, Greenwich'."
+   ],
+   "ex": [
+    "Trap: the Rosetta Stone is in the British Museum, not the Egyptian Museum in Cairo (and not the Louvre).",
+    "Trap: the Elgin/Parthenon Marbles are in the British Museum — the restitution dispute is with Greece."
+   ],
+   "f": [
+    "British Museum founded 1753, opened 1759 — the first national public museum",
+    "British Museum building: Smirke 1823–52; Great Court by Norman Foster 2000",
+    "Rosetta Stone 196 BC — found 1799, deciphered by Champollion 1822; British Museum",
+    "Elgin/Parthenon Marbles — Lord Elgin 1801–12, bought by Parliament 1816; restitution dispute",
+    "Sutton Hoo ship burial treasure — found 1939, Anglo-Saxon c. 625; British Museum",
+    "Lindisfarne Gospels c. 700; Beowulf manuscript; Magna Carta — British Library",
+    "British Library 1973; new St Pancras building 1998 (Colin St John Wilson)",
+    "National Gallery 1824 (Trafalgar Square 1838): Arnolfini Portrait, Sunflowers, Fighting Temeraire",
+    "National Portrait Gallery 1856; Tate Britain 1897; Tate Modern 2000 (Bankside power station)",
+    "V&A 1852 — decorative arts and design; Science Museum 1857; Natural History Museum 1881",
+    "Ashmolean 1683 — the oldest university museum; Fitzwilliam 1816; Wallace Collection",
+    "Free admission to national museums since 2001; c. 6 million visitors to the British Museum",
+    "Royal Museums Greenwich: Prime Meridian, Cutty Sark, National Maritime Museum",
+    "National Museum of Scotland (Edinburgh), Amgueddfa Cymru (Cardiff), Ulster Museum (Belfast)",
+    "The restitution debate: Elgin Marbles, Benin Bronzes"
+   ],
+   "imgq": "Rosetta Stone British Museum",
+   "mq": [
+    {
+     "q": "Where is the Rosetta Stone?",
+     "o": [
+      "the British Museum",
+      "the Louvre",
+      "the Egyptian Museum, Cairo",
+      "the British Library"
+     ],
+     "a": 0
+    },
+    {
+     "q": "The Elgin Marbles came from…",
+     "o": [
+      "the Parthenon in Athens",
+      "the Acropolis of Rome",
+      "the Temple of Artemis",
+      "the Colosseum"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

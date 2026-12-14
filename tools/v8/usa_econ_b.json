@@ -1,0 +1,121 @@
+{
+ "key": "usa-econ",
+ "blocks": [
+  {
+   "h": "Taxes, the budget and the national debt",
+   "p": [
+    "The American tax system is a 'fiscal federalism': three levels — federal, state and local — each with its own taxes. The federal government raises most of its money from the individual income tax (about 45–50% of federal revenue — progressive, with rates from 10% to 37% in seven brackets), the payroll tax (about 30–35% — Social Security and Medicare, the FICA deductions, 6.2% + 1.45% each from employee and employer), the corporate income tax (21% since the 2017 Tax Cuts and Jobs Act, down from 35%), and excise taxes; the states rely on sales taxes and their own income taxes (no income tax in seven states — e.g. Texas, Florida, Nevada, Washington, Wyoming, South Dakota, Tennessee; no sales tax in five — e.g. Oregon, Montana, New Hampshire, Delaware, Alaska); the local governments on the property tax. April 15 is 'Tax Day' — the deadline for the federal return, filed with the IRS (the Internal Revenue Service). The founding fact: the Constitution (Article I, Section 8) gives Congress the power to 'lay and collect Taxes', but the income tax came only with the 16th Amendment (1913) — before it, tariffs were the main federal revenue (the government of the 19th century was funded by the tariff).",
+    "The big federal programmes: Social Security (1935 — the old-age pension; about $1.5 trillion a year), Medicare (1965 — about $1.1 trillion), Medicaid (1965 — about $600 billion federal share), defence (about $900 billion — about 13–14% of federal spending; about 3.3–3.4% of GDP), interest on the debt (about $1.1 trillion a year — now more than the defence budget — the 2025 fact: interest passed defence as a budget line), veterans, education, transport. The entitlement programmes (Social Security, Medicare, Medicaid) are 'mandatory spending' — set by law, not by the annual budget; 'discretionary spending' is the part Congress votes every year (defence + non-defence); about 70% of federal spending is mandatory. The budget process: the President proposes (the OMB), Congress passes the appropriations bills (12 of them), the fiscal year runs from 1 October to 30 September — and when the bills are late, 'continuing resolutions' and 'government shutdowns' (the longest: 43 days, 1 October–12 November 2025 — over the ACA subsidies; the second: 35 days, 2018–19 — over the border wall).",
+    "The debt and the deficit: the 'deficit' is the yearly gap (spending minus revenue); the 'debt' is the accumulated total. The federal debt passed $37 trillion in August 2025 and $38 trillion in October 2025 (about 100% of GDP — the highest ratio since 1946); the 'debt ceiling' (the statutory limit on borrowing — suspended and raised dozens of times; the 2023 Fiscal Responsibility Act suspended it to January 2025; the 2025 'One Big Beautiful Bill' raised it by $5 trillion); the debt is held by the public (about 70–80%: foreign holders about 25% — Japan the largest foreign holder, then the UK and China; the Fed; US banks and funds) and by the government itself (the Social Security trust fund 'intragovernmental' debt about 20–25%). The exam's key figures: deficit about 6% of GDP (2025); the debt about $38 trillion; 'debt held by the public' about $30 trillion; interest about $1.1 trillion a year; the debt-to-GDP ratio about 100% (projected to reach 120%+ by the 2030s — the CBO)."
+   ],
+   "d": [
+    "The tax vocabulary: 'progressive' (higher rates on higher incomes), 'regressive' (the sales tax, the payroll tax), 'the marginal rate' (the top bracket 37%), 'the effective rate', 'the 1040 form', 'the W-2', 'withholding', 'the standard deduction', 'the itemised deduction', 'the child tax credit', 'the EITC', 'the estate tax' (the 'death tax' — 40% above about $14 million), 'the capital gains tax' (20% long-term for the top), 'the Alternative Minimum Tax', 'the FICA' payroll taxes (6.2% Social Security up to the wage cap — $176,100 in 2025; 1.45% Medicare), 'Tax Day' — 15 April.",
+    "The history: tariffs were the main revenue in the 19th century; the income tax first came in 1862 (the Civil War — Lincoln's Internal Revenue Act); the 1894 income tax was struck down (Pollock v. Farmers' Loan, 1895); the 16th Amendment 1913 brought the modern income tax (starting at 1% — 7% top); the withholding system was introduced in 1943 (the 'Ruml Plan'); the top rate reached 94% in 1944–45 (the Second War Revenue Act); Kennedy cut the top rate to 70% (1964), Reagan to 28% (1986), the 1990s back to 39.6%, the 2017 TCJA to 37%; the corporate rate: 35% → 21% (2017–18); the 2025 'One Big Beautiful Bill Act' (the tax cuts made permanent, tipped income and Social Security deductions, and the debt-ceiling rise).",
+    "The budget numbers to quote: federal spending about $7 trillion a year; revenue about $5.2 trillion; the deficit about $1.8 trillion (c. 6% of GDP, 2025); the debt about $38 trillion (October 2025; about 100% of GDP); interest about $1.1 trillion — more than defence; the mandatory share about 70%; the fiscal year starts 1 October; the longest shutdown 43 days (2025); the debt ceiling raised in 2025 by $5 trillion; foreign holders: Japan, UK, China; the CBO projection: the debt to 118% of GDP by 2035."
+   ],
+   "ex": [
+    "Trap: the income tax is NOT in the original Constitution — it took the 16th Amendment (1913); tariffs funded the 19th-century government.",
+    "Trap: the 'deficit' is annual, the 'debt' is the accumulated total — and the debt ceiling is a limit on the debt, not a budget."
+   ],
+   "f": [
+    "Three levels: federal (income, payroll, corporate), state (sales, income), local (property)",
+    "Individual income tax c. 45–50% of federal revenue — seven brackets, 10% to 37%",
+    "Payroll tax (FICA): 6.2% Social Security + 1.45% Medicare, split employee/employer",
+    "Corporate tax 21% since 2017 (was 35%); top marginal rate 37%",
+    "7 states have no income tax; April 15 is Tax Day; the IRS",
+    "16th Amendment 1913 — the income tax; tariffs were the 19th-century revenue",
+    "Top rate history: 94% in 1944–45; 70% (1964); 28% (1986); 37% (2017)",
+    "Social Security c. $1.5T, Medicare c. $1.1T, Medicaid c. $600B, defence c. $900B, interest c. $1.1T",
+    "Interest on the debt now exceeds defence spending (2025)",
+    "Entitlements = mandatory spending (about 70% of federal spending); the 12 appropriations bills are discretionary",
+    "Fiscal year 1 October – 30 September; continuing resolutions; shutdowns",
+    "Longest shutdown: 43 days (1 Oct – 12 Nov 2025); second: 35 days (2018–19)",
+    "Federal debt: $37 trillion Aug 2025; $38 trillion Oct 2025; about 100% of GDP",
+    "Debt held by the public c. $30T; foreign holders c. 25%: Japan, UK, China",
+    "Deficit c. $1.8T (c. 6% of GDP); debt ceiling raised by $5T in 2025",
+    "2017 Tax Cuts and Jobs Act: corporate 35% → 21%; 2025 'One Big Beautiful Bill'"
+   ],
+   "imgq": "Internal Revenue Service building Washington",
+   "mq": [
+    {
+     "q": "What is 'Tax Day' in the United States?",
+     "o": [
+      "April 15",
+      "1 October",
+      "15 March",
+      "31 December"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which amendment created the federal income tax?",
+     "o": [
+      "the 16th Amendment (1913)",
+      "the 5th Amendment",
+      "the 14th Amendment",
+      "the 10th Amendment"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "h": "Trade, tariffs and the global economy",
+   "p": [
+    "The United States is the world's largest importer and the second-largest exporter of goods; trade (exports + imports) is about 25% of GDP — a lower share than in most countries, and a fact the exam likes: the US economy is relatively closed. The three biggest trading partners: Canada, Mexico and China (together about 40% of US goods trade); the largest exports are goods like aircraft (Boeing), semiconductors, machinery — and services: education, tourism, financial services, software, the entertainment industry ('the Hollywood trade balance' — the US runs a large surplus in services). The trade deficit — imports exceed exports — has been the central political fact since the 1970s: a goods deficit of about $1.2 trillion in 2024 (the largest ever), with China the largest single-country deficit (about $300bn).",
+    "The treaties and organisations: the General Agreement on Tariffs and Trade (GATT, 1947 — the post-war tariff-cutting framework; the US the chief architect; the Kennedy Round, the Tokyo Round, the Uruguay Round) and the World Trade Organization (WTO, 1995, Geneva — the dispute-settlement 'court' of world trade); the North American Free Trade Agreement (NAFTA, signed by Bush Sr., ratified by Clinton, in force 1 January 1994 — the US, Canada, Mexico, the first big 'free trade area' of the modern type) replaced by the United States–Mexico–Canada Agreement (USMCA, signed 30 November 2018, in force 1 July 2020 — stricter car 'rules of origin' at 75%, a wage floor, a 'sunset clause' and the six-year joint review); the Trans-Pacific Partnership (TPP — signed by Obama's team in 2016, withdrawn by Trump in January 2017; the other 11 states revived it as the CPTPP); the US–China 'phase one' deal (2020). The 2026 turning point: at the USMCA joint review on 1 July 2026 the US declined to renew the agreement 'in its current form' — it remains in force, with annual reviews to 2036 and bilateral US–Mexico negotiations going on; Canada and Mexico had agreed to a 16-year extension.",
+    "The tariff war is the exam's big story. Tariffs are taxes on imports — in the American system, the Constitution gives Congress the power 'to regulate Commerce with foreign Nations' and 'to lay and collect… Duties'; Congress has delegated much of the power to the President (Section 232 of the Trade Expansion Act 1962 — 'national security' tariffs; Section 301 of the Trade Act of 1974 — unfair-trade remedies; IEEPA — emergency economic powers). The 2018–19 tariffs on China (Section 301: about $370 billion of goods, rates 7.5–25%) opened the 'trade war'. The second Trump administration's 2025 tariffs: the April 2025 'reciprocal' tariffs under IEEPA (10% baseline, higher 'reciprocal' rates for dozens of states; China's effective rate reached about 145% in May 2025), the Section 232 tariffs (steel and aluminium at 50% from June 2025, autos and parts 25%) — and then the Supreme Court's decision of 20 February 2026 (Learning Resources v. Trump / Trump v. V.O.S. Selections) that IEEPA does not authorise tariffs: the IEEPA tariffs were struck down and refunds begun (CBP's CAPE system); the administration bridged with a 10% Section 122 tariff (24 February–24 July 2026, the 150-day statutory limit) and from 24 July 2026 put in place new Section 301 'forced-labour' tariffs of 10–12.5% on imports from 60 economies. The effective US tariff rate rose to about 15–20% — the highest since the 1930s–40s; 'the tariff is a tax on consumers' is the economists' standard line (the 'deadweight loss')."
+   ],
+   "d": [
+    "The trade numbers: goods and services trade about $6.9 trillion (2024); the goods deficit about $1.2 trillion; exports about $3.3 trillion; imports about $4.5 trillion; services surplus about $290 billion; top partners: Canada (about $910bn total trade), Mexico (about $840bn), China (about $580–690bn — falling in 2025–26); the largest deficit: China, then Mexico, Vietnam, Germany, Japan; the biggest ports: Los Angeles/Long Beach, New York/New Jersey; the 'Chile–Singapore etc.'; the 'US–Korea FTA (KORUS 2012)', the 'US–Israel FTA (1985, the first)', the 'US–Australia FTA (2005)'.",
+    "The 2025–26 tariff timeline: 1 February 2025 — IEEPA tariffs on Canada, Mexico, China (fentanyl/migration); 4 April 2025 — the 'reciprocal' tariffs (10% baseline; China's rate escalated to 125–145%); May 2025 — the US–China truce (Geneva; the 'London' and 'Stockholm' rounds; the 'TikTok deal'); 1 September 2025 — India's 50% tariffs; 20 February 2026 — SCOTUS strikes the IEEPA tariffs; 24 February 2026 — the Section 122 10% bridge; 24 July 2026 — the Section 301 forced-labour tariffs (10–12.5% on 60 economies; China's aggregate Section 301 at 37.5%); 1 July 2026 — USMCA not renewed. The Section 232 tariffs remain: steel, aluminium, copper 50%; autos 25%; lumber; pharmaceuticals and semiconductors under investigation.",
+    "Trade vocabulary: 'tariff' (a tax on imports), 'quota', 'embargo', 'sanction', 'protectionism', 'free trade', 'fair trade', 'most-favoured nation (MFN) treatment', 'the rules of origin', 'the customs union', 'the free-trade area', 'the trade deficit', 'the trade surplus', 'the 'beggar-thy-neighbour'', 'Smoot–Hawley' (the Tariff Act of 1930 — raised tariffs to about 60% average and deepened the Depression; the classic exam example of a tariff disaster), 'the 'Trump tariffs'', 'the effective tariff rate'."
+   ],
+   "ex": [
+    "Trap: NAFTA was in force from 1994 and was replaced by the USMCA on 1 July 2020 — don't say 'NAFTA is the current agreement'.",
+    "Trap: in February 2026 the Supreme Court struck down the IEEPA tariffs; tariffs now rest on Section 232, Section 301 and (from July 2026) the new Section 301 forced-labour duties — not on IEEPA."
+   ],
+   "f": [
+    "Trade c. 25% of US GDP — a relatively closed economy; the largest importer in the world",
+    "Top partners: Canada, Mexico, China (c. 40% of goods trade); largest deficit: China",
+    "Goods deficit c. $1.2 trillion (2024, record); services surplus c. $290bn",
+    "GATT 1947 — the post-war tariff framework; WTO 1995 — Geneva, dispute settlement",
+    "NAFTA in force 1 January 1994 (Bush Sr. signed, Clinton ratified)",
+    "USMCA in force 1 July 2020: rules of origin 75%, sunset clause, 6-year review",
+    "1 July 2026: US did not renew USMCA 'in its current form'; annual reviews to 2036; US–Mexico talks",
+    "TPP signed 2016, withdrawn January 2017 → CPTPP (11 states); the UK joined 2023",
+    "Tariff powers: Congress delegates — Section 232 (1962), Section 301 (1974), IEEPA",
+    "2018–19 China tariffs (Section 301, c. $370bn); the trade war",
+    "April 2025 'reciprocal' IEEPA tariffs; China's effective rate about 145% in May 2025",
+    "20 February 2026: SCOTUS strikes the IEEPA tariffs (Learning Resources v. Trump)",
+    "Section 122 bridge: 10% from 24 February 2026, 150-day limit to 24 July 2026",
+    "24 July 2026: Section 301 forced-labour tariffs 10–12.5% on 60 economies; China 37.5% total",
+    "Section 232 stays: steel/aluminium/copper 50%, autos 25%; effective tariff rate c. 15–20%",
+    "Smoot–Hawley 1930 — the classic tariff disaster; 'the tariff is a tax'"
+   ],
+   "imgq": "Port of Los Angeles container ship",
+   "mq": [
+    {
+     "q": "Which agreement replaced NAFTA in 2020?",
+     "o": [
+      "the USMCA",
+      "the CPTPP",
+      "the WTO",
+      "the GATT"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did the Supreme Court decide about the IEEPA tariffs in February 2026?",
+     "o": [
+      "that IEEPA does not authorise the President to impose tariffs",
+      "that the tariffs were constitutional",
+      "that tariffs are unconstitutional in general",
+      "that Congress may not delegate trade powers"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

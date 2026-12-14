@@ -316,5 +316,64 @@ null
 "usa-gov-07.jpg",
 "usa-gov-08.jpg",
 "usa-gov-09.jpg"
+],
+"uk-arts": [
+"uk-arts-01.jpg",
+"uk-arts-02.jpg",
+"uk-arts-03.jpg",
+"uk-arts-04.jpg",
+"uk-arts-05.jpg",
+"uk-arts-06.jpg",
+"uk-arts-07.jpg"
+],
+"uk-lang": [
+"uk-lang-01.jpg",
+"uk-lang-02.jpg",
+"uk-lang-03.jpg",
+"uk-lang-04.jpg",
+"uk-lang-05.jpg",
+"uk-lang-06.jpg",
+"uk-lang-07.jpg",
+"uk-lang-08.jpg"
+],
+"uk-media": [
+"uk-media-01.jpg",
+"uk-media-02.jpg",
+"uk-media-03.jpg",
+"uk-media-04.jpg"
+],
+"uk-soc": [
+"uk-soc-01.jpg",
+"uk-soc-02.jpg",
+"uk-soc-03.jpg",
+"uk-soc-04.jpg",
+"uk-soc-05.jpg",
+"uk-soc-06.jpg"
+],
+"uk-world": [
+"uk-world-01.jpg",
+"uk-world-02.jpg",
+"uk-world-03.jpg",
+"uk-world-04.jpg",
+"uk-world-05.jpg"
+],
+"usa-econ": [
+"usa-econ-01.jpg",
+"usa-econ-02.jpg",
+"usa-econ-03.jpg",
+"usa-econ-04.jpg",
+"usa-econ-05.jpg",
+"usa-econ-06.jpg",
+"usa-econ-07.jpg",
+"usa-econ-08.jpg"
+],
+"usa-soc": [
+"usa-soc-01.jpg",
+"usa-soc-02.jpg",
+"usa-soc-03.jpg",
+"usa-soc-04.jpg",
+"usa-soc-05.jpg",
+"usa-soc-06.jpg",
+"usa-soc-07.jpg"
 ]
 }

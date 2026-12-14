@@ -1,0 +1,356 @@
+{
+ "uk-media": [
+  {
+   "q": "What does 'Fleet Street' stand for?",
+   "o": [
+    "the national press",
+    "the BBC",
+    "the advertising industry",
+    "the House of Lords"
+   ],
+   "a": 0,
+   "why": "The street of the printers and newspapers until the 1980s."
+  },
+  {
+   "q": "Which is the oldest national daily newspaper?",
+   "o": [
+    "The Times (1785)",
+    "The Guardian (1821)",
+    "The Daily Telegraph (1855)",
+    "The Daily Mail (1896)"
+   ],
+   "a": 0,
+   "why": "The Times, founded by John Walter in 1785."
+  },
+  {
+   "q": "Which is the oldest Sunday newspaper in the world?",
+   "o": [
+    "The Observer (1791)",
+    "The Sunday Times",
+    "The Mail on Sunday",
+    "The Sunday Telegraph"
+   ],
+   "a": 0,
+   "why": "Founded 1791, now owned by the Guardian group."
+  },
+  {
+   "q": "The Economist (1843) is…",
+   "o": [
+    "a weekly news magazine",
+    "a daily broadsheet",
+    "a tabloid",
+    "a satirical magazine"
+   ],
+   "a": 0,
+   "why": "It calls itself a newspaper but is a weekly magazine."
+  },
+  {
+   "q": "A 'red top' is…",
+   "o": [
+    "a popular tabloid newspaper",
+    "a quality broadsheet",
+    "a Sunday supplement",
+    "a press regulator"
+   ],
+   "a": 0,
+   "why": "The Sun, Mirror and Star have red mastheads."
+  },
+  {
+   "q": "The 'quality press' means…",
+   "o": [
+    "the broadsheets",
+    "the tabloids",
+    "the Sunday papers",
+    "the local papers"
+   ],
+   "a": 0,
+   "why": "The Times, Telegraph, Guardian, FT, Independent."
+  },
+  {
+   "q": "Which newspaper is owned by the Scott Trust?",
+   "o": [
+    "The Guardian",
+    "The Times",
+    "The Daily Mail",
+    "The Sun"
+   ],
+   "a": 0,
+   "why": "The trust model means it has no proprietor."
+  },
+  {
+   "q": "The phone-hacking scandal closed which newspaper in 2011?",
+   "o": [
+    "the News of the World",
+    "The Sun",
+    "the Daily Mirror",
+    "the Sunday Express"
+   ],
+   "a": 0,
+   "why": "Rupert Murdoch's biggest-selling Sunday paper."
+  },
+  {
+   "q": "The Leveson Inquiry (2011–12) investigated…",
+   "o": [
+    "the ethics and practices of the press",
+    "BBC salaries",
+    "TV licence evasion",
+    "the football transfer market"
+   ],
+   "a": 0,
+   "why": "It followed the phone-hacking scandal."
+  },
+  {
+   "q": "The press is called 'the fourth estate' because…",
+   "o": [
+    "it watches the other powers of the state",
+    "it is the fourth largest industry",
+    "it is based in the fourth city of the UK",
+    "it prints four editions a day"
+   ],
+   "a": 0,
+   "why": "The press as a check on the Lords, Commons and Church."
+  },
+  {
+   "q": "Where did Murdoch's News International move in 1986, breaking the print unions?",
+   "o": [
+    "Wapping",
+    "Canary Wharf",
+    "Fleet Street",
+    "Westminster"
+   ],
+   "a": 0,
+   "why": "The Wapping dispute ended the old Fleet Street."
+  },
+  {
+   "q": "In which year was the British Broadcasting Company founded?",
+   "o": [
+    "1922",
+    "1927",
+    "1936",
+    "1955"
+   ],
+   "a": 0,
+   "why": "It became the Corporation by Royal Charter in 1927."
+  },
+  {
+   "q": "Who said the BBC should 'inform, educate and entertain'?",
+   "o": [
+    "John Reith",
+    "Tim Davie",
+    "Lord Curzon",
+    "David Lloyd George"
+   ],
+   "a": 0,
+   "why": "Reith, the first general manager of the BBC."
+  },
+  {
+   "q": "How is the BBC funded?",
+   "o": [
+    "the television licence fee",
+    "advertising",
+    "government grants",
+    "subscriptions"
+   ],
+   "a": 0,
+   "why": "£180 a year from April 2026; no ads on domestic services."
+  },
+  {
+   "q": "How much is the colour TV licence fee from 1 April 2026?",
+   "o": [
+    "£180 a year",
+    "£159 a year",
+    "£174.50 a year",
+    "£200 a year"
+   ],
+   "a": 0,
+   "why": "Up £5.50; black-and-white £60.50."
+  },
+  {
+   "q": "Who regulates British broadcasting?",
+   "o": [
+    "Ofcom",
+    "IPSO",
+    "the BBC Board",
+    "the Press Complaints Commission"
+   ],
+   "a": 0,
+   "why": "The Office of Communications — its Broadcasting Code has the 9pm watershed."
+  },
+  {
+   "q": "What is the BBC's streaming service called?",
+   "o": [
+    "BBC iPlayer",
+    "BBC Sounds",
+    "BritBox",
+    "BBC Player"
+   ],
+   "a": 0,
+   "why": "Sounds is the radio and podcast service."
+  },
+  {
+   "q": "The Archers is…",
+   "o": [
+    "the world's longest-running radio soap",
+    "a TV drama",
+    "a satirical magazine",
+    "a children's programme"
+   ],
+   "a": 0,
+   "why": "On BBC Radio 4 since 1951."
+  },
+  {
+   "q": "ITV appeared in…",
+   "o": [
+    "1955",
+    "1922",
+    "1936",
+    "1964"
+   ],
+   "a": 0,
+   "why": "The first commercial broadcaster — funded by advertising."
+  },
+  {
+   "q": "Channel 4 was launched in…",
+   "o": [
+    "1982",
+    "1955",
+    "1964",
+    "1997"
+   ],
+   "a": 0,
+   "why": "Publicly owned, commercially funded; privatisation abandoned in 2023."
+  },
+  {
+   "q": "The world's first regular high-definition TV service began on 2 November 1936 at…",
+   "o": [
+    "Alexandra Palace",
+    "Crystal Palace",
+    "Wembley",
+    "Broadcasting House"
+   ],
+   "a": 0,
+   "why": "The BBC's service: Alexandra Palace, London."
+  },
+  {
+   "q": "Which is the world's longest-running TV soap?",
+   "o": [
+    "Coronation Street",
+    "EastEnders",
+    "Emmerdale",
+    "Brookside"
+   ],
+   "a": 0,
+   "why": "ITV, from 9 December 1960, set in 'Weatherfield'."
+  },
+  {
+   "q": "EastEnders is set in…",
+   "o": [
+    "Albert Square, the East End of London",
+    "Weatherfield, Manchester",
+    "the Yorkshire Dales",
+    "Liverpool docks"
+   ],
+   "a": 0,
+   "why": "BBC, first broadcast 19 February 1985."
+  },
+  {
+   "q": "Doctor Who first appeared in…",
+   "o": [
+    "1963",
+    "1955",
+    "1970",
+    "1985"
+   ],
+   "a": 0,
+   "why": "The longest-running science-fiction series in the world."
+  },
+  {
+   "q": "The world's longest-running current-affairs programme is…",
+   "o": [
+    "Panorama (1953)",
+    "Newsnight",
+    "Tonight",
+    "Question Time"
+   ],
+   "a": 0,
+   "why": "BBC's flagship, since 1953."
+  },
+  {
+   "q": "The television 'watershed' is…",
+   "o": [
+    "9pm",
+    "8pm",
+    "10pm",
+    "11pm"
+   ],
+   "a": 0,
+   "why": "Ofcom's code allows adult content only after it."
+  },
+  {
+   "q": "Which programme began in 1982 as the first broadcast on Channel 4?",
+   "o": [
+    "Countdown",
+    "Mastermind",
+    "University Challenge",
+    "Blue Peter"
+   ],
+   "a": 0,
+   "why": "The quiz of letters and numbers was Channel 4's launch programme."
+  },
+  {
+   "q": "The Great British Bake Off is famous for…",
+   "o": [
+    "the tent, the technical challenge and the handshake",
+    "the viva and the showdown",
+    "the stocks and the slime",
+    "the island and the bushtucker trial"
+   ],
+   "a": 0,
+   "why": "BBC from 2010, then Channel 4 from 2017."
+  },
+  {
+   "q": "Strictly Come Dancing is the British version of…",
+   "o": [
+    "Dancing with the Stars",
+    "The Masked Singer",
+    "Got Talent",
+    "Big Brother"
+   ],
+   "a": 0,
+   "why": "BBC's dance competition began in 2004."
+  },
+  {
+   "q": "Which sitcom was the first British format sold to American television?",
+   "o": [
+    "The Office",
+    "Fawlty Towers",
+    "Blackadder",
+    "Yes Minister"
+   ],
+   "a": 0,
+   "why": "Ricky Gervais's 2001–03 series; the US version followed in 2005."
+  },
+  {
+   "q": "The BAFTA awards are given for…",
+   "o": [
+    "film and television",
+    "pop music",
+    "literature",
+    "the theatre"
+   ],
+   "a": 0,
+   "why": "British Academy of Film and Television Arts."
+  },
+  {
+   "q": "BBC Radio 4 is best known for…",
+   "o": [
+    "news, drama and the Archers",
+    "classical music",
+    "pop music",
+    "sport only"
+   ],
+   "a": 0,
+   "why": "Radio 1 is pop; Radio 3 classical; 5 Live sport."
+  }
+ ]
+}

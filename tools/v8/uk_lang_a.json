@@ -1,0 +1,235 @@
+{
+ "key": "uk-lang",
+ "group": "uk",
+ "order": 12,
+ "title": "The English language",
+ "icon": "🔤",
+ "desc": "How English was built: Old English, 1066 and French, the Great Vowel Shift, dictionaries, accents, British vs American, the languages of the Isles.",
+ "intro": "The olympiad reading lists (Crystal, The Cambridge Encyclopedia of the English Language; Локкет, «Английский язык: вчера, сегодня, завтра»; O'Driscoll, Britain) all begin with the same idea: the language is itself a country-studies subject. Exámenes ask where English came from, who wrote the first dictionary, why British and American spelling differ, what RP and Estuary English are, and which languages are spoken besides English in the British Isles. This topic follows that map: the Germanic roots, the French layer of 1066, the Renaissance, the dictionaries, the sounds, the two big varieties, and the Celtic languages.",
+ "blocks": [
+  {
+   "h": "The family tree: Indo-European to Old English",
+   "p": [
+    "English is a West Germanic language, a member of the Indo-European family — a close cousin of German, Dutch and Frisian, not of French or Latin, even though about half of its modern vocabulary comes from Latin and French. The family tree runs: Indo-European → Germanic → West Germanic → Old English. The speakers arrived in Britain in the fifth century AD: the Angles (from Angeln, in modern Germany — their name became 'Englisc' and 'England'), the Saxons and the Jutes, invited as mercenaries after the Roman legions left in 410 and then settling in force. The Celtic peoples they displaced — Britons, and in the north the Picts — left almost no vocabulary behind except in place names (London, Dover, Kent, the rivers Avon and Thames).",
+    "Old English (c. 450–1150) was a heavily inflected Germanic language with a rich poetic tradition. Its four main dialects were Northumbrian, Mercian, West Saxon and Kentish; the standard is West Saxon because King Alfred the Great (reigned 871–899), who defended Wessex against the Vikings and commissioned translations from Latin, made it the language of his court, law and schools. The masterpiece is Beowulf, an epic of some 3,182 lines about a Geatish hero who fights the monster Grendel — composed orally perhaps around 700–800 and preserved in a single manuscript written about the year 1000 (the Nowell Codex, now in the British Library). The Anglo-Saxon Chronicle, begun in Alfred's reign, is the great prose monument.",
+    "The Vikings mattered to the vocabulary. Their settlement of the Danelaw after the Treaty of Wedmore (878) put Norse speakers side by side with English speakers for two centuries; the two Germanic languages were similar enough to mix. Many everyday Norse words won: sky, skin, egg, knife, husband, law, bread, sister, take, give, get, both, same — and even the pronouns they, them and their. Norse also gave the verb forms that survive in dialect and in standard 'was/were'. Old English was the language of a literate Christian culture: about 24,000 words survive in the record, roughly 85% of them lost, and modern English keeps only around 4,500 Old English roots — but those roots make up the grammatical skeleton of the language."
+   ],
+   "d": [
+    "The dates worth knowing: the Roman legions left in 410; the traditional date for the arrival of the Anglo-Saxons is 449 (the Venerable Bede, in his Ecclesiastical History of the English People, written 731, gives the date and names their leaders Hengist and Horsa); the Christian mission of St Augustine arrived in Kent in 597 and brought literacy and Latin script; the Viking Great Army landed in 865; Alfred's victory at Edington (878) produced the Danelaw; the kingdom of England was unified under Athelstan (927).",
+    "Old English looks foreign. A sample: 'Hwæt! Wē Gār-Dena in geārdagum, þēodcyninga, þrym gefrūnon' — 'Listen! We have heard of the glory of the kings of the Spear-Danes in days gone by', the opening of Beowulf. The letters þ (thorn) and ð (eth) mean 'th', æ is a vowel — signs that modern texts no longer use. The first English poet known by name is Cædmon (7th century), whose hymn was recorded by Bede; the first named author of English prose is King Alfred, who wrote with scholars he gathered at court.",
+    "Why the language changed for ever: the Scandinavian settlement did not just add words, it simplified the endings. When two close languages are spoken by mixed families, the complex Old English case endings (nominative, accusative, dative, genitive; strong and weak adjectives) degrade fast, and the word order becomes fixed — the 'subject–verb–object' pattern that English still has. This is one of the standard exam explanations for why English lost its grammar while German kept its own: the Viking contact was the accelerator."
+   ],
+   "ex": [
+    "Trap: Beowulf is Old English (c. 700–1000), not Middle English — and it is not by Shakespeare, nor by Chaucer.",
+    "Trap: English is a Germanic language; it is not a Romance language, however many Latin and French words it borrowed."
+   ],
+   "f": [
+    "West Germanic language, Indo-European family — close to German, Dutch, Frisian",
+    "Angles, Saxons, Jutes arrived from the continent from the 5th century (traditional date 449, Bede)",
+    "Roman legions left Britain in 410; St Augustine's mission arrived 597",
+    "Old English (c. 450–1150): inflected, four dialects — Northumbrian, Mercian, West Saxon, Kentish",
+    "West Saxon was the standard — King Alfred the Great, 871–899",
+    "Alfred: translations from Latin, the Anglo-Saxon Chronicle (from the 890s)",
+    "Beowulf: epic poem, 3,182 lines, manuscript c. 1000 (Nowell Codex, British Library)",
+    "The Vikings settled the Danelaw after 878; Norse gave sky, egg, knife, law, husband, they, them, their",
+    "Old English corpus: about 24,000 recorded words; ~85% lost",
+    "The Venerable Bede, Ecclesiastical History (731) — the date 449 and the story of the Angles",
+    "þ (thorn) and ð (eth) = 'th'; æ is a vowel letter — no longer used",
+    "The first named English poet: Cædmon (7th century); the first named prose author: King Alfred",
+    "Viking contact simplified English grammar: endings were lost, word order became fixed",
+    "Celtic place-name survivals: London, Dover, Kent, Avon, Thames",
+    "The dialects were north–south: modern northern English still shows the Norse layer"
+   ],
+   "imgq": "Beowulf manuscript British Library",
+   "mq": [
+    {
+     "q": "Which three peoples settled England in the fifth century AD?",
+     "o": [
+      "the Romans, the Celts and the Picts",
+      "the Angles, the Saxons and the Jutes",
+      "the Normans, the Bretons and the Flemish",
+      "the Danes, the Norse and the Swedes"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which Old English dialect became the standard thanks to King Alfred?",
+     "o": [
+      "Northumbrian",
+      "Mercian",
+      "West Saxon",
+      "Kentish"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "h": "1066 and Middle English: French, Chaucer and the Great Vowel Shift",
+   "p": [
+    "The Battle of Hastings (1066) turned English into a second-class language for three centuries. The Norman conquerors spoke a northern French; French became the language of the royal court, the law courts, Parliament and the schools, while Latin remained the language of the Church and learning, and English was left to the peasantry. Some 10,000 French words entered the language by the end of the Middle English period (c. 1150–1500) — about three-quarters of them still in use. The pattern is visible in doublets: the Anglo-Saxon peasant raised the cow, the pig, the sheep and the calf; the Norman lord ate the beef, the pork, the mutton and the veal. Courts, judges, juries, parliament, justice, army, castle, sovereign — the vocabulary of power is French.",
+    "Middle English is the language of Chaucer. Geoffrey Chaucer (c. 1343–1400) wrote The Canterbury Tales in the London dialect, a movable feast of pilgrims on the road to Becket's shrine at Canterbury — the Knight, the Miller, the Wife of Bath, the Pardoner. The language is recognisably English but still distant: 'Whan that Aprille with his shoures soote, / The droghte of March hath perced to the roote…' ('When April with its sweet showers has pierced the root of March's drought…'). Other landmarks: the anonymous Sir Gawain and the Green Knight and Pearl (14th century, West Midlands), William Langland's Piers Plowman, and Thomas Malory's Le Morte d'Arthur, printed by William Caxton in 1485.",
+    "Two forces standardised English. In 1362 the Statute of Pleading ordered the courts to use English rather than French (the date is a standard exam question); the Wars of the Roses finally removed French from the throne's speech, and Henry IV, who came to the throne in 1399, took his oath in English. Then came print: William Caxton set up the first English printing press at Westminster in 1476 and had to choose which dialect to print in — his notorious choice was the London–East Midlands kind that Chancery clerks used. Caxton's preface to Eneydos (1490) complains that English 'dyversifieth so sore' from county to county. At the same time the Great Vowel Shift — a chain of changes in the pronunciation of the long vowels roughly 1400–1700 — made English spelling old-fashioned almost as soon as printing fixed it: the written 'a' of 'name' still behaves like a vowel we would recognise, but no longer sounds like one."
+   ],
+   "d": [
+    "The layers of the lexicon: Anglo-Saxon words are the core (house, child, eat, sleep, love, life, death, water); French gave the refined and administrative words (marriage, liberty, beauty, table, dinner, wine, paint, police, justice); Latin gave scholarly, legal, religious and scientific terms, first through the monasteries and then massively in the Renaissance (formula, index, memorandum, syllabus, campus). Because the French and Latin words were often the same Latin root arrived twice — 'doublets' such as shirt/skirt, ditch/dike, whole/hale, cattle/chattel, guardian/warden — modern English has synonyms with different registers: ask (English) / question (French) / interrogate (Latin); rise / mount / ascend; fire / flame / conflagration.",
+    "Chaucer's position: his language is called Middle English; he is buried in Westminster Abbey (the first poet in what became Poets' Corner, 1400); his contemporary was John Wycliffe, whose followers (the Lollards) produced the first complete English Bible translation (c. 1382–1395). Caxton printed Chaucer; he printed Malory; his own preface gives the standard story of 'egg/eyren' as a test of dialect. The introduction of the printing press also boosted English spelling chaos: the printers came from Flanders and brought Flemish habits (the silent 'h' in 'ghost'?), and spelling was not standardised until the 17th–18th centuries.",
+    "The Great Vowel Shift: the long vowels of Middle English moved 'up' and 'out' in a chain — the vowel of 'feet' moved from the 'a' in 'fate' to 'ee'; the vowel of 'house' moved from 'oo' to 'ow'; the vowel of 'name' moved from 'ah' to 'ay' (the reason 'a' still has its old, now 'long', value in the alphabet). Because printing froze the old spellings, the modern mismatch between spelling and pronunciation — 'knight', 'through', 'though' — is a direct legacy of the Shift. The Shift is the standard explanation for why English spelling is not phonetic and why 'name' is not pronounced like 'naam'."
+   ],
+   "ex": [
+    "Trap: 'Chaucer wrote in Middle English' — and the Canterbury Tales are in the London dialect, not Kentish or northern.",
+    "Trap: the first English printing press is Caxton's, Westminster, 1476 — not Oxford, not 1566, and not Caxton's own invention: he brought the technology from Bruges."
+   ],
+   "f": [
+    "1066: Norman Conquest — French the language of court, law and Parliament for c. 300 years",
+    "Middle English: c. 1150–1500; about 10,000 French words borrowed",
+    "Animal/meat doublets: cow–beef, pig–pork, sheep–mutton, calf–veal",
+    "French words of power: court, judge, jury, parliament, justice, army, castle, sovereign",
+    "Geoffrey Chaucer, c. 1343–1400, The Canterbury Tales (London dialect); buried in Poets' Corner",
+    "Other Middle English texts: Sir Gawain and the Green Knight, Piers Plowman, Malory",
+    "Statute of Pleading 1362: English in the law courts; Henry IV (1399) took his oath in English",
+    "Caxton's press at Westminster, 1476; printed Malory's Le Morte d'Arthur (1485)",
+    "Caxton's Eneydos preface (1490): English dialects differ 'so sore'",
+    "The Great Vowel Shift roughly 1400–1700: long vowels moved; spelling stayed old",
+    "Doublets: shirt/skirt, ditch/dike, whole/hale, cattle/chattel, guardian/warden",
+    "Register triples: ask–question–interrogate; rise–mount–ascend; fire–flame–conflagration",
+    "Wycliffe's Bible (c. 1382–95) — the first complete English Bible",
+    "Why English spelling is not phonetic: the Shift + printing froze old spellings",
+    "knight, through, though — spellings from before the Shift"
+   ],
+   "imgq": "Chaucer Canterbury Tales manuscript",
+   "mq": [
+    {
+     "q": "In 1362 the Statute of Pleading ordered that…",
+     "o": [
+      "all Bibles be printed in English",
+      "the law courts use English instead of French",
+      "children be taught in English",
+      "Parliament speak only English"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why does 'knight' keep its silent letters?",
+     "o": [
+      "it was borrowed from German after 1700",
+      "printing fixed spellings from before the Great Vowel Shift",
+      "Caxton printed it wrongly and nobody corrected it",
+      "it is a Norman French word"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "h": "Early Modern English: Shakespeare, the Bible and the first dictionaries",
+   "p": [
+    "Early Modern English (c. 1500–1700) was made by the Renaissance and the Reformation. Scholars revived Latin and Greek learning and borrowed thousands of words — 'inkhorn terms', the purists complained: atmosphere, crisis, emphasis, skeleton, system, chaos, enthusiasm, catastrophe. Sir Thomas Elyot, Thomas More and Francis Bacon wrote a self-consciously rich prose. At the same time the Reformation made the Bible an English book: William Tyndale's New Testament (1526) and his Pentateuch (1530) were printed abroad and smuggled in — he was burned for it in 1536 — and about 80% of his wording survived into the King James Version (Authorised Version) of 1611, produced by some 47 scholars for King James I. Phrases from that Bible are the bedrock of English idiom: 'the salt of the earth', 'a labour of love', 'fight the good fight', 'my brother's keeper', 'the writing on the wall'.",
+    "William Shakespeare (1564–1616) is the single greatest maker of modern English: his vocabulary and coinages include 'bedroom', 'eyeball', 'fashionable', 'lonely', 'gossip' (as a verb), 'swagger', 'uncomfortable', 'dauntless', 'moonbeam', 'skim milk' and, per the Oxford English Dictionary's attributions, more than 1,700 first usages — though modern scholarship gives him fewer inventions and more first written uses of phrases alive in speech. Whatever the exact count, his plays gave the language 'to be or not to be', 'all the world's a stage', 'brave new world', 'break the ice', 'fair play', 'foregone conclusion' and 'a sorry sight'.",
+    "The first English dictionary was Robert Cawdrey's A Table Alphabeticall of 1604 — some 2,500 hard words with short definitions, meant for 'ladies, gentlewomen or any other unskilful persons'. It was followed by John Bullokar's English Expositor (1616) and Thomas Blount's Glossographia (1656). The great leap is Samuel Johnson's Dictionary of the English Language (1755): nine years of work by one man, about 42,773 entries, illustrated with 114,000 quotations from the best authors, and a preface that became a manifesto of lexicography ('I am not yet so lost in lexicography, as to forget that words are the daughters of earth, and that things are the sons of heaven'). Johnson's letter to Lord Chesterfield (1755) is the classic text of the writer's independence from patrons; his dictionary fixed spellings such as 'cough', 'height' (he preferred 'hight' — wrongly) and did more than any book to standardise written English."
+   ],
+   "d": [
+    "The dates and names: the Great Bible (1539), the Geneva Bible (1560, the Bible of Shakespeare and the Puritans), the Douai–Rheims (New Testament 1582), the King James Version (1611). The KJV's style — 'And God said, Let there be light: and there was light' — is the most quoted English ever written, and its phrases appear in every olympiad paper. Note the difference between the KJV (1611) and the 'Revised Standard Version' (1952/1971); the modern 'New International Version' (1978).",
+    "The rise of standard spelling: the printers (Caxton from 1476), the Chancery scribes, and the dictionaries (Cawdrey 1604, Johnson 1755) imposed the London–East Midlands variety. But pronunciation kept changing: in Shakespeare's day 'love' rhymed with 'prove'; 'sea' rhymed with 'see' but 'great' rhymed with 'meat'. Pronunciation of Shakespeare's time is reconstructed by scholars and performed in 'Original Pronunciation' (OP) at the Globe; it makes the puns work — 'hour'/'whore', 'reason'/'raisin'.",
+    "Latin and Greek in the Renaissance: borrowing was often attacked (the 'inkhorn controversy') and defended (by Sir John Cheke, who wanted native words — 'mooned' for lunatic — and by George Puttenham). The standard exam line: English has a Germanic grammar, a Norman-French legal and culinary vocabulary and a Latin-Greek scholarly vocabulary: a 'triple register' that lets the writer choose between 'ask', 'question' and 'interrogate'. Another term: 'linguistic purism' — the movements (e.g. the Inkhorn debate, the 18th-century desire for an English Academy like the Académie française) never succeeded in founding an academy; the French Academy was founded in 1635, the Accademia della Crusca in 1582, the Spanish Real Academia Española in 1713 — England's equivalent was never created; the dictionary did the work instead."
+   ],
+   "ex": [
+    "Trap: the King James Bible is 1611, and it draws on Tyndale (1526) — not on Wycliffe (14th century) alone.",
+    "Trap: Johnson's dictionary (1755) is not the first English dictionary — Cawdrey's Table Alphabeticall (1604) is; Johnson's is the first great one."
+   ],
+   "f": [
+    "Early Modern English c. 1500–1700; Renaissance 'inkhorn' borrowings: atmosphere, crisis, system, skeleton",
+    "Tyndale's New Testament 1526; burned for heresy 1536; ~80% of his wording survives in the KJV",
+    "King James (Authorised) Version 1611: 47 scholars; phrases 'salt of the earth', 'labour of love'",
+    "Geneva Bible 1560 — the Bible of Shakespeare's and the Puritans' childhood",
+    "Shakespeare 1564–1616: 'bedroom', 'eyeball', 'lonely', 'fashionable', 'swagger', 'skim milk'",
+    "Shakespeare phrases: 'brave new world', 'break the ice', 'fair play', 'foregone conclusion'",
+    "Cawdrey, A Table Alphabeticall, 1604 — the first English dictionary, c. 2,500 words",
+    "Johnson's Dictionary of the English Language, 1755 — 42,773 entries, 114,000 quotations",
+    "Johnson's letter to Lord Chesterfield (1755) — the writer and the patron",
+    "England never had an academy like the Académie française (1635); the dictionary took its place",
+    "Triple register: ask (English) / question (French) / interrogate (Latin)",
+    "Original Pronunciation: 'love' rhymed with 'prove' in Shakespeare's day"
+   ],
+   "imgq": "Shakespeare First Folio 1623 title page",
+   "mq": [
+    {
+     "q": "Who produced the first English dictionary?",
+     "o": [
+      "Samuel Johnson (1755)",
+      "Robert Cawdrey (1604)",
+      "Noah Webster (1828)",
+      "John Bullokar (1616)"
+     ],
+     "a": 1
+    },
+    {
+     "q": "The King James Bible was published in…",
+     "o": [
+      "1526",
+      "1560",
+      "1611",
+      "1623"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "h": "The dictionary tradition: Cawdrey, Webster and the OED",
+   "p": [
+    "The dictionary is the great English institution — the library of the language. After Johnson came the Americans. Noah Webster's American Dictionary of the English Language (1828) defined some 70,000 words and deliberately recorded American usage and spelling: 'color' not 'colour', 'center' not 'centre', 'defense' not 'defence', 'traveler' not 'traveller', and a new vocabulary — 'skunk', 'squash', 'chowder', 'hickory' — from the languages of the continent. Webster's spelling book (the 'Blue-Backed Speller', 1783) sold millions and taught generations of American children a national spelling: it is the standard exam text for the question 'why do Americans spell differently?' — Webster's federalist, anti-British policy as much as convenience.",
+    "The Oxford English Dictionary is the greatest dictionary in any language. The Philological Society resolved in 1857 to record every English word and every sense from the earliest appearance; the first editor, Herbert Coleridge, died young; Frederick Furnivall took over; and in 1879 the work passed to James Murray, a Scottish schoolmaster with a prodigious memory. The first fascicle (A–Ant) appeared in 1884 under the title A New English Dictionary on Historical Principles; it was finished in 1928, thirteen volumes, with the last word 'zyxt' (Kentish for 'sees'). The second edition (1989) is 20 volumes and about 21,700 pages; the third edition is being made online, and its revised entries now run to more than 600,000. The OED's method is 'historical principles': every sense illustrated by dated quotations, the earliest known one being the 'first citation'. Its word of the year is a cultural event (2025: 'rage bait' — 2024: 'brain rot').",
+    "The other great dictionaries are the learner's: Oxford Advanced Learner's Dictionary (Hornby, 1948), Cambridge, Longman, Macmillan and Merriam-Webster (which bought Webster's name in 1843 and is now the leading American desk dictionary). The exam list from the «Высшая проба» names exactly these online: Cambridge Dictionary, Oxford Learner's Dictionaries, Macmillan Dictionary, Longman Dictionary of Contemporary English, Merriam-Webster. For the olympiad, know the four names that go with the four histories: Cawdrey 1604 (first), Johnson 1755 (first great British), Webster 1828 (first great American), OED 1884–1928 (the complete record)."
+   ],
+   "d": [
+    "Dictionary vocabulary for the exam: 'lexicography' (the making of dictionaries), 'lexicographer' (Johnson called himself 'a harmless drudge'), 'entry/headword', 'senses', 'citation', 'corpus' (a body of texts searched by computer; the first English corpus is the COBUILD project 1980s, the Collins Birmingham University International Language Database), 'thesaurus' (Roget's, 1852), 'synonyms and antonyms'.",
+    "Names to know: Peter Mark Roget, Thesaurus of English Words and Phrases (1852); James Murray (OED editor, the 'murray' of the OED); Noah Webster (1828); Henry Bradley, William Craigie and Charles Onions (later OED editors); John Simpson (chief editor 1993–2013); Edmund Weiner; Pearsall. The oldest English dictionary in the world in continuous use? The trivia: Cawdrey's is the first monolingual English dictionary; the first English–Latin one is the Promptorium Parvulorum (c. 1440). The phrase 'dictionary' comes from Latin dictionarius (room of words).",
+    "The OED's famous additions: 'Welsh rarebit' (1740?), 'd'oh' (2001), 'OMG' (2011), 'post-truth' (2016), 'brain rot' (2024). The 'Word of the Year' 2024 was 'brain rot'; 2025 'rage bait'. The Oxford 'Word of the Year' is chosen by the OED's editors from evidence in the corpus and announced each December. It is a safe fact for a culture quiz, but the exam more usually asks about the OED itself."
+   ],
+   "ex": [
+    "Trap: Webster's dictionary is 1828, but his spelling book (Blue-Backed Speller) came earlier, 1783.",
+    "Trap: the OED's first fascicle (1884) was A–Ant; the last volume (1928) ends with 'zyxt'."
+   ],
+   "f": [
+    "Cawdrey 1604 — first English dictionary (A Table Alphabeticall)",
+    "Johnson 1755 — 42,773 entries, 114,000 quotations; 'a harmless drudge'",
+    "Noah Webster, American Dictionary of the English Language, 1828 — about 70,000 words",
+    "Webster's blue-backed speller 1783 — taught American spelling: color, center, traveler",
+    "Philological Society resolution 1857: record every word from the earliest date",
+    "OED: first fascicle 1884 (A–Ant); James Murray editor; completed 1928 (13 volumes)",
+    "OED 2nd edition 1989: 20 volumes, c. 21,700 pages; 3rd edition online",
+    "OED method: historical principles — dated quotations, earliest citation",
+    "Merriam-Webster: Webster's name bought 1843; the leading American desk dictionary",
+    "Oxford Advanced Learner's Dictionary — A. S. Hornby, 1948",
+    "Roget's Thesaurus, 1852",
+    "COBUILD corpus (1980s) — Collins Birmingham University International Language Database",
+    "OED Word of the Year: 2024 'brain rot'; 2025 'rage bait'",
+    "The «Высшая проба» list names: Cambridge, Oxford Learner's, Macmillan, Longman, Merriam-Webster"
+   ],
+   "imgq": "Oxford English Dictionary volumes",
+   "mq": [
+    {
+     "q": "When was the first OED fascicle published?",
+     "o": [
+      "1857",
+      "1884",
+      "1928",
+      "1989"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Whose 1828 dictionary fixed American spelling?",
+     "o": [
+      "Samuel Johnson",
+      "Noah Webster",
+      "James Murray",
+      "Henry Hornby"
+     ],
+     "a": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "key": "usa-econ",
+ "group": "usa",
+ "order": 11,
+ "title": "Economy & business",
+ "icon": "💵",
+ "desc": "American capitalism: how the economy works, Wall Street and the Fed, taxes and the debt, trade and tariffs, work and unions, the recessions and the American company.",
+ "intro": "Deloria's «American Studies» and the DK «Knowledge Encyclopedia» on the Высшая проба list both give space to the American economy — the land of the corporation, the dollar and the Federal Reserve. Olympiad papers ask about the American economic system, the Fed, Wall Street, the income tax, the national debt, NAFTA and USMCA, tariffs, the minimum wage and unions, and the great recessions. This topic is the economic companion to usa-gov (federalism, taxes) and usa-hist (the Gilded Age, the New Deal): the numbers and institutions as they stand in 2026.",
+ "blocks": [
+  {
+   "h": "The American economic system: capitalism, the market and the numbers",
+   "p": [
+    "The United States is the classic market economy: private ownership of the means of production, prices set by supply and demand, profit as the motive, and the government in a limited but decisive role — the 'regulator, umpire and insurer of last resort'. The standard school description is 'the American free-enterprise system' or 'capitalism', with three features: the market (consumer choice), private property (the Constitution's property clauses; the 'takings clause' of the Fifth Amendment), and competition (protected by the antitrust laws — see the next chapter). In practice the US is a 'mixed economy': the federal government buys about a fifth of GDP, regulates banks, food, drugs, cars and the environment, and runs the social-insurance programmes (Social Security, Medicare, Medicaid). The exam likes the phrase 'regulated capitalism' and the distinction between 'laissez-faire' (the 19th-century ideal — from the French 'let do') and the modern regulatory state (from the Progressive Era and the New Deal onward).",
+    "The numbers (2025–26): gross domestic product about $30.6 trillion nominal (IMF, 2025) — the largest economy in the world, about a quarter of global GDP; per-capita GDP about $89,000–90,000; the economy is about 80% services, about 18% industry, about 1% agriculture; the labour force about 170 million people; the median household income about $87,460 (2025, Census); the unemployment rate 4.0% (November 2026); the inflation rate, which peaked at 9.1% in June 2022 (the highest in 40 years), came back near the Federal Reserve's 2% target by 2024–25; the poverty rate 10.2%. The dollar is the world's reserve currency: about 58–60% of global foreign-exchange reserves and about 88% of currency trades involve the dollar; oil and most commodities are priced in dollars.",
+    "The sectors and the brand names: the largest sector is finance, insurance and real estate; the 'big tech' companies (Apple, Microsoft, Alphabet/Google, Amazon, Meta, Nvidia, Tesla — the 'Magnificent Seven') are the most valuable firms in the world; the largest employer is Walmart (about 1.6 million US workers); the biggest car-makers are Ford, General Motors and Stellantis (the 'Big Three' — Chrysler, Dodge, Jeep, Ram under Stellantis since 2021); the biggest banks are JPMorgan Chase, Bank of America, Citigroup, Wells Fargo; the energy giants ExxonMobil and Chevron; the healthcare giant UnitedHealth. The economy's regions: the 'Rust Belt' (the old manufacturing heartland — Pittsburgh, Detroit, Cleveland, Buffalo), the 'Sun Belt' (Texas, Florida, Arizona — the growth region), the 'Farm Belt' (the Midwest), and Silicon Valley (see chapter 7)."
+   ],
+   "d": [
+    "Economic vocabulary: 'GDP (gross domestic product)' — the total value of final goods and services produced in a year; 'per capita'; 'the business cycle' (expansion, peak, recession, recovery); 'the labour force' (people working or actively looking for work); 'the unemployment rate' (the share of the labour force without work and looking; the BLS's monthly survey of about 60,000 households); 'inflation' (the rise in the general price level — the CPI, the Consumer Price Index, from the BLS; the core CPI excludes food and energy); 'the Fed's 2% target'; 'productivity'; 'the trade deficit' (imports minus exports); 'the budget deficit' (federal spending minus revenue); 'the national debt' (the accumulated deficits); 'laissez-faire'; 'mixed economy'; 'supply and demand'; 'the price mechanism'.",
+    "The government's economic institutions: the Department of the Treasury (1789 — the Secretary of the Treasury; the Internal Revenue Service (IRS); the Mint); the Federal Reserve System (the central bank, 1913 — the 'Fed'); the Securities and Exchange Commission (SEC, 1934); the Federal Trade Commission (FTC, 1914); the Department of Commerce; the Department of Labor (1913); the Office of Management and Budget (OMB — the President's budget); the Congressional Budget Office (CBO); the Council of Economic Advisers (CEA, 1946); the USTR (the United States Trade Representative). The 'Big Three' economic institutions the exam names: the Treasury, the Fed, the SEC.",
+    "The numbers to memorise: GDP $30.6T (2025); per capita c. $89–90k; the debt $38T; the median income $87,460; unemployment 4.0% (Nov 2026); inflation peak 9.1% (June 2022); the poverty rate 10.2%; the labour force c. 170m; the top income-tax rate 37%; the corporate tax 21%; the federal minimum wage $7.25; the Fed funds rate — see the Fed chapter; the trade deficit in goods about $1.2 trillion (2024)."
+   ],
+   "ex": [
+    "Trap: the US is not a pure laissez-faire economy — the government is about a fifth of GDP and regulates heavily; say 'mixed economy'.",
+    "Trap: GDP is about $30.6 trillion in 2025 — not $20 trillion (that was the 2018 level) and not the debt figure."
+   ],
+   "f": [
+    "Market economy: private property, competition, the profit motive — in practice a 'mixed economy'",
+    "GDP about $30.6 trillion (2025, IMF) — the largest in the world, c. 25% of global GDP",
+    "Per-capita GDP c. $89,000–90,000; c. 80% services, 18% industry, 1% agriculture",
+    "Labour force c. 170 million; unemployment 4.0% (November 2026)",
+    "CPI inflation peaked at 9.1% in June 2022; the Fed's target is 2%",
+    "Median household income $87,460 (2025); poverty 10.2%",
+    "The dollar: c. 58–60% of world reserves; oil priced in dollars",
+    "Big tech 'Magnificent Seven': Apple, Microsoft, Alphabet, Amazon, Meta, Nvidia, Tesla",
+    "Walmart — the largest private employer (c. 1.6m US workers)",
+    "Big Three car-makers: Ford, GM, Stellantis (Chrysler, Jeep, Ram, Dodge)",
+    "Big banks: JPMorgan Chase, Bank of America, Citigroup, Wells Fargo",
+    "Treasury (1789), IRS, Fed (1913), SEC (1934), FTC (1914), CBO, USTR",
+    "The trade deficit in goods c. $1.2 trillion (2024)",
+    "Top income-tax rate 37%; corporate tax 21%; minimum wage $7.25",
+    "Regions: Rust Belt, Sun Belt, Farm Belt, Silicon Valley"
+   ],
+   "imgq": "Wall Street New York Stock Exchange",
+   "mq": [
+    {
+     "q": "What is the approximate US GDP in 2025?",
+     "o": [
+      "about $30.6 trillion",
+      "about $15 trillion",
+      "about $38 trillion",
+      "about $5 trillion"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which sector produces about 80% of US GDP?",
+     "o": [
+      "services",
+      "manufacturing",
+      "agriculture",
+      "mining"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "h": "The making of the economy: Hamilton, the railroads, the trusts and the New Deal",
+   "p": [
+    "Alexander Hamilton, the first Secretary of the Treasury (1789–95), built the financial foundations in three reports: the Report on Public Credit (1790 — the federal government assumed the states' war debts and paid them at par), the First Bank of the United States (1791 — a national bank), and the Report on Manufactures (1791 — the case for protecting and promoting American industry). Hamilton's program — a national debt as a 'national blessing', a bank, tariffs, a mint (1792) — is the classic 'American system' of finance; his rival Thomas Jefferson feared banks and cities and idealised the independent farmer; the argument is a standard essay topic ('Hamilton versus Jefferson: two visions of the American economy').",
+    "The 19th century made America an industrial giant: the cotton gin (Eli Whitney, 1793) and the cotton South; the Erie Canal (1825) and the steamboat; the railroads — the Transcontinental Railroad joined at Promontory Summit, Utah, on 10 May 1869 (the Central Pacific and Union Pacific; built largely by Chinese and Irish labour), and by 1900 the US had more rail mileage than any country in the world (about 193,000 miles at the 1920 peak). After the Civil War came the 'Gilded Age' (the phrase is Mark Twain's, 1873) and the 'robber barons': Cornelius Vanderbilt (railroads and shipping), John D. Rockefeller (Standard Oil, founded 1870 — about 90% of US refining by the 1880s), Andrew Carnegie (steel — the Bessemer process; his 'Gospel of Wealth', 1889), J. P. Morgan (banking — the 1907 panic he almost single-handedly stopped, and U.S. Steel, 1901, the first billion-dollar corporation), Henry Ford (the Model T, 1908; the moving assembly line, 1913; the $5 day, 1914).",
+    "The reaction was regulation and antitrust: the Interstate Commerce Act (1887 — the railroads) and the Sherman Antitrust Act (1890 — 'every contract, combination… in restraint of trade is illegal'). Theodore Roosevelt was the 'trust-buster' (the Northern Securities case, 1904; the 'Square Deal'); the Clayton Act and the Federal Trade Commission (1914) under Wilson; Standard Oil was broken up in 1911 into 34 companies (the Supreme Court's rule of reason); the income tax came with the 16th Amendment (1913) and the Federal Reserve Act (1913, the same year); then the Great Depression (1929–39) brought the New Deal (1933–39): the bank holiday, the FDIC (1933, deposit insurance), the SEC (1934, the stock-market regulator), Glass–Steagall (1933, the wall between commercial and investment banking, repealed 1999), Social Security (1935), the Wagner Act (1935, union rights), the Fair Labor Standards Act (1938, the minimum wage and the 40-hour week) — the birth of the modern regulatory state and the 'welfare state' of the New Deal (see usa-hist chapter 11)."
+   ],
+   "d": [
+    "Hamilton's three reports: Public Credit (1790), a National Bank (1791), Manufactures (1791); the Mint 1792; the whiskey tax and the Whiskey Rebellion (1794); 'a national debt, if it is not excessive, will be to us a national blessing' (Hamilton). Jefferson's alternative: 'those who labour in the earth are the chosen people of God' (Notes on Virginia, 1785); the agrarian republic; the Louisiana Purchase (1803, $15 million — Jefferson's own constitutional stretch).",
+    "The robber barons' numbers: Standard Oil 1870 — by 1880, about 90% of US refining; broken up 1911 into 34 firms (Standard Oil of New Jersey → Exxon, of New York → Mobil, of Indiana → Amoco, of California → Chevron); U.S. Steel 1901 — the first billion-dollar company (Morgan and Schwab, $1.4 billion); Carnegie's steel and his 'Gospel of Wealth' (1889); Vanderbilt (d. 1877) — about $100m; the 'Gilded Age' — Twain and Warner's novel, 1873; the 'robber baron' phrase (from the medieval robber knights; popularised by the muckrakers — Ida Tarbell's History of the Standard Oil Company, 1904).",
+    "The antitrust timeline: 1887 ICC; 1890 Sherman Act; 1904 Northern Securities; 1911 Standard Oil breakup; 1914 Clayton Act + FTC; 1936 Robinson–Patman; 1938 Wheeler–Lea; 1950 Celler–Kefauver; 1984 AT&T breakup; 1999–2001 United States v. Microsoft; 2020–24 the new antitrust suits against Google (2024 ruling: Google an illegal monopoly in search), Amazon, Apple, Meta. The vocabulary: 'monopoly', 'oligopoly', 'trust', 'holding company', 'the rule of reason', 'predatory pricing', 'the consumer welfare standard'."
+   ],
+   "ex": [
+    "Trap: the Sherman Antitrust Act is 1890 — before the Progressive Era's Clayton Act (1914), and the trusts it attacked were mostly formed in the 1880s.",
+    "Trap: the 16th Amendment and the Federal Reserve are both 1913 — income tax and central bank are twins of the same year."
+   ],
+   "f": [
+    "Hamilton: three reports — Public Credit 1790, National Bank 1791, Manufactures 1791; Mint 1792",
+    "Jefferson's agrarian republic vs Hamilton's financial system — the classic essay pair",
+    "Cotton gin 1793 (Whitney); Erie Canal 1825; steamboat",
+    "Transcontinental Railroad completed 10 May 1869, Promontory Summit, Utah",
+    "Rail mileage: c. 193,000 miles at the 1920 peak — the most in the world",
+    "Gilded Age (Twain, 1873): Vanderbilt, Rockefeller, Carnegie, Morgan, Ford",
+    "Standard Oil 1870 — c. 90% of US refining; broken up 1911 into 34 companies",
+    "Carnegie — 'The Gospel of Wealth' (1889); U.S. Steel 1901 — the first billion-dollar company",
+    "Ford: Model T 1908; assembly line 1913; the $5 day 1914",
+    "Sherman Antitrust Act 1890; Interstate Commerce Act 1887",
+    "Theodore Roosevelt — 'trust-buster' (Northern Securities 1904); Clayton Act + FTC 1914",
+    "16th Amendment (income tax) 1913; Federal Reserve Act 1913",
+    "New Deal: FDIC 1933, SEC 1934, Glass–Steagall 1933 (repealed 1999)",
+    "Social Security 1935; Wagner Act 1935; Fair Labor Standards Act 1938 (minimum wage)",
+    "Antitrust today: Microsoft 2001; Google ruling 2024; suits against Amazon, Apple, Meta",
+    "Vocabulary: monopoly, trust, holding company, rule of reason, robber baron, muckraker"
+   ],
+   "imgq": "Rockefeller Standard Oil refinery",
+   "mq": [
+    {
+     "q": "Which Act was the first federal antitrust law?",
+     "o": [
+      "the Sherman Act (1890)",
+      "the Clayton Act (1914)",
+      "the Interstate Commerce Act (1887)",
+      "the Wagner Act (1935)"
+     ],
+     "a": 0
+    },
+    {
+     "q": "The Transcontinental Railroad was completed in…",
+     "o": [
+      "1869 at Promontory Summit",
+      "1865 at Gettysburg",
+      "1876 at Little Bighorn",
+      "1901 at Pittsburgh"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "h": "Wall Street, the dollar and the Federal Reserve",
+   "p": [
+    "Wall Street is the street in Lower Manhattan where the New York Stock Exchange stands at No. 11, and by extension the whole US financial system. Its history: the Buttonwood Agreement of 17 May 1792 (24 brokers under a buttonwood tree on Wall Street — the origin of the NYSE); the Erie Canal share mania; the Panic of 1837; the Civil War's greenbacks; the Panic of 1873; the Panic of 1907 (stopped by J. P. Morgan's pool of bankers — the crisis that produced the Fed); the 1929 crash (24–29 October — 'Black Thursday' and 'Black Tuesday', the start of the Great Depression); the creation of the SEC in 1934; the 'Big Board' rituals (the trading floor, the bell, the specialists); the 'Black Monday' crash of 19 October 1987 (the Dow fell 22.6% in one day — still the worst one-day percentage fall); the dot-com bubble (1995–2000 — the Nasdaq peaked at 5,048 on 10 March 2000, then fell about 78%); the 2008 financial crisis (Lehman Brothers filed for bankruptcy on 15 September 2008 — the largest bankruptcy in US history; the S&P fell about 57% from 2007 to 2009); the 'meme stocks' and the retail trading revolution (2021 — GameStop); and the index records of the 2020s.",
+    "The indexes: the Dow Jones Industrial Average (1896 — Charles Dow and Edward Jones; 30 large companies; the oldest index; 'the Dow'), the S&P 500 (1957 — Standard & Poor's; 500 large companies, the benchmark index), and the Nasdaq Composite (1971 — technology-heavy, created by the National Association of Securities Dealers). The vocabulary: 'a stock/share', 'a bond', 'a bull market' (prices rising) and a 'bear market' (prices falling 20%+), 'the ticker', 'the IPO' (initial public offering), 'the dividend', 'the market capitalisation', 'the portfolio', 'the hedge fund', 'the private equity', 'the investment bank', 'the brokerage', 'the day trader', 'the SEC — the Securities and Exchange Commission (1934)' — 'the cop on the beat'.",
+    "The Federal Reserve System ('the Fed'), created by the Federal Reserve Act of 23 December 1913: the central bank of the United States, with 12 regional Reserve Banks (New York, Boston, Philadelphia, Chicago, San Francisco and others), the Board of Governors (seven members, in Washington, appointed by the President for 14-year terms), and the Federal Open Market Committee (FOMC — the 12 voting members who set the federal funds rate). Its 'dual mandate' (since 1977): maximum employment and price stability (the 2% inflation target, formally adopted in 2012). Its tools: the federal funds rate (the overnight lending rate between banks — the main policy rate), open market operations, the discount rate, reserve requirements, and 'quantitative easing' (QE — buying bonds to push money into the economy: used in 2008–14 and 2020–22). The chair: Jerome Powell (2018–2026) was succeeded by Kevin Warsh, sworn in on 22 May 2026 (nominated 4 March, confirmed 12–13 May 2026; his term runs to 21 May 2030; Powell remains a governor until January 2028). The Fed's structure is the constitutional curiosity the exam likes: it is a 'quasi-public' institution — private regional banks and a public board — 'independent within the government'."
+   ],
+   "d": [
+    "Dates: Buttonwood Agreement 17 May 1792; NYSE 1817 (the New York Stock and Exchange Board); the Panic of 1907; the Federal Reserve Act 23 December 1913; the 1929 crash (Black Thursday 24 October, Black Tuesday 29 October); Glass–Steagall 1933; the SEC 1934; the Dow's first close above 1,000 was 1972 (1,003.16 on 14 November 1972); 'Black Monday' 19 October 1987 (−22.6%); the Nasdaq peak 10 March 2000 (5,048.62); Lehman Brothers 15 September 2008; the Dow's 2020 COVID crash (March 2020 — the fastest 30% fall in history); GameStop January 2021; the Dow above 40,000 in May 2024.",
+    "The Fed's people: the first chair Charles S. Hamlin (1914); Marriner Eccles (1934–48 — the Eccles Building is named after him; the Banking Act of 1935); William McChesney Martin ('the Fed's job is to take away the punch bowl just as the party gets going'); Paul Volcker (1979–87 — the Volcker shock: raised the funds rate to nearly 20% to break the double-digit inflation of 1979–82; the 'Volcker rule'); Alan Greenspan (1987–2006); Ben Bernanke (2006–14 — the 2008 crisis, QE, 'the Great Moderation' before it); Janet Yellen (2014–18 — the first woman chair; later the Treasury Secretary, 2021–); Jerome Powell (2018–26); Kevin Warsh (from 22 May 2026; term to 21 May 2030). The Board's 7 governors; the 12 Reserve Banks (each with a president); the FOMC meets 8 times a year.",
+    "The dollar's global role: the 'reserve currency' — the Bretton Woods system (1944, at the Mount Washington Hotel, New Hampshire — the dollar pegged to gold at $35 an ounce, other currencies pegged to the dollar; the IMF and the World Bank created; Keynes and Harry Dexter White the architects, White the victor); the 'Nixon shock' of 15 August 1971 (the USA ended the dollar's convertibility into gold, 'closing the gold window'); the floating rates since 1973; 'the petrodollar' (oil priced in dollars since the 1970s); the 'exorbitant privilege' (Valéry Giscard d'Estaing's phrase for the dollar's advantage); 'the dollar smile'; the 'de-dollarisation' debate; the $100 bill; 'In God We Trust' (official motto 1956; on the notes since 1957)."
+   ],
+   "ex": [
+    "Trap: the Federal Reserve was created in 1913 — not in 1929 or 1933; the SEC (1934) came after the 1929 crash.",
+    "Trap: the Fed is 'independent within the government', not a private bank and not a ministry: its Board is appointed by the President and confirmed by the Senate."
+   ],
+   "f": [
+    "Buttonwood Agreement 17 May 1792 — the origin of the NYSE (Wall Street, Lower Manhattan)",
+    "Dow Jones Industrial Average 1896 (Charles Dow); 30 companies; the oldest index",
+    "S&P 500 (1957) — the benchmark index; Nasdaq Composite 1971",
+    "1929 crash: Black Thursday 24 October, Black Tuesday 29 October",
+    "Black Monday 19 October 1987 — the Dow fell 22.6% in a day",
+    "Dot-com peak: Nasdaq 5,048 on 10 March 2000; Lehman Brothers 15 September 2008",
+    "The Fed: Federal Reserve Act, 23 December 1913",
+    "12 regional Reserve Banks; Board of Governors (7); FOMC (12 voting members), 8 meetings a year",
+    "Dual mandate (1977): maximum employment and price stability; 2% inflation target (2012)",
+    "Tools: federal funds rate, open market operations, discount rate, QE",
+    "Chairs: Eccles, Martin, Volcker (1979–87), Greenspan, Bernanke, Yellen, Powell (2018–26)",
+    "Kevin Warsh sworn 22 May 2026 (term to 21 May 2030); Powell stays a governor to January 2028",
+    "Bretton Woods 1944: dollar pegged to gold at $35/oz; IMF and World Bank created",
+    "Nixon shock 15 August 1971 — the gold window closed; floating rates from 1973",
+    "The dollar: c. 58–60% of world reserves — 'exorbitant privilege'",
+    "Vocabulary: bull and bear markets, IPO, the SEC (1934) — 'the cop on the beat'"
+   ],
+   "imgq": "New York Stock Exchange building Wall Street",
+   "mq": [
+    {
+     "q": "When was the Federal Reserve created?",
+     "o": [
+      "1913",
+      "1929",
+      "1934",
+      "1789"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the Fed's 'dual mandate'?",
+     "o": [
+      "maximum employment and price stability",
+      "gold reserves and the dollar",
+      "the budget and the debt",
+      "trade and tariffs"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "key": "uk-soc",
+ "group": "uk",
+ "order": 13,
+ "title": "Society & identity",
+ "icon": "👥",
+ "desc": "Who the British are today: census and immigration, religion, class, the welfare state and the NHS, housing and everyday life.",
+ "intro": "O'Driscoll's «Britain» gives a full chapter to Identity — ethnic identity, class, the family, religion — and Oakland's «British Civilization» follows with Religion, Welfare and Housing. The olympiad papers copy these chapters: they ask what percentage of the country is Christian, what the Church of England is, what 'class' means in Britain, when the NHS was founded and who founded it, what Windrush means. This topic answers those questions with the 2021–2022 census numbers and the standard vocabulary.",
+ "blocks": [
+  {
+   "h": "A changing population: the census, ethnicity and migration",
+   "p": [
+    "The United Kingdom had a population of about 69.5 million at the mid-2025 estimate (ONS) — England 58.8 million, Scotland 5.5 million, Wales 3.2 million, Northern Ireland 1.9 million. The census — a count of every person, held every ten years since 1801 (with a break in 1941) — was taken in England, Wales and Northern Ireland on 21 March 2021 and in Scotland on 20 March 2022. The 2021 census found that 81.7% of England and Wales described themselves as White, 9.3% Asian, 4.0% Black, 2.9% Mixed and 2.1% Other; about one resident in six in England and Wales had been born abroad, and the most common countries of birth were India, Poland, Pakistan, Romania and Ireland. London is the most diverse part of the country: White British people are just over a third of the capital's population.",
+    "The story behind the numbers is migration. The British Empire made millions of colonial subjects British subjects with the right to settle in the mother country; the Empire Windrush arrived at Tilbury from Jamaica on 22 June 1948 with 492 Caribbean passengers on board (the ship's records list 1,027 passengers; 802 gave a Caribbean last residence), answering the post-war labour shortage, and the 'Windrush generation' became a symbol of modern multi-ethnic Britain. The 1948 British Nationality Act confirmed the right of Commonwealth citizens to settle; the Commonwealth Immigrants Act 1962 was the first restriction, and after it restriction slowly became the policy: the Immigration Acts of 1968 and 1971, and the Immigration Act 2016. The Windrush scandal (2018) — people who had lived in Britain since 1948 wrongly detained, deported or denied services because of the 'hostile environment' — led to the resignation of the Home Secretary Amber Rudd and a compensation scheme; Windrush Day is 22 June (since 2018).",
+    "The political argument today is about numbers. Net migration (long-term immigration minus emigration) peaked at a record 1.4 million in the year to June 2023 and fell sharply afterwards: 649,000 in the year to June 2024 and a provisional 204,000 in the year to June 2025 (ONS), the lowest since 2021. The biggest arrivals are students and workers from outside the EU; the most common reasons for arrival are study and work; the most common single nationalities of migrants are Indian, Nigerian, Chinese and Pakistani. 'Multiculturalism' (the word comes from Canada in the 1960s–70s) means the acceptance of several cultures in one society; its critics say it encourages separateness — the standard exam contrast is 'melting pot' (America, assimilation) versus 'multiculturalism' (Britain, coexistence)."
+   ],
+   "d": [
+    "Census numbers to quote: UK 69.5 million (2025); the census question on ethnicity was first asked in 1991; the ethnic categories are White (British, Irish, Other), Asian/Asian British, Black/African/Caribbean/Black British, Mixed and Other; 'British' as a national identity on the census (2011, 2021); in 2021, 90.3% of England and Wales had English as their main language; the most common language after English is Polish.",
+    "Heroes of the story: the Empire Windrush (the ship, the name of the ship HMT Empire Windrush, a former German liner, 1948); the passengers were not all Caribbean — 1,027 boarded, with 802 Caribbean residents, including 539 Jamaicans; the passenger list is in the National Archives at Kew. 'British subject' status explained by the British Nationality Act 1948; 'Commonwealth citizen' after 1981 (British Nationality Act 1981: British citizenship created, and 'British subject' largely abolished in favour of 'Commonwealth citizen'); the 1962, 1968, 1971 Acts shaped the system; the Windrush scandal 2018 — Amber Rudd resigned; the compensation scheme; the Home Office apology. The exam trap: the Windrush did NOT arrive at Dover or Southampton — Tilbury.",
+    "Key terms for essay questions: 'asylum seeker' vs 'refugee' (an asylum seeker awaits a decision; a refugee has been granted protection); 'economic migrant'; 'net migration'; 'the points-based system' (the UK's immigration system since 2021 — points for salary, qualifications, English, a job offer); 'the hostile environment' (the 2012 policy of making life difficult for illegal immigrants: checks on housing, NHS, bank accounts — which caught legal Windrush people); 'illegal migration'; 'the Rwanda scheme' (the 2022–24 plan to send asylum seekers to Rwanda; abandoned in 2024 and scrapped by the new government); the small boats in the Channel."
+   ],
+   "ex": [
+    "Trap: the Windrush arrived in 1948 at Tilbury — not 1947, not Southampton.",
+    "Trap: the census in Scotland was 2022 (not 2021) because of COVID."
+   ],
+   "f": [
+    "UK population 69.5 million (mid-2025 ONS): England 58.8m, Scotland 5.5m, Wales 3.2m, NI 1.9m",
+    "Census every 10 years since 1801; 2021 (England, Wales, NI, 21 March), Scotland 2022",
+    "England and Wales 2021: White 81.7%, Asian 9.3%, Black 4.0%, Mixed 2.9%, Other 2.1%",
+    "One resident in six in England and Wales born abroad; top birth countries: India, Poland, Pakistan, Romania, Ireland",
+    "London: White British just over a third of the population",
+    "Empire Windrush: Tilbury, 22 June 1948, 492 Caribbean passengers (ship's records: 1,027 passengers, 802 Caribbean)",
+    "British Nationality Act 1948: right of Commonwealth citizens to settle",
+    "Commonwealth Immigrants Act 1962 — the first restriction",
+    "Immigration Acts 1968, 1971; British Nationality Act 1981 replaced 'British subject' with 'Commonwealth citizen'",
+    "Windrush scandal 2018; Amber Rudd resigned; Windrush Day 22 June since 2018",
+    "Net migration: record 1.4m (year to June 2023); 649,000 (June 2024); provisional 204,000 (June 2025)",
+    "Most arrivals: students and workers from outside the EU; reasons: study and work",
+    "Multiculturalism (coexistence) vs melting pot (assimilation)",
+    "Points-based immigration system from 2021",
+    "Asylum seeker vs refugee; 'hostile environment' 2012; Rwanda scheme abandoned 2024",
+    "Most common main language after English: Polish"
+   ],
+   "imgq": "Empire Windrush ship Tilbury 1948",
+   "mq": [
+    {
+     "q": "Where did the Empire Windrush land in 1948?",
+     "o": [
+      "Southampton",
+      "Tilbury",
+      "Dover",
+      "Liverpool"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which percentage of England and Wales was recorded as White in the 2021 census?",
+     "o": [
+      "60.7%",
+      "70.7%",
+      "81.7%",
+      "91.7%"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "h": "Religion: the Church of England and the census of belief",
+   "p": [
+    "The United Kingdom is a Christian country by law and an increasingly secular one in practice. The established church is the Church of England — the 'Anglican' church — whose supreme governor is the monarch (the King: 'Defender of the Faith', a title granted by the Pope to Henry VIII in 1521, before the break with Rome). The Church of England is 'established': its bishops sit in the House of Lords (26 Lords Spiritual), its priests may not sit in the Commons, and its law is part of the law of England. The Archbishop of Canterbury is its spiritual head and the first bishop of the Anglican Communion (about 85 million members worldwide, present in about 165 countries); since 25 March 2026 the archbishop is Dame Sarah Mullally, the first woman in 1,400 years, who succeeded Justin Welby after his resignation in November 2024. The church's split from Rome came with Henry VIII's Act of Supremacy (1534): the king became 'Supreme Head of the Church of England'; the doctrine was shaped by the Book of Common Prayer (1549, Thomas Cranmer) and the Thirty-nine Articles (1563).",
+    "The rest of the religious map: the Church of Scotland is Presbyterian (not Anglican): its form of government is by elders, 'presbyteries' and the General Assembly — the Established church of Scotland, independent of the state in spiritual matters, with the monarch as a member but not the governor. The Church in Wales (disestablished in 1920) and the Church of Ireland (disestablished in 1871) are Anglican. Roman Catholics are the largest single denomination: about 5.2 million in England and Wales, about 13.3% of Scotland (the largest faith in Scotland after 'no religion'), about 42% of Northern Ireland (census 2021: Catholic 42.3%, Presbyterian 16.6%, Church of Ireland 11.5%, Methodist 2.4%). The 'other' churches: Methodists (founded by John Wesley, 1738), Baptists, the Salvation Army (William Booth, 1865), Quakers (the Religious Society of Friends, George Fox, 17th century), and, in the Pentecostal tradition, the black-majority churches (New Testament Church of God, the 'black Pentecostal' movement).",
+    "The census numbers on belief (England and Wales, 2021): for the first time fewer than half described themselves as Christian — 46.2% (27.5 million), down from 59.3% in 2011; 37.2% said 'no religion'; 6.5% Muslim (3.9 million); 1.7% Hindu; 0.9% Sikh; 0.5% Jewish; and 6.0% did not answer. In Scotland (2022): 51.1% 'no religion', 20.4% Church of Scotland, 13.3% Roman Catholic, 2.2% Muslim. In Northern Ireland (2021): Catholic 42.3% — for the first time the largest, with 45.7% from a Catholic upbringing (including 'religion brought up in'), 17.4% no religion. The exam question: 'Is Britain a religious country?' The answer is a contrast: a Christian establishment, an increasingly secular society, and one of the most religiously diverse countries in Europe — London has more than 50 mosques and the largest Hindu temple outside India, Neasden; the first mosque in England was the Shah Jahan Mosque, Woking (1889)."
+   ],
+   "d": [
+    "The establishment facts: the Sovereign is the Supreme Governor of the Church of England; the Archbishop of Canterbury crowns the monarch and is 'primate of All England'; the 26 Lords Spiritual (the two archbishops of Canterbury and York, the bishops of London, Durham and Winchester, and 21 other bishops by seniority); the Church of England's parliament is the General Synod (since 1970); the patron saint of England is St George (23 April), of Scotland St Andrew (30 November), of Wales St David (1 March), of Ireland St Patrick (17 March). The Puritans and the Pilgrim Fathers (1620, the Mayflower) were the radical wing of the English Reformation; the Restoration (1660) brought the Book of Common Prayer back; the 'nonconformists' (Protestants outside the Church of England) were barred from Oxbridge and Parliament until the 19th century — the Test and Corporation Acts were repealed in 1828 and Catholic emancipation came in 1829 (Daniel O'Connell).",
+    "Religion and politics: the Church of England is 'by law established' — the 'establishment' means the church's law is the state's law; the monarch must be a Protestant (Act of Settlement 1701) and the heir may not marry a Catholic (until the Succession to the Crown Act 2013); the Prime Minister nominates bishops on the recommendation of the Crown Nominations Commission; the 2014 consecration of women bishops (the first, Libby Lane, 2015); the blessing of same-sex marriages (2023). The archbishops' roles: Canterbury (the spiritual head of the Anglican Communion), York (primate of England). The General Assembly of the Church of Scotland meets annually; the Moderator is its chairman for a year. 'We have no establishment in Scotland or Wales' — the Churches are national but not established in the same way.",
+    "Numbers to remember: Christians 46.2% (England and Wales 2021) — first time below half; no religion 37.2%; Muslim 6.5%; Hindu 1.7%; Sikh 0.9%; Jewish 0.5%; Scotland: no religion 51.1%; NI: Catholic 42.3%. 'The largest religion in Britain is Christianity; the fastest-growing 'religion' is no religion; Islam is the second-largest religion'. The exam also likes 'establishment': the Church of England is established; the Church of Scotland is NOT established (it is national, 'by law established' in the sense of recognition, but independent in spiritual matters — the standard safe wording: 'the Church of Scotland is the national church, Presbyterian in government; the Church of England is the established church, episcopal in government')."
+   ],
+   "ex": [
+    "Trap: the Church of Scotland is Presbyterian, NOT Anglican, and the monarch is not its 'Supreme Governor'.",
+    "Trap: 'Catholic 42.3% in Northern Ireland (2021)' — the first census in which Catholics outnumbered Protestants."
+   ],
+   "f": [
+    "Church of England: established; the monarch is Supreme Governor; 'Defender of the Faith'",
+    "26 Lords Spiritual in the House of Lords (2 archbishops + 24 bishops)",
+    "Act of Supremacy 1534 — Henry VIII head of the Church; Book of Common Prayer 1549; Thirty-nine Articles 1563",
+    "Archbishop of Canterbury: spiritual head, crowns the monarch; Dame Sarah Mullally from 25 March 2026 (first woman)",
+    "Justin Welby resigned November 2024; Mullally named October 2025, enthroned 25 March 2026",
+    "Anglican Communion: c. 85 million members in c. 165 countries",
+    "Church of Scotland: Presbyterian, governed by elders and the General Assembly; NOT Anglican",
+    "Church in Wales disestablished 1920; Church of Ireland disestablished 1871",
+    "England and Wales 2021: Christian 46.2% (first time under half), no religion 37.2%, Muslim 6.5%",
+    "Hindu 1.7%, Sikh 0.9%, Jewish 0.5%; 6.0% did not answer",
+    "Scotland 2022: no religion 51.1%, Church of Scotland 20.4%, Catholic 13.3%, Muslim 2.2%",
+    "Northern Ireland 2021: Catholic 42.3%, Presbyterian 16.6%, Church of Ireland 11.5%, Methodist 2.4%",
+    "Methodism — John Wesley, 1738; Salvation Army — William Booth, 1865; Quakers — George Fox",
+    "First mosque in England: Shah Jahan Mosque, Woking, 1889; Neasden Hindu temple (largest outside India)",
+    "Catholic emancipation 1829; Act of Settlement 1701 — Protestant succession",
+    "Patron saints: George 23 April, Andrew 30 November, David 1 March, Patrick 17 March"
+   ],
+   "imgq": "Canterbury Cathedral",
+   "mq": [
+    {
+     "q": "Who is the Supreme Governor of the Church of England?",
+     "o": [
+      "the Archbishop of Canterbury",
+      "the Prime Minister",
+      "the monarch",
+      "the Pope"
+     ],
+     "a": 2
+    },
+    {
+     "q": "The Church of Scotland is…",
+     "o": [
+      "Presbyterian",
+      "Anglican",
+      "Roman Catholic",
+      "Methodist"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "h": "Class, identity and the British self-image",
+   "p": [
+    "Class is the most examined word in British society. Sociologists divide Britain into the upper class (the aristocracy, the landed gentry, inherited wealth), the middle class (professional, managerial — 'lower middle' and 'upper middle' in ordinary speech) and the working class (manual and, more recently, routine non-manual work). The classic markers are education (public schools and Oxbridge), accent (RP versus regional), speech habits ('U and non-U' vocabulary), property and inheritance. The National Readership Survey's social grades (A, B, C1, C2, D, E) are the market-research scale: A = upper middle class (higher managerial), B = middle class, C1 = lower middle class, C2 = skilled working class, D = working class, E = those at the lowest level of subsistence. The great recent finding: the BBC's Great British Class Survey (2013, with academics at Manchester and LSE) proposed seven classes, from 'elite' to 'precariat', and found that class in Britain is about social and cultural capital as much as money.",
+    "The vocabulary: 'snob', 'snobbery', 'the class system', 'social mobility' (movement between classes), 'the old boy network', 'the Old School Tie' (the tie of a public school worn as a sign of membership), 'the Establishment' (the network of people who hold power — a term coined by the journalist Henry Fairlie in 1955), 'deference', 'the working class', 'the chattering classes', 'Essex man', 'the squeezed middle', 'left-behind Britain'. The great literary statement is George Orwell's The Road to Wigan Pier (1937) and 'The Lion and the Unicorn' (1941): 'England is the most class-ridden country under the sun.' The great television statement is the 'Up' documentaries of Michael Apted (Seven Up!, 1964, following fourteen children every seven years).",
+    "Class in the exam is usually paired with accent: RP versus regional accents as the sound of class; the 'U/non-U' list (Nancy Mitford, 1955); 'estuary English' as the democratisation of the accent of power; the public school (in Britain a 'public school' is a private, fee-paying school — Eton, Harrow, Winchester, Rugby) versus the state school; Oxbridge; the honours system (knighthoods, OBEs). The question 'what is the British class system?' should be answered as a description of a system that is less rigid than in 1900 but still shapes education, accent, careers and the media; and the statistical point: social mobility has declined since the 1970s (the Social Mobility Commission's reports)."
+   ],
+   "d": [
+    "The British 'identity' terms: 'Britishness' — the debate after devolution, the 2002 white paper 'Secure Borders, Safe Haven' (which proposed citizenship ceremonies), the Life in the UK test (2005); the 2011 census question on 'national identity': English, Welsh, Scottish, Northern Irish, British. 'National identity' versus 'ethnicity' — a common exam distinction: national identity is 'Scottish', ethnicity is e.g. 'White: Scottish'. The flags: the Union Flag (Union Jack) — the crosses of St George (England), St Andrew (Scotland) and St Patrick (Ireland) — NOT the red dragon of Wales, which is not on the Union Flag (a favourite trap).",
+    "The family: the average household; 61% of households are owner-occupiers (the 2021 census, 62.5% in England, 66% Wales); marriage rates are at record lows; the average age at first marriage is about 32 for women and 34 for men; about 40% of children are born outside marriage; one in four families with dependent children is lone-parent; the 'nuclear family' (parents and children) versus the 'extended family'; the birth rate is about 1.5 children per woman; the average life expectancy is about 81 for men and 83 for women; the population is ageing.",
+    "The attitudes the syllabuses list (O'Driscoll, chapter 5): 'stereotypes and change', 'English versus British', 'conservatism', 'being different', 'the love of nature', 'the love of animals', 'formality and informality', 'public-spiritedness and amateurism', 'privacy', 'a sense of humour'. The exam often quotes: 'an Englishman's home is his castle' (privacy); 'the love of animals' (the RSPCA, 1824 — the world's first animal-protection charity); 'public-spiritedness' (volunteering, charity shops, the National Trust); 'amateurism' (the gentleman amateur in sport)."
+   ],
+   "ex": [
+    "Trap: a 'public school' in Britain is a private, fee-paying school (Eton, Harrow, Rugby) — the opposite of what a foreigner expects.",
+    "Trap: the Welsh dragon is NOT on the Union Flag; the Union Flag has the crosses of George, Andrew and Patrick."
+   ],
+   "f": [
+    "Classes: upper (aristocracy, landed gentry), middle, working; NRS grades A, B, C1, C2, D, E",
+    "BBC Great British Class Survey 2013 (Manchester/LSE): seven classes, 'elite' to 'precariat'",
+    "The Establishment — term coined by Henry Fairlie, 1955",
+    "'The old school tie'; 'the old boy network'; 'social mobility'",
+    "Orwell, The Road to Wigan Pier (1937): 'the most class-ridden country under the sun'",
+    "Michael Apted's 'Up' documentaries (Seven Up!, 1964)",
+    "A public school is private: Eton, Harrow, Winchester, Rugby (founded 1567)",
+    "U and non-U (1955): napkin/serviette, looking-glass/mirror",
+    "Union Flag = crosses of St George, St Andrew, St Patrick — NOT the Welsh dragon",
+    "Census 2011 national identity question: English, Welsh, Scottish, Northern Irish, British",
+    "Citizenship ceremonies (2004); Life in the UK test (2005)",
+    "Home ownership c. 61–62% of households (2021 census)",
+    "Family: first marriage age c. 32 (women) / 34 (men); c. 40% of children born outside marriage",
+    "Life expectancy about 81 (men), 83 (women); birth rate c. 1.5",
+    "RSPCA founded 1824 — the world's first animal-protection charity",
+    "National Trust (1895) — the great volunteering institution; charity shops"
+   ],
+   "imgq": "Eton College",
+   "mq": [
+    {
+     "q": "In Britain, a 'public school' is…",
+     "o": [
+      "a state school for everyone",
+      "a private fee-paying school",
+      "a school run by the Church",
+      "a free school for the poor"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which cross is NOT on the Union Flag?",
+     "o": [
+      "St George's",
+      "St Andrew's",
+      "St Patrick's",
+      "St David's"
+     ],
+     "a": 3
+    }
+   ]
+  }
+ ]
+}

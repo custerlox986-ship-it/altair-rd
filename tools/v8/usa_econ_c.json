@@ -1,0 +1,120 @@
+{
+ "key": "usa-econ",
+ "blocks": [
+  {
+   "h": "Work, wages and the unions",
+   "p": [
+    "The American labour market: about 170 million people in the labour force; the unemployment rate 4.0% (November 2026); the labour-force participation rate about 62.5%; the average hourly earnings about $37 an hour; the typical (median) worker earns about $1,200 a week. The 'at-will employment' doctrine — in almost every state an employer may dismiss a worker for any reason (except a discriminatory or illegal one): the classic contrast with European job protection. The vocabulary: 'the full-time' and 'part-time' worker, 'the gig worker' (Uber, DoorDash — the 'independent contractor' debate: California's Proposition 22, 2020), 'hourly' and 'salaried', 'the minimum wage' ($7.25 federal since 2009; $16.50 in California from 2025; $17 in New York City region; the 'tipped minimum' of $2.13 for tipped workers), 'the living wage', 'the paycheck', 'the benefits' — the 'fringe benefits': health insurance (see usa-soc), the 401(k) retirement plan, paid leave; the US is the only rich country without a federal paid-maternity-leave law (the Family and Medical Leave Act 1993 gives 12 weeks unpaid for larger employers); 'paid time off' about 10–15 days typical; 'the two weeks' vacation'.",
+    "The unions: the American Federation of Labor (AFL, founded 1886 — Samuel Gompers; the craft unions), the Congress of Industrial Organizations (CIO, 1935 — industrial unions: the auto workers, steelworkers, mine workers), the AFL–CIO (merged 1955 — the federation, about 12.5 million members), and the biggest single unions: the National Education Association (the largest — about 3 million), the Service Employees International Union (SEIU, about 2 million — the fastest-growing, the 'Fight for $15'), the American Federation of State, County and Municipal Employees (AFSCME), the United Auto Workers (UAW), the Teamsters (the truck drivers — Jimmy Hoffa, the 1957 McClellan hearings). Union membership: 10.0% of wage and salary workers in 2025 (14.7 million members) — down from 20.1% in 1983 (the first year of the data), and from a peak of about 35% in the mid-1950s; the public sector is far more unionised (32.9%) than the private (5.9%). The history: the first national union — the National Labor Union (1866) and the Knights of Labor (1869); the Haymarket Affair (4 May 1886, Chicago — the bomb, the 'Haymarket martyrs', the origin of May Day); the Homestead Strike (1892) and the Pullman Strike (1894); the Triangle Shirtwaist Factory fire (25 March 1911, New York — 146 workers, mostly immigrant women — the fire that produced the factory-safety laws); the Clayton Act (1914 — 'the Magna Carta of labor'); the Norris–La Guardia Act (1932); the Wagner (National Labor Relations) Act 1935 — the right to organise, the National Labor Relations Board, the 'unfair labour practices'; the Taft–Hartley Act 1947 — the 'right-to-work' states, the ban on secondary boycotts; the Landrum–Griffin Act 1959; the PATCO strike (1981 — Reagan fired the 11,300 air-traffic controllers); the union decline after the 1970s.",
+    "The workplace today: 'the Rust Belt' and the loss of manufacturing jobs (from about 19.6 million in 1979 to about 12.8 million in 2025 — and the 'China shock' of 2001–16, about 2.4 million US manufacturing jobs lost); 'the service economy'; 'the 'deaths of despair'' (Case and Deaton — the rise of mortality among white working-class Americans: drugs, alcohol, suicide); the 'gig economy'; the 'minimum-wage debates' (the Fight for $15 — the federal minimum at $7.25 for 17 years); the 'pay gap' (women about 82–84 cents per dollar; the 'gender pay gap'); 'the CEO pay ratio' (about 290:1 — the Dodd–Frank Act 2010 requires disclosure); the 'right-to-work' states (28 states have laws banning compulsory union dues — concentrated in the South); the 'rust-belt' states; the 'union election' (Amazon and Starbucks drives 2021–24)."
+   ],
+   "d": [
+    "The union numbers: 10.0% of wage and salary workers (14.7 million) in 2025; represented 11.2% (16.5 million); public sector 32.9%; private 5.9%; the 1983 rate 20.1% (17.7 million); the peak about 35% in 1954–55; the largest union — the NEA (about 3 million); the AFL–CIO (1955) about 12.5 million; states with the highest membership: Hawaii, New York, Washington; the lowest: South Carolina, North Carolina, Georgia; 28 right-to-work states.",
+    "The strikes and events: Haymarket 1886; Homestead 1892; Pullman 1894 (Labor Day became a federal holiday in 1894 — Grover Cleveland); the Triangle fire 1911 (146 dead — the International Ladies' Garment Workers' Union and the factory commissions); the Flint sit-down strike 1936–37 (the UAW's victory against General Motors); the Wagner Act 1935; Taft–Hartley 1947; the PATCO strike 1981; the 'labor day' — the first Monday of September (since 1894); 'May Day' (1 May — the Haymarket commemorations).",
+    "The wages vocabulary: 'the median weekly earnings' (about $1,200–1,250 full-time, 2025); 'the average hourly earnings' (about $37); 'the real wage'; 'productivity and pay'; 'the 'wage stagnation'' (real wages for the median male worker have barely risen since the 1970s — the 'great divergence'); 'the 'union premium'' (union workers earn about 10–15% more); 'the 'fringe benefit''; 'the 401(k)' (named after the tax-code section); 'the 'defined benefit' and 'defined contribution' pension plans; 'the 'paid leave' gap; 'the 'at-will' doctrine."
+   ],
+   "ex": [
+    "Trap: the federal minimum wage is $7.25 — but many states set their own, higher rate; say 'federal' when you quote $7.25.",
+    "Trap: union membership is about 10% of the workforce — it peaked around 1954 at about 35%, not in the 1930s."
+   ],
+   "f": [
+    "Labour force c. 170 million; unemployment 4.0% (November 2026); participation c. 62.5%",
+    "Average hourly earnings c. $37; median weekly earnings c. $1,200",
+    "'At-will' employment — the American default; no federal paid-maternity-leave law (FMLA 1993: 12 weeks unpaid)",
+    "Minimum wage $7.25 federal (since 2009); California $16.50; tipped minimum $2.13",
+    "AFL 1886 (Gompers); CIO 1935; AFL–CIO merged 1955 (c. 12.5m members)",
+    "Largest union: NEA (c. 3m); SEIU 'Fight for $15'; UAW; Teamsters (Hoffa)",
+    "Union membership 10.0% in 2025 (14.7m); 20.1% in 1983; peak c. 35% in 1954–55",
+    "Public sector 32.9% unionised; private sector 5.9%",
+    "Haymarket 4 May 1886 — the origin of May Day; the 'Haymarket martyrs'",
+    "Homestead 1892; Pullman 1894; Labor Day a federal holiday 1894",
+    "Triangle Shirtwaist fire 25 March 1911 — 146 dead",
+    "Wagner Act 1935 — the right to organise; NLRB; Taft–Hartley 1947; right-to-work states",
+    "PATCO strike 1981 — Reagan fired 11,300 air-traffic controllers",
+    "Manufacturing: 19.6m jobs (1979) → c. 12.8m (2025); the 'China shock' c. 2.4m lost",
+    "28 right-to-work states; CEO pay c. 290:1 (Dodd–Frank disclosure)",
+    "Real median wages stagnant since the 1970s; the union premium c. 10–15%"
+   ],
+   "imgq": "Triangle Shirtwaist factory fire 1911",
+   "mq": [
+    {
+     "q": "What is the union membership rate in the USA in 2025?",
+     "o": [
+      "about 10%",
+      "about 35%",
+      "about 20%",
+      "about 50%"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which 1935 law guaranteed the right to organise unions?",
+     "o": [
+      "the Wagner Act",
+      "the Taft–Hartley Act",
+      "the Sherman Act",
+      "the Clayton Act"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "h": "Recessions, bubbles and the innovation economy",
+   "p": [
+    "The business cycle and its crises: the Panic of 1837 (the first great depression — the Jackson-era bank war and the cotton bubble); the Panic of 1873 (the 'Long Depression' of the 1870s–90s); the Panic of 1893; the Panic of 1907; the crash of 1929 and the Great Depression (1929–39 — GDP fell by about 30%, unemployment reached about 25% in 1933; the New Deal response); the 1973–75 recession (the OPEC oil shock, stagflation); the 1980–82 double-dip recession (Volcker's fight against inflation — unemployment about 10.8%); the 1990–91 recession; the 2001 dot-com bust; the Great Recession (December 2007–June 2009 — the longest post-war recession; unemployment 10% in October 2009; about 8.7 million jobs lost; the housing bubble and the subprime mortgage crisis; the TARP bailout of $700 billion, October 2008; the Recovery Act of 2009, $787 billion; the Dodd–Frank Act 2010); the COVID-19 recession (February–April 2020 — the shortest and deepest: unemployment spiked to 14.7% in April 2020; the CARES Act, $2.2 trillion; the American Rescue Plan, $1.9 trillion, 2021).",
+    "The terms: a 'recession' is two consecutive quarters of falling GDP by the old rule of thumb — the official dating is done by the National Bureau of Economic Research (NBER — a private research body founded 1920, the 'recession referee'); a 'depression' is a severe and long recession; 'stagflation' (stagnation + inflation, the 1970s); 'the output gap'; 'the housing bubble' and the 'subprime mortgage' (the 2008 crisis: the NINJA loans — 'no income, no job, no assets'; the securitisation and the CDOs); 'a bubble' (the 'tulip mania' 1637 — the classic bubble; the dot-com bubble 2000; the housing bubble 2006–09; the crypto bubbles); 'a bank run' (the SVB collapse, March 2023 — the second-largest bank failure in US history; First Republic, May 2023); 'moral hazard'; 'the bailout'; 'the too big to fail' doctrine (the 'TBTF' — the 2008 bailouts: AIG, the banks, GM and Chrysler's 2009 bankruptcy).",
+    "The innovation economy: the American inventions and the companies they made — the telephone (Alexander Graham Bell, 1876), the incandescent light and the electricity system (Thomas Edison, 1879; the Edison General Electric → General Electric 1892), the phonograph and motion pictures, the airplane (the Wright brothers, 17 December 1903), the assembly line (Ford, 1913), the transistor (Bell Labs, 1947 — Bardeen, Brattain, Shockley), the integrated circuit (Jack Kilby, Texas Instruments, 1958; Robert Noyce, 1959), the personal computer, the internet (ARPANET, 1969 — the first message from UCLA to Stanford on 29 October 1969; TCP/IP 1983; the World Wide Web 1989–91 — Tim Berners-Lee, a Briton at CERN), the smartphone (the iPhone, 2007). Silicon Valley (the name from 1971 — the semiconductor silicon; the region around Stanford — Stanford Industrial Park 1951; Hewlett-Packard founded in a Palo Alto garage, 1939; the 'traitorous eight' and Fairchild Semiconductor 1957; Intel 1968 — Noyce and Moore, 'Moore's law' 1965; Apple 1976 — Jobs and Wozniak; Microsoft 1975 — Gates and Allen, Albuquerque then Redmond; Google 1998 — Page and Brin; Amazon 1994 — Bezos; Facebook 2004 — Zuckerberg; the venture capital on Sand Hill Road; the IPO). The 'knowledge economy', 'the 'gig economy'', 'the platform economy', 'AI' — the current boom."
+   ],
+   "d": [
+    "Recession dates from the NBER: 1929–33 (the Great Depression contraction), 1937–38, 1945, 1948–49, 1953–54, 1957–58, 1960–61, 1969–70, 1973–75, 1980, 1981–82, 1990–91, 2001, 2007–09 (the Great Recession), 2020 (the COVID recession — two months). The numbers: the Great Depression — real GDP fell about 26–30% (1929–33), unemployment about 24.9% in 1933 (the leashed figure often quoted: 25%), the stock market fell 89% (Sept 1929 to July 1932); the 2008 crisis — the S&P 500 fell 57%, about 8.7 million jobs lost, home prices fell about 27%, the Fed cut rates to zero and began QE; 2020 — GDP fell 31.4% annualised in Q2 2020, unemployment 14.7% in April 2020; the recovery: about 6.4 million jobs added in 2021; inflation 9.1% (June 2022) — the highest since 1981.",
+    "The innovation names and dates: Bell's telephone patent 7 March 1876 ('Mr. Watson, come here'); Edison's Menlo Park lab 1876 ('the invention factory'), the light bulb 1879, Pearl Street station 1882; the Wright Flyer 17 December 1903, Kitty Hawk; the Model T 1908; the transistor 23 December 1947 (Bell Labs); the integrated circuit 1958–59; ARPANET 29 October 1969 ('LO' — the first message tried to type 'LOGIN'); TCP/IP 1 January 1983 ('the flag day'); the WWW 1989–91 (Berners-Lee — CERN, not an American; the Mosaic browser 1993, Netscape 1994); the iPhone 2007 (Steve Jobs, 9 January 2007); the 'Big Tech' firms today: Apple, Microsoft, Alphabet, Amazon, Meta, Nvidia, Tesla.",
+    "The vocabulary: 'the business cycle', 'the boom and bust', 'the soft landing', 'the hard landing', 'the recession', 'the depression', 'stagflation', 'the bubble', 'the crash', 'the bailout', 'the stimulus' (the 'stimulus package'), 'quantitative easing', 'the 'too big to fail'', 'the 'systemically important' bank, 'the 'shadow banking'', 'the subprime', 'the securitisation', 'moral hazard', 'the 'creative destruction'' (Joseph Schumpeter — the Austrian-American economist at Harvard), 'the 'disruptive innovation'' (Clayton Christensen), 'the 'monopoly power'' (the new antitrust), 'the 'AI boom''."
+   ],
+   "ex": [
+    "Trap: the Great Recession was dated by the NBER as December 2007–June 2009 — the longest post-war recession — and the COVID recession (2020) was the shortest, only two months.",
+    "Trap: Tim Berners-Lee invented the World Wide Web at CERN — a Briton in Switzerland; ARPANET (1969) is the American ancestor of the internet, not the Web."
+   ],
+   "f": [
+    "Recessions are dated by the NBER (founded 1920) — 'the recession referee'",
+    "Great Depression: GDP −c. 30%, unemployment c. 25% (1933), stocks −89% (1929–32)",
+    "1973–75: OPEC oil shock and stagflation; 1980–82: Volcker's disinflation",
+    "Great Recession: December 2007–June 2009; unemployment 10% (Oct 2009); 8.7m jobs lost",
+    "TARP $700bn (Oct 2008); Recovery Act $787bn (2009); Dodd–Frank 2010",
+    "COVID recession: Feb–Apr 2020 — shortest; unemployment 14.7% (Apr 2020); CARES $2.2T",
+    "Inflation peak 9.1% (June 2022) — the highest since 1981",
+    "SVB collapsed March 2023 — the second-largest US bank failure",
+    "Bubbles: tulips 1637, dot-com 2000, housing 2006–09, crypto, AI",
+    "Inventions: telephone 1876 (Bell); light 1879 and Pearl Street 1882 (Edison); Wright Flyer 1903",
+    "Transistor 1947 (Bell Labs); integrated circuit 1958–59 (Kilby, Noyce)",
+    "ARPANET 29 October 1969; TCP/IP 1983; the Web 1989–91 (Berners-Lee at CERN); iPhone 2007",
+    "Silicon Valley: the name from 1971; HP 1939; Fairchild 1957; Intel 1968; Apple 1976; Microsoft 1975",
+    "Google 1998; Amazon 1994; Facebook 2004; 'Magnificent Seven' tech giants",
+    "Schumpeter's 'creative destruction'; Christensen's 'disruptive innovation'"
+   ],
+   "imgq": "Silicon Valley Apple campus",
+   "mq": [
+    {
+     "q": "Which body officially dates US recessions?",
+     "o": [
+      "the NBER",
+      "the Federal Reserve",
+      "the Treasury",
+      "the BLS"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who invented the World Wide Web?",
+     "o": [
+      "Tim Berners-Lee at CERN",
+      "the ARPANET team in California",
+      "Bill Gates and Paul Allen",
+      "Vint Cerf at MIT"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+}

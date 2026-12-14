@@ -1,0 +1,61 @@
+{
+ "key": "usa-econ",
+ "blocks": [
+  {
+   "h": "Economy in olympiad tasks",
+   "p": [
+    "The formats: (1) The numbers: GDP $30.6 trillion; debt $38 trillion; deficit about 6% of GDP; median income $87,460; unemployment 4.0%; inflation peak 9.1% (2022); minimum wage $7.25; top tax rate 37%; corporate tax 21%; union membership 10%; trade deficit $1.2 trillion. (2) Match the institution and the date: Treasury 1789; Fed 1913; SEC 1934; FTC 1914; WTO 1995; NAFTA 1994; USMCA 2020. (3) T/F: 'the Fed is a government ministry' (false — independent within the government); 'the income tax is in the original Constitution' (false — 16th Amendment 1913); 'NAFTA is the current trade agreement' (false — USMCA since 2020); 'the US has the highest tariff rate in its history' (no — highest since the 1930s, not ever); 'the Sherman Act is the antitrust law' (true, 1890). (4) Definitions: GDP, inflation, the business cycle, recession (NBER), laissez-faire, antitrust, the trust, the Fed's dual mandate, quantitative easing, the debt ceiling, the deficit, the trade deficit, tariff, the USMCA, the Rust Belt, the Sun Belt, the gig economy, the union shop, right-to-work.",
+    "The revision set: the system — market economy, mixed economy, GDP $30.6T, c. 80% services, labour force c. 170m; the history — Hamilton 1790–91, the railroads 1869, the Gilded Age, Standard Oil 1870, Sherman 1890, Ford 1913, the Fed and the 16th Amendment 1913, the New Deal 1933–39; the present — the Fed (1913, 12 Reserve Banks, FOMC, dual mandate, chair Kevin Warsh from 22 May 2026), Wall Street (NYSE 1792, Dow 1896, S&P 500, Nasdaq 1971, the 1929 crash, Black Monday 1987, Lehman 2008), taxes (the IRS, April 15, 16th Amendment, 37% top rate, 21% corporate), the debt ($38T, interest $1.1T), trade (GATT 1947, WTO 1995, NAFTA 1994 → USMCA 2020, the 2025–26 tariff war, the SCOTUS IEEPA ruling of 20 February 2026), work (10% unionised, $7.25 minimum wage, the Wagner Act 1935), the crises (1929, 1973–75, 1980–82, 2008–09, 2020), the innovation (Bell 1876, Edison 1879, the Wrights 1903, the transistor 1947, ARPANET 1969, the Web 1989, the iPhone 2007, Silicon Valley).",
+    "The traps: 'the US has universal health care' — no (see usa-soc); 'the Fed prints money' — the Fed creates bank reserves; the Treasury prints the notes; 'the debt ceiling limits spending' — no, it limits borrowing; 'the deficit is the debt' — no; 'tariffs are paid by the exporting country' — economists say the importing firms and consumers pay; 'NAFTA was signed by Trump' — no, by Bush Sr. and Clinton; 'the WTO is part of the UN' — no, it is separate; 'the Great Depression ended with the New Deal' — it ended with the Second World War's mobilisation; 'the 2008 crisis began with Lehman' — Lehman's fall marked its peak (15 September 2008), the crisis began in 2007. The essay frames: 'Is the American Dream an economic reality?'; 'Why does the USA have such a large national debt?'; 'The tariff war of 2025–26'; 'The Fed: independent or accountable?'; 'Wall Street and the real economy'."
+   ],
+   "d": [
+    "The 'how to answer' formula: a term + a date + a number per sentence. Example: 'The Federal Reserve, created by the Federal Reserve Act of 23 December 1913, sets the federal funds rate through its FOMC to meet a dual mandate — maximum employment and 2% inflation.' The examiners reward exactly this density: they will ask 'what is the Fed?', 'what is the debt ceiling?', 'what does the WTO do?', and expect the answer's second sentence to carry the date or figure.",
+    "The comparison questions: 'the US and the UK economies' — the US: a federal system, a written constitution, about 25% of GDP traded, no universal health care, a minimum wage of $7.25, a debt of about 100% of GDP; the UK: a unitary state, trade about 60% of GDP, the NHS, a minimum wage of £12.21 (2025), a debt of about 100% of GDP. The classic essay contrast: 'the American and British models of capitalism' — the US 'stock-market capitalism' (shareholder value, the 401(k), private health insurance) versus the UK's 'stakeholder capitalism' (the NHS, the welfare state, the BBC).",
+    "The vocabulary list for the essay: 'GDP', 'inflation', 'the business cycle', 'recession', 'the deficit', 'the debt', 'the debt ceiling', 'the Fed', 'the federal funds rate', 'the dual mandate', 'quantitative easing', 'antitrust', 'the trust', 'laissez-faire', 'the mixed economy', 'Wall Street', 'the stock market', 'a bubble', 'a bailout', 'the trade deficit', 'the tariff', 'protectionism', 'free trade', 'the WTO', 'the USMCA', 'the Rust Belt', 'the Sun Belt', 'the gig economy', 'the union', 'the minimum wage', 'the safety net', 'the wealth gap', 'the American Dream'."
+   ],
+   "ex": [
+    "Trap: the tariff power in the Constitution belongs to Congress — the President uses delegated statutes (Section 232, Section 301).",
+    "Trap: the Fed does not print currency — the Treasury (the Bureau of Engraving and Printing) does."
+   ],
+   "f": [
+    "GDP $30.6T; debt $38T; deficit c. 6% of GDP; median income $87,460; unemployment 4.0%",
+    "Institutions: Treasury 1789, FTC 1914, Fed 1913, SEC 1934, WTO 1995, USMCA 2020",
+    "Fed: 12 Reserve Banks, FOMC, dual mandate (employment + 2% inflation), chair Kevin Warsh (2026)",
+    "Wall Street: NYSE 1792; Dow 1896; S&P 500; Nasdaq 1971; crashes 1929, 1987, 2008, 2020",
+    "Taxes: IRS, April 15; 16th Amendment 1913; 37% top rate; 21% corporate; $7.25 minimum wage",
+    "Trade: GATT 1947; WTO 1995; NAFTA 1994; USMCA 2020; deficit $1.2T (2024)",
+    "Tariff war 2025–26: IEEPA struck down 20 Feb 2026; Section 122 bridge; Section 301 from 24 July 2026",
+    "Work: 10% unionised (2025); Wagner Act 1935; Taft–Hartley 1947; 28 right-to-work states",
+    "Crises: 1929–39; 1973–75; 1980–82; 2007–09; 2020 (COVID, two months); NBER dates recessions",
+    "Innovation: Bell 1876; Edison 1879; Wrights 1903; transistor 1947; ARPANET 1969; Web 1989; iPhone 2007",
+    "Silicon Valley 1971; HP 1939; Intel 1968; Apple 1976; Microsoft 1975; Google 1998",
+    "Essay terms: mixed economy, laissez-faire, antitrust, dual mandate, QE, tariff, Rust Belt",
+    "US vs UK: 25% vs 60% of GDP traded; no NHS vs NHS; $7.25 vs £12.21 minimum wage",
+    "Traps: tariffs paid by importers; Fed doesn't print notes; debt ceiling limits borrowing"
+   ],
+   "imgq": "US Federal Reserve building Washington",
+   "mq": [
+    {
+     "q": "Who holds the constitutional power to impose tariffs?",
+     "o": [
+      "Congress (delegating to the President by statute)",
+      "the President alone",
+      "the Federal Reserve",
+      "the Supreme Court"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the 'debt ceiling'?",
+     "o": [
+      "a statutory limit on federal borrowing",
+      "the maximum annual budget",
+      "the cap on the interest rate",
+      "the limit on the trade deficit"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+}
