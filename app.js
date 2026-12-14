@@ -34,20 +34,96 @@
       .sort((a, b) => (DATA[a].order || 0) - (DATA[b].order || 0));
   }
 
+  // ---------- emblem (Altair style: stars + ring + caption) ----------
+  function starPath(cx, cy, r, rot) {
+    const pts = [];
+    for (let i = 0; i < 10; i++) {
+      const rr = i % 2 ? r * 0.42 : r;
+      const a = (-90 + rot + i * 36) * Math.PI / 180;
+      pts.push((cx + rr * Math.cos(a)).toFixed(1) + ',' + (cy + rr * Math.sin(a)).toFixed(1));
+    }
+    return 'M' + pts.join('L') + 'Z';
+  }
+  function emblem() {
+    const stars = [
+      [112, 214, 30, -18, '#1668b4'],
+      [128, 162, 22, -10, '#1c79c9'],
+      [143, 122, 16, -4, '#2a8cdb'],
+      [156, 90, 12, 0, '#3aa0e8'],
+      [167, 66, 9, 6, '#57b6f2']
+    ].map(s => '<path d="' + starPath(s[0], s[1], s[2], s[3]) + '" fill="' + s[4] + '"/>').join('');
+    return (
+      '<svg class="emblem" viewBox="0 0 320 320" role="img" aria-label="Altair emblem">' +
+        '<defs>' +
+          '<radialGradient id="eg" cx="50%" cy="46%" r="58%">' +
+            '<stop offset="0%" stop-color="#b9e4ff"/><stop offset="38%" stop-color="#6dc0f2"/>' +
+            '<stop offset="72%" stop-color="#2f95e0"/><stop offset="100%" stop-color="#1d7ccb"/>' +
+          '</radialGradient>' +
+          '<path id="arcTop" d="M 38,160 A 122,122 0 0 1 282,160"/>' +
+          '<path id="arcBot" d="M 282,163 A 122,122 0 0 0 38,163"/>' +
+        '</defs>' +
+        '<circle cx="160" cy="160" r="150" fill="url(#eg)"/>' +
+        '<circle cx="160" cy="160" r="122" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.2"/>' +
+        '<polygon points="38,160 43,156 43,164" fill="#ffffff"/>' +
+        '<polygon points="282,163 277,159 277,167" fill="#ffffff"/>' +
+        '<text class="emb-top" font-size="12.5" letter-spacing="3.1" fill="#ffffff" font-weight="600">' +
+          '<textPath href="#arcTop" startOffset="50%" text-anchor="middle">CENTER FOR TALENT DEVELOPMENT</textPath></text>' +
+        '<text class="emb-bot" font-size="12.5" letter-spacing="3.4" fill="#ffffff" font-weight="600">' +
+          '<textPath href="#arcBot" startOffset="50%" text-anchor="middle">REPUBLIC OF DAGESTAN</textPath></text>' +
+        stars +
+        '<text x="196" y="216" text-anchor="middle" class="emb-word">ALTAIR</text>' +
+      '</svg>'
+    );
+  }
+
+  // ============ ROUTER ============
+  function parseHash() {
+    const h = location.hash.replace(/^#\/?/, '');
+    const p = h.split('/').filter(Boolean);
+    if (p[0] === 'g' && GROUPS[p[1]]) return { view: 'group', g: p[1] };
+    if (p[0] === 's' && DATA[p[1]]) {
+      const key = p[1];
+      const n = (DATA[key].blocks || []).length;
+      if (p[2] === 'test') return { view: 'test', key };
+      if (p[2] === 'c') {
+        let i = parseInt(p[3], 10) - 1;
+        if (isNaN(i)) i = 0;
+        i = Math.max(0, Math.min(i, n - 1));
+        return { view: 'chapter', key, i };
+      }
+      return { view: 'section', key };
+    }
+    return { view: 'home' };
+  }
+  function go(hash) {
+    if (location.hash === hash) render();
+    else location.hash = hash;
+  }
+  function render() {
+    const r = parseHash();
+    if (r.view === 'group') return renderGroup(r.g);
+    if (r.view === 'section') return renderSection(r.key);
+    if (r.view === 'test') return renderTestPage(r.key);
+    if (r.view === 'chapter') return renderChapter(r.key, r.i);
+    renderHome();
+  }
+
   // ============ HOME ============
   function renderHome() {
     setTitle('Country Studies');
     const v = el('div', 'view');
-    let totalBlocks = 0, totalQ = 0;
+    let totalBlocks = 0, totalQ = 0, totalMq = 0;
     Object.keys(DATA).forEach(k => {
       totalBlocks += (DATA[k].blocks || []).length;
       totalQ += (DATA[k].quiz || []).length;
+      (DATA[k].blocks || []).forEach(b => { totalMq += (b.mq || []).length; });
     });
     v.innerHTML =
       '<div class="hero">' +
+        '<div class="hero-emblem">' + emblem() + '</div>' +
         '<span class="tag">Olympiad prep · ВсОШ & перечневые</span>' +
         '<h1>Country Studies for Olympiads</h1>' +
-        '<p>Everything an olympiad needs about the USA and the UK — plus idioms by theme. Every topic has a full theory article and a test.</p>' +
+        '<p>Everything an olympiad needs about the USA and the UK — plus idioms by theme. Every chapter is a full page; every topic has a test.</p>' +
       '</div>' +
       '<div class="menu-cards">' +
         Object.keys(GROUPS).map(g => {
@@ -55,16 +131,17 @@
           const n = keysOf(g).length;
           return '<button class="menu-card ' + m.cls + '" data-g="' + g + '">' +
             '<div class="mc-ico">' + m.icon + '</div>' +
-            '<div><div class="mc-title">' + m.title + '</div>' +
+            '<div class="mc-body"><div class="mc-title">' + m.title + '</div>' +
             '<div class="mc-desc">' + m.desc + '</div>' +
             '<div class="mc-meta">' + n + ' topics</div></div>' +
+            '<span class="mc-arrow">›</span>' +
           '</button>';
         }).join('') +
       '</div>' +
-      '<p class="note">' + Object.keys(DATA).length + ' topics · ' + totalBlocks + ' theory blocks · ' + totalQ +
-      ' test questions. Compiled from the ЦПМ country-studies syllabus (2023), Upwego and olympiad papers.</p>';
+      '<p class="note">' + Object.keys(DATA).length + ' topics · ' + totalBlocks + ' chapter pages · ' + totalQ +
+      ' test questions · ' + totalMq + ' in-chapter questions. Compiled from the ЦПМ country-studies syllabus (2023), Upwego and olympiad papers.</p>';
     v.querySelectorAll('[data-g]').forEach(b => {
-      b.onclick = () => renderGroup(b.getAttribute('data-g'));
+      b.onclick = () => go('#/g/' + b.getAttribute('data-g'));
     });
     mount(v);
   }
@@ -76,107 +153,121 @@
     const keys = keysOf(g);
     const v = el('div', 'view');
     v.innerHTML =
-      '<span class="home-link" id="back">‹ Menu</span>' +
+      '<span class="home-link" data-go="#/">‹ Menu</span>' +
       '<div class="article-head"><h2>' + m.icon + ' ' + m.title + '</h2><div class="sub">' + m.desc + '</div></div>' +
       '<div class="sec-grid">' + keys.map(k => {
         const d = DATA[k];
-        return '<button class="sec-card" data-s="' + k + '">' +
+        return '<button class="sec-card" data-go="#/s/' + k + '">' +
           '<span class="sec-ico">' + d.icon + '</span>' +
           '<span class="sec-txt"><span class="sec-name">' + esc(d.title) + '</span>' +
           '<span class="sec-count">' + (d.blocks || []).length + ' chapters · ' + (d.quiz || []).length + ' questions</span></span>' +
           '<span class="sec-arrow">›</span>' +
         '</button>';
       }).join('') + '</div>';
-    v.querySelector('#back').onclick = renderHome;
-    v.querySelectorAll('.sec-card').forEach(b => {
-      b.onclick = () => renderSection(b.getAttribute('data-s'), 'theory');
-    });
     mount(v);
+    bindGo(v);
   }
 
-  // ============ SECTION (theory / test) ============
-  function renderSection(key, tab) {
+  // ============ TOPIC: theory list + test tab ============
+  function renderSection(key) {
     const d = DATA[key];
-    if (!d) { renderHome(); return; }
+    if (!d) return renderHome();
     setTitle(d.title);
-    const v = el('div', 'view');
     const parent = d.group;
+    const v = el('div', 'view');
+    const blocks = d.blocks || [];
     v.innerHTML =
-      '<span class="home-link" id="back">‹ ' + GROUPS[parent].title + '</span>' +
+      '<span class="home-link" data-go="#/g/' + parent + '">‹ ' + GROUPS[parent].title + '</span>' +
       '<div class="article-head"><h2>' + d.icon + ' ' + esc(d.title) + '</h2>' +
       '<details class="sub-det"><summary class="sub-sum"><span class="sub-txt">' + esc(d.desc || '') +
         '</span><span class="chev">›</span></summary><p class="sub-p">' + esc(d.intro || '') + '</p></details></div>' +
       '<div class="tabs">' +
-        '<button class="tab' + (tab === 'theory' ? ' on' : '') + '" data-tab="theory">📖 Theory</button>' +
-        '<button class="tab' + (tab === 'test' ? ' on' : '') + '" data-tab="test">✅ Test</button>' +
+        '<button class="tab on" data-go="#/s/' + key + '">📖 Theory</button>' +
+        '<button class="tab" data-go="#/s/' + key + '/test">✅ Test</button>' +
       '</div>' +
-      '<div id="pane"></div>';
-    v.querySelector('#back').onclick = () => renderGroup(parent);
-    v.querySelectorAll('.tab').forEach(t => {
-      t.onclick = () => renderSection(key, t.getAttribute('data-tab'));
-    });
+      '<div class="ch-list">' + blocks.map((b, i) =>
+        '<button class="ch-row" data-go="#/s/' + key + '/c/' + (i + 1) + '">' +
+          '<span class="ch-n">' + (i + 1) + '</span>' +
+          '<span class="ch-t">' + esc(b.h) + '</span>' +
+          '<span class="ch-meta">' + (b.list ? 'list' : 'page') + '</span>' +
+          '<span class="ch-arrow">›</span>' +
+        '</button>').join('') + '</div>' +
+      '<button class="btn" data-go="#/s/' + key + '/c/1">📖 Start reading: Chapter 1</button>' +
+      '<button class="btn ghost" data-go="#/s/' + key + '/test">✅ Take the test on this topic</button>' +
+      '<p class="note">Each chapter opens as a separate page. Use the arrows at the bottom of a chapter to go to the next one.</p>';
     mount(v);
-    const pane = document.getElementById('pane');
-    if (tab === 'test') renderTest(pane, d, key);
-    else renderTheory(pane, d, key);
+    bindGo(v);
   }
 
-  // ---- theory ----
-  function renderTheory(pane, d, key) {
+  // ============ CHAPTER PAGE ============
+  function renderChapter(key, i) {
+    const d = DATA[key];
+    if (!d) return renderHome();
     const blocks = d.blocks || [];
-    let html = '';
-
-    if (blocks.length) {
-      html += '<details class="toc-box">' +
-        '<summary class="toc-sum"><span class="toc-cap">📑 Contents</span>' +
-        '<span class="toc-sub">' + blocks.length + ' chapters — tap to open the list</span>' +
-        '<span class="chev">›</span></summary>' +
-        '<div class="tool-row"><button class="mini" id="expandAll">＋ Open all chapters</button>' +
-        '<button class="mini" id="collapseAll">－ Close all</button></div>' +
-        '<nav class="toc">' + blocks.map((b, i) =>
-          '<button class="toc-row" data-i="' + i + '"><span class="toc-n">' + (i + 1) + '</span>' +
-          '<span class="toc-t">' + esc(b.h) + '</span></button>').join('') + '</nav>' +
-        '</details>';
+    const b = blocks[i];
+    if (!b) return go('#/s/' + key);
+    setTitle(b.h);
+    const parent = d.group;
+    const v = el('div', 'view');
+    let html =
+      '<span class="home-link" data-go="#/s/' + key + '">‹ ' + esc(d.title) + '</span>' +
+      '<div class="ch-top">' +
+        '<span class="ch-badge">Chapter ' + (i + 1) + ' / ' + blocks.length + '</span>' +
+        '<span class="ch-progress">' + blocks.map((x, j) =>
+          '<i class="' + (j < i ? 'done' : j === i ? 'cur' : '') + '"></i>').join('') + '</span>' +
+      '</div>' +
+      '<div class="chapter">' +
+        '<div class="ch-crumb">' + d.icon + ' ' + esc(d.title) + '</div>' +
+        '<h1 class="ch-h1">' + esc(b.h) + '</h1>';
+    if (b.img) {
+      html += '<figure class="fig"><img loading="eager" decoding="async" src="img/' + esc(b.img) + '" alt="' + esc(b.h) + '"></figure>';
     }
-
-    blocks.forEach((b, i) => {
-      html += '<details class="block' + (b.list ? ' blist' : '') + '" id="b' + i + '">' +
-        '<summary class="block-head">' +
-          '<span class="block-num">Ch. ' + (i + 1) + '</span>' +
-          '<span class="block-h">' + esc(b.h) + '</span>' +
-          '<span class="chev">›</span>' +
-        '</summary><div class="block-body">';
-      if (b.img) {
-        html += '<figure class="fig"><img loading="eager" decoding="async" src="img/' + esc(b.img) + '" alt="' + esc(b.h) + '"></figure>';
+    html += '<div class="ch-body">';
+    if (!b.list) {
+      html += (b.p || []).map(p => '<p>' + esc(p) + '</p>').join('');
+      if (b.d && b.d.length) {
+        html += '<div class="deeper">' +
+          '<div class="fact-title deeper-title">Go deeper</div>' +
+          b.d.map(p => '<p>' + esc(p) + '</p>').join('') +
+          '</div>';
       }
-      if (!b.list) html += (b.p || []).map(p => '<p>' + esc(p) + '</p>').join('');
-      if (b.f && b.f.length) {
-        html += '<div class="fact-box"><div class="fact-title">' + (b.list ? 'Points to remember' : 'Key facts') + '</div><ul class="facts">' +
-          b.f.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div>';
-      }
-      if (b.ex && b.ex.length) {
-        html += '<div class="ex-box"><div class="fact-title">Usage examples</div>' +
-          b.ex.map(x => '<div class="ex-line">“' + esc(x) + '”</div>').join('') + '</div>';
-      }
-      if (b.mq && b.mq.length) {
-        html += '<div class="mini-qz"><div class="fact-title">\u2714 Check yourself</div>' +
-          b.mq.map((m, mi) => '<div class="mq" data-a="' + m.a + '"><div class="mq-q">' + esc(m.q) + '</div>' +
-            '<div class="mq-opts">' + m.o.map((o, oi) =>
-              '<button class="mq-o" data-i="' + oi + '">' + esc(o) + '</button>').join('') +
-            '</div><div class="mq-fb"></div></div>').join('') + '</div>';
-      }
-      html += '</div></details>';
-    });
+    }
+    if (b.f && b.f.length) {
+      html += '<div class="fact-box"><div class="fact-title">' + (b.list ? 'Points to remember' : 'Key facts') + '</div><ul class="facts">' +
+        b.f.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div>';
+    }
+    if (b.ex && b.ex.length) {
+      html += '<div class="ex-box"><div class="fact-title">Usage examples</div>' +
+        b.ex.map(x => '<div class="ex-line">“' + esc(x) + '”</div>').join('') + '</div>';
+    }
+    if (b.mq && b.mq.length) {
+      html += '<div class="mini-qz"><div class="fact-title">✔ Check yourself</div>' +
+        b.mq.map(m => '<div class="mq" data-a="' + m.a + '"><div class="mq-q">' + esc(m.q) + '</div>' +
+          '<div class="mq-opts">' + m.o.map((o, oi) =>
+            '<button class="mq-o" data-i="' + oi + '">' + esc(o) + '</button>').join('') +
+          '</div><div class="mq-fb"></div></div>').join('') + '</div>';
+    }
+    html += '</div></div>';
 
-    html += '<details class="block srcs"><summary class="block-head">' +
-      '<span class="block-num" style="background:var(--muted-2)">Src</span>' +
-      '<span class="block-h">Where this comes from</span><span class="chev">›</span></summary>' +
-      '<div class="block-body"><p>Compiled for olympiad preparation from the ЦПМ country-studies syllabus (Moscow, 2023), Upwego\'s culture- and idiom-banks, <i>An Illustrated History of Britain</i> (McDowall), <i>An Illustrated History of the USA</i> (O\'Callaghan), <i>Spotlight on Britain/the USA</i> and past papers of ВсОШ and Russian olympiads. Use it for study; check a fact before you quote it in an essay.</p></div></details>';
-    html += '<button class="btn" id="toTest">✅ Test yourself on this topic</button>';
+    // bottom navigation between chapters
+    html += '<div class="chnav">' +
+      (i > 0
+        ? '<button class="chnav-btn prev" data-go="#/s/' + key + '/c/' + i + '"><span class="chnav-cap">‹ Previous</span><span class="chnav-t">' + esc(blocks[i - 1].h) + '</span></button>'
+        : '<span class="chnav-btn disabled"><span class="chnav-cap">‹ Previous</span><span class="chnav-t">Start of the topic</span></span>') +
+      (i < blocks.length - 1
+        ? '<button class="chnav-btn next" data-go="#/s/' + key + '/c/' + (i + 2) + '"><span class="chnav-cap">Next ›</span><span class="chnav-t">' + esc(blocks[i + 1].h) + '</span></button>'
+        : '<button class="chnav-btn next done" data-go="#/s/' + key + '/test"><span class="chnav-cap">Finish ›</span><span class="chnav-t">Take the test on this topic</span></button>') +
+      '</div>';
+    html += '<button class="btn ghost" data-go="#/s/' + key + '">☰ All chapters of ' + esc(d.title) + '</button>';
 
-    pane.innerHTML = html;
+    v.innerHTML = html;
+    mount(v);
+    bindGo(v);
+    bindMini(v);
+  }
 
-    pane.querySelectorAll('.mq').forEach(mq => {
+  function bindMini(scope) {
+    scope.querySelectorAll('.mq').forEach(mq => {
       const ans = +mq.getAttribute('data-a');
       mq.querySelectorAll('.mq-o').forEach(btn => {
         btn.onclick = () => {
@@ -194,24 +285,36 @@
         };
       });
     });
-    pane.querySelectorAll('.toc-row').forEach(row => {
-      row.onclick = () => {
-        const box = document.getElementById('b' + row.getAttribute('data-i'));
-        if (!box) return;
-        box.open = true;
-        box.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      };
-    });
-    const exp = document.getElementById('expandAll');
-    const col = document.getElementById('collapseAll');
-    if (exp) exp.onclick = () => pane.querySelectorAll('details.block').forEach(x => { x.open = true; });
-    if (col) col.onclick = () => pane.querySelectorAll('details.block').forEach(x => { x.open = false; });
-
-    document.getElementById('toTest').onclick = () => renderSection(key, 'test');
   }
 
-  // ---- test engine ----
-  function renderTest(pane, d, key) {
+  function bindGo(scope) {
+    scope.querySelectorAll('[data-go]').forEach(b => {
+      b.onclick = () => go(b.getAttribute('data-go'));
+    });
+  }
+
+  // ============ TEST PAGE ============
+  function renderTestPage(key) {
+    const d = DATA[key];
+    if (!d) return renderHome();
+    setTitle(d.title + ' · Test');
+    const parent = d.group;
+    const v = el('div', 'view');
+    v.innerHTML =
+      '<span class="home-link" data-go="#/s/' + key + '">‹ ' + esc(d.title) + '</span>' +
+      '<div class="article-head"><h2>' + d.icon + ' ' + esc(d.title) + '</h2>' +
+      '<div class="sub">Test on the whole topic — ' + (d.quiz || []).length + ' questions.</div></div>' +
+      '<div class="tabs">' +
+        '<button class="tab" data-go="#/s/' + key + '">📖 Theory</button>' +
+        '<button class="tab on">✅ Test</button>' +
+      '</div>' +
+      '<div id="pane"></div>';
+    mount(v);
+    bindGo(v);
+    renderQuiz(document.getElementById('pane'), d, key);
+  }
+
+  function renderQuiz(pane, d, key) {
     const qs = shuffle(d.quiz || []);
     if (!qs.length) {
       pane.innerHTML = '<p class="lead">No test for this topic yet.</p>';
@@ -274,18 +377,19 @@
         '</div>' +
         '<button class="btn" id="againBtn">↻ Try again</button>' +
         '<button class="btn ghost" id="theoryBtn">📖 Back to theory</button>';
-      document.getElementById('againBtn').onclick = () => renderTest(pane, d, key);
-      document.getElementById('theoryBtn').onclick = () => renderSection(key, 'theory');
+      document.getElementById('againBtn').onclick = () => renderQuiz(pane, d, key);
+      document.getElementById('theoryBtn').onclick = () => go('#/s/' + key);
     }
 
     draw();
   }
 
-  document.getElementById('homeBtn').onclick = renderHome;
+  document.getElementById('homeBtn').onclick = () => go('#/');
+  window.addEventListener('hashchange', render);
   window.addEventListener('keydown', e => {
     const a = document.activeElement;
     if (a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA')) return;
-    if (e.key === 'Enter' || e.key === ' ') return; // let focused buttons work normally
+    if (e.key === 'Enter' || e.key === ' ') return;
     if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
       const next = document.getElementById('nextBtn');
       if (next && next.style.display !== 'none') {
@@ -294,5 +398,5 @@
       }
     }
   });
-  renderHome();
+  render();
 })();
