@@ -124,7 +124,7 @@
         '<div class="hero-emblem">' + emblem() + '</div>' +
         '<span class="tag">Olympiad prep · ВсОШ & перечневые</span>' +
         '<h1>Country Studies for Olympiads</h1>' +
-        '<p>Everything an olympiad needs about the USA and the UK — plus an Exam lab that solves real Высшая проба and ВсОШ papers, and idioms by theme. Every chapter is a full page; every topic has a test.</p>' +
+        '<p>Everything an olympiad needs about the USA and the UK, plus idioms by theme. Every chapter is a full page; every topic has a test. And last of all — the Exam lab: real Высшая проба and ВсОШ papers, solved step by step.</p>' +
       '</div>' +
       '<div class="menu-cards">' +
         Object.keys(GROUPS).map(g => {

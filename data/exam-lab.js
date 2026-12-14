@@ -2,10 +2,10 @@ window.DATA = window.DATA || {};
 window.DATA["exam-lab"] = {
  "group": "exam",
  "order": 1,
- "title": "Exam lab: notions & traps",
+ "title": "Exam lab — real olympiad tasks, solved",
  "icon": "🎯",
- "desc": "Notions from real Высшая проба papers (Great Fire, Normans, Rome, Industrial Revolution), twin toponyms and literary characters from ВсОШ.",
- "intro": "This topic is a workshop. It walks through the culture blocks of real olympiad papers — the Language and Culture Studies section of Высшая проба (2023–2025), the twin-toponym matching and the literary-character task of ВсОШ — and solves them item by item, so that you can see how the questions are built and where the answers live in the main topics. Use it as a final rehearsal: the same notions reappear year after year.",
+ "desc": "Not theory — practice. Real tasks from real olympiad papers (Высшая проба, ВсОШ), solved one by one: the right answer, why it is right, and why the wrong options are tempting. Open this after the country topics, as your final rehearsal.",
+ "intro": "The other topics teach you facts — rivers, kings, parliaments, idioms. This topic answers a different question: how will they test me on all this? Each chapter takes one real task block from a real olympiad paper — the notion-matching tasks of Высшая проба (2023–2025), the twin-toponym matching and the literary-character task of ВсОШ — and works through it slowly: what the task asks, the correct answers, and how the traps are built (two notions too many, look-alike names, definitions written to mislead you). Work through this lab last, once you have read the country topics: it is a rehearsal of the olympiad itself. The same notions and the same tricks come back year after year, so an hour here can be worth more than another hour of theory.",
  "blocks": [
   {
    "h": "Great Fire of London: the 2025 Высшая проба notions",
