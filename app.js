@@ -7,8 +7,8 @@
   const GROUPS = {
     usa:    { title: 'USA',    icon: '🇺🇸', cls: 'usa',   desc: 'Geography, history, literature, science, people, education, culture, government, music, society and economy.' },
     uk:     { title: 'UK',     icon: '🇬🇧', cls: 'uk',    desc: 'Geography, history, literature, science, people, culture, education, economy, government, music, the nations, language, society, media, arts and the world.' },
-    exam:   { title: 'Exam lab', icon: '🎯', cls: 'exam',  desc: 'Real olympiad papers solved: notions from Высшая проба, twin toponyms, characters.' },
-    idioms: { title: 'Idioms', icon: '🗯️', cls: 'idiom', desc: 'Idioms by theme, proverbs and their Russian equivalents.' }
+    idioms: { title: 'Idioms', icon: '🗯️', cls: 'idiom', desc: 'Idioms by theme, proverbs and their Russian equivalents.' },
+    exam:   { title: 'Exam lab', icon: '🎯', cls: 'exam',  desc: 'Practice with real olympiad paper formats — notions, twin toponyms and character tasks from Высшая проба / ВсОШ (explained step by step). Not new country facts, but how the exam asks them.' }
   };
 
   function setTitle(t) { $('#title').textContent = t; }
